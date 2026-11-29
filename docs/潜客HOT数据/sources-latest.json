@@ -8,7 +8,7 @@
     "ok": true,
     "status": 200,
     "error": "",
-    "candidateCount": 41
+    "candidateCount": 42
   },
   {
     "id": "damai",
@@ -16,10 +16,10 @@
     "tier": "T1",
     "kind": "票务平台",
     "url": "https://www.damai.cn/",
-    "ok": true,
-    "status": 200,
-    "error": "",
-    "candidateCount": 1
+    "ok": false,
+    "status": 500,
+    "error": "HTTP 500",
+    "candidateCount": 0
   },
   {
     "id": "showstart",
@@ -71,10 +71,10 @@
     "tier": "T1.5",
     "kind": "品牌营销",
     "url": "https://socialbeta.com/",
-    "ok": true,
-    "status": 200,
-    "error": "",
-    "candidateCount": 4
+    "ok": false,
+    "status": 0,
+    "error": "fetch failed",
+    "candidateCount": 0
   },
   {
     "id": "digitaling",
@@ -118,7 +118,7 @@
     "ok": true,
     "status": 200,
     "error": "",
-    "candidateCount": 12
+    "candidateCount": 13
   },
   {
     "id": "1905-news",
