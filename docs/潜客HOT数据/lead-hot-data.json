@@ -1,20 +1,20 @@
 {
   "schemaVersion": 2,
   "name": "全球星榜潜客 HOT",
-  "date": "2026-12-18",
-  "updatedAt": "2026-12-18T14:51:40.326Z",
-  "updatedAtText": "2026/12/18 22:51",
+  "date": "2026-12-19",
+  "updatedAt": "2026-12-18T16:52:05.893Z",
+  "updatedAtText": "2026/12/19 00:52",
   "summary": {
     "total": 30,
     "selectedTotal": 30,
-    "allTotal": 248,
-    "currentTotal": 76,
-    "newToday": 24,
+    "allTotal": 247,
+    "currentTotal": 78,
+    "newToday": 1,
     "high": 0,
     "mid": 30,
     "low": 0,
     "sourceCount": 12,
-    "healthySourceCount": 9,
+    "healthySourceCount": 10,
     "historyDays": 7
   },
   "sources": [
@@ -27,7 +27,7 @@
       "ok": true,
       "status": 200,
       "error": "",
-      "candidateCount": 40
+      "candidateCount": 41
     },
     {
       "id": "damai",
@@ -35,10 +35,10 @@
       "tier": "T1",
       "kind": "票务平台",
       "url": "https://www.damai.cn/",
-      "ok": false,
-      "status": 500,
-      "error": "HTTP 500",
-      "candidateCount": 0
+      "ok": true,
+      "status": 200,
+      "error": "",
+      "candidateCount": 1
     },
     {
       "id": "showstart",
@@ -82,7 +82,7 @@
       "ok": true,
       "status": 200,
       "error": "",
-      "candidateCount": 14
+      "candidateCount": 15
     },
     {
       "id": "socialbeta",
@@ -126,7 +126,7 @@
       "ok": true,
       "status": 200,
       "error": "",
-      "candidateCount": 10
+      "candidateCount": 9
     },
     {
       "id": "sina-ent",
@@ -181,9 +181,9 @@
       "source": "https://show.maoyan.com/",
       "sourceName": "猫眼演出",
       "sourceKind": "票务平台",
-      "collectedAt": "2026-12-18T14:51:40.326Z",
+      "collectedAt": "2026-12-18T16:52:05.893Z",
       "firstSeenAt": "2026-11-16T13:03:53.319Z",
-      "lastSeenAt": "2026-12-18T14:51:40.326Z"
+      "lastSeenAt": "2026-12-18T16:52:05.893Z"
     },
     {
       "id": "7e313f4681cf",
@@ -476,9 +476,9 @@
       "source": "https://show.maoyan.com/",
       "sourceName": "猫眼演出",
       "sourceKind": "票务平台",
-      "collectedAt": "2026-12-18T14:51:40.326Z",
+      "collectedAt": "2026-12-18T16:52:05.893Z",
       "firstSeenAt": "2026-12-17T06:44:50.147Z",
-      "lastSeenAt": "2026-12-18T14:51:40.326Z"
+      "lastSeenAt": "2026-12-18T16:52:05.893Z"
     },
     {
       "id": "edc8a87cb810",
@@ -508,9 +508,9 @@
       "source": "https://www.prnasia.com/lightnews/lightnews-1-77-101313.shtml",
       "sourceName": "美通社亚洲",
       "sourceKind": "品牌公关",
-      "collectedAt": "2026-12-18T14:51:40.326Z",
+      "collectedAt": "2026-12-18T16:52:05.893Z",
       "firstSeenAt": "2026-12-18T10:44:37.609Z",
-      "lastSeenAt": "2026-12-18T14:51:40.326Z"
+      "lastSeenAt": "2026-12-18T16:52:05.893Z"
     },
     {
       "id": "bccb78f9b22f",
@@ -666,9 +666,9 @@
       "source": "https://show.maoyan.com/",
       "sourceName": "猫眼演出",
       "sourceKind": "票务平台",
-      "collectedAt": "2026-12-18T14:51:40.326Z",
+      "collectedAt": "2026-12-18T16:52:05.893Z",
       "firstSeenAt": "2026-12-18T05:59:48.565Z",
-      "lastSeenAt": "2026-12-18T14:51:40.326Z"
+      "lastSeenAt": "2026-12-18T16:52:05.893Z"
     },
     {
       "id": "b6f42f8650ad",
@@ -696,9 +696,9 @@
       "source": "https://show.maoyan.com/",
       "sourceName": "猫眼演出",
       "sourceKind": "票务平台",
-      "collectedAt": "2026-12-18T14:51:40.326Z",
+      "collectedAt": "2026-12-18T16:52:05.893Z",
       "firstSeenAt": "2026-12-17T06:44:50.147Z",
-      "lastSeenAt": "2026-12-18T14:51:40.326Z"
+      "lastSeenAt": "2026-12-18T16:52:05.893Z"
     },
     {
       "id": "81f873ebe244",
@@ -726,9 +726,9 @@
       "source": "https://show.maoyan.com/",
       "sourceName": "猫眼演出",
       "sourceKind": "票务平台",
-      "collectedAt": "2026-12-18T14:51:40.326Z",
+      "collectedAt": "2026-12-18T16:52:05.893Z",
       "firstSeenAt": "2026-12-07T16:02:24.808Z",
-      "lastSeenAt": "2026-12-18T14:51:40.326Z"
+      "lastSeenAt": "2026-12-18T16:52:05.893Z"
     },
     {
       "id": "2348e72c40f9",
@@ -756,9 +756,9 @@
       "source": "https://show.maoyan.com/",
       "sourceName": "猫眼演出",
       "sourceKind": "票务平台",
-      "collectedAt": "2026-12-18T14:51:40.326Z",
+      "collectedAt": "2026-12-18T16:52:05.893Z",
       "firstSeenAt": "2026-12-18T14:51:40.326Z",
-      "lastSeenAt": "2026-12-18T14:51:40.326Z"
+      "lastSeenAt": "2026-12-18T16:52:05.893Z"
     },
     {
       "id": "f60451a0afc1",
@@ -1124,9 +1124,9 @@
       "source": "https://show.maoyan.com/",
       "sourceName": "猫眼演出",
       "sourceKind": "票务平台",
-      "collectedAt": "2026-12-18T14:51:40.326Z",
+      "collectedAt": "2026-12-18T16:52:05.893Z",
       "firstSeenAt": "2026-11-16T13:03:53.319Z",
-      "lastSeenAt": "2026-12-18T14:51:40.326Z"
+      "lastSeenAt": "2026-12-18T16:52:05.893Z"
     },
     {
       "id": "d874ef8ecfe9",
@@ -1154,9 +1154,9 @@
       "source": "https://show.maoyan.com/",
       "sourceName": "猫眼演出",
       "sourceKind": "票务平台",
-      "collectedAt": "2026-12-18T14:51:40.326Z",
+      "collectedAt": "2026-12-18T16:52:05.893Z",
       "firstSeenAt": "2026-12-17T06:44:50.147Z",
-      "lastSeenAt": "2026-12-18T14:51:40.326Z"
+      "lastSeenAt": "2026-12-18T16:52:05.893Z"
     },
     {
       "id": "edc8a87cb810",
@@ -1186,9 +1186,9 @@
       "source": "https://www.prnasia.com/lightnews/lightnews-1-77-101313.shtml",
       "sourceName": "美通社亚洲",
       "sourceKind": "品牌公关",
-      "collectedAt": "2026-12-18T14:51:40.326Z",
+      "collectedAt": "2026-12-18T16:52:05.893Z",
       "firstSeenAt": "2026-12-18T10:44:37.609Z",
-      "lastSeenAt": "2026-12-18T14:51:40.326Z"
+      "lastSeenAt": "2026-12-18T16:52:05.893Z"
     },
     {
       "id": "7c093ac3c3f3",
@@ -1216,9 +1216,9 @@
       "source": "https://show.maoyan.com/",
       "sourceName": "猫眼演出",
       "sourceKind": "票务平台",
-      "collectedAt": "2026-12-18T14:51:40.326Z",
+      "collectedAt": "2026-12-18T16:52:05.893Z",
       "firstSeenAt": "2026-12-18T05:59:48.565Z",
-      "lastSeenAt": "2026-12-18T14:51:40.326Z"
+      "lastSeenAt": "2026-12-18T16:52:05.893Z"
     },
     {
       "id": "b6f42f8650ad",
@@ -1246,9 +1246,9 @@
       "source": "https://show.maoyan.com/",
       "sourceName": "猫眼演出",
       "sourceKind": "票务平台",
-      "collectedAt": "2026-12-18T14:51:40.326Z",
+      "collectedAt": "2026-12-18T16:52:05.893Z",
       "firstSeenAt": "2026-12-17T06:44:50.147Z",
-      "lastSeenAt": "2026-12-18T14:51:40.326Z"
+      "lastSeenAt": "2026-12-18T16:52:05.893Z"
     },
     {
       "id": "81f873ebe244",
@@ -1276,9 +1276,9 @@
       "source": "https://show.maoyan.com/",
       "sourceName": "猫眼演出",
       "sourceKind": "票务平台",
-      "collectedAt": "2026-12-18T14:51:40.326Z",
+      "collectedAt": "2026-12-18T16:52:05.893Z",
       "firstSeenAt": "2026-12-07T16:02:24.808Z",
-      "lastSeenAt": "2026-12-18T14:51:40.326Z"
+      "lastSeenAt": "2026-12-18T16:52:05.893Z"
     },
     {
       "id": "2348e72c40f9",
@@ -1306,9 +1306,9 @@
       "source": "https://show.maoyan.com/",
       "sourceName": "猫眼演出",
       "sourceKind": "票务平台",
-      "collectedAt": "2026-12-18T14:51:40.326Z",
+      "collectedAt": "2026-12-18T16:52:05.893Z",
       "firstSeenAt": "2026-12-18T14:51:40.326Z",
-      "lastSeenAt": "2026-12-18T14:51:40.326Z"
+      "lastSeenAt": "2026-12-18T16:52:05.893Z"
     },
     {
       "id": "690ba214b848",
@@ -1337,9 +1337,9 @@
       "source": "https://show.maoyan.com/",
       "sourceName": "猫眼演出",
       "sourceKind": "票务平台",
-      "collectedAt": "2026-12-18T14:51:40.326Z",
+      "collectedAt": "2026-12-18T16:52:05.893Z",
       "firstSeenAt": "2026-12-17T11:11:36.236Z",
-      "lastSeenAt": "2026-12-18T14:51:40.326Z"
+      "lastSeenAt": "2026-12-18T16:52:05.893Z"
     },
     {
       "id": "407e9516f3f0",
@@ -1368,9 +1368,9 @@
       "source": "https://show.maoyan.com/",
       "sourceName": "猫眼演出",
       "sourceKind": "票务平台",
-      "collectedAt": "2026-12-18T14:51:40.326Z",
+      "collectedAt": "2026-12-18T16:52:05.893Z",
       "firstSeenAt": "2026-12-11T15:55:13.035Z",
-      "lastSeenAt": "2026-12-18T14:51:40.326Z"
+      "lastSeenAt": "2026-12-18T16:52:05.893Z"
     },
     {
       "id": "483b33743c5e",
@@ -1401,9 +1401,9 @@
       "source": "https://www.adquan.com/article/366353",
       "sourceName": "广告门",
       "sourceKind": "品牌营销",
-      "collectedAt": "2026-12-18T14:51:40.326Z",
+      "collectedAt": "2026-12-18T16:52:05.893Z",
       "firstSeenAt": "2026-12-18T10:44:37.609Z",
-      "lastSeenAt": "2026-12-18T14:51:40.326Z"
+      "lastSeenAt": "2026-12-18T16:52:05.893Z"
     },
     {
       "id": "6d381e13c244",
@@ -1432,9 +1432,9 @@
       "source": "https://show.maoyan.com/",
       "sourceName": "猫眼演出",
       "sourceKind": "票务平台",
-      "collectedAt": "2026-12-18T14:51:40.326Z",
+      "collectedAt": "2026-12-18T16:52:05.893Z",
       "firstSeenAt": "2026-11-10T07:51:47.506Z",
-      "lastSeenAt": "2026-12-18T14:51:40.326Z"
+      "lastSeenAt": "2026-12-18T16:52:05.893Z"
     },
     {
       "id": "d93e4cc5838d",
@@ -1463,9 +1463,9 @@
       "source": "https://show.maoyan.com/",
       "sourceName": "猫眼演出",
       "sourceKind": "票务平台",
-      "collectedAt": "2026-12-18T14:51:40.326Z",
+      "collectedAt": "2026-12-18T16:52:05.893Z",
       "firstSeenAt": "2026-11-17T08:38:54.782Z",
-      "lastSeenAt": "2026-12-18T14:51:40.326Z"
+      "lastSeenAt": "2026-12-18T16:52:05.893Z"
     },
     {
       "id": "174b92d1d46d",
@@ -1495,9 +1495,39 @@
       "source": "https://www.adquan.com/article/289962",
       "sourceName": "广告门",
       "sourceKind": "品牌营销",
-      "collectedAt": "2026-12-18T14:51:40.326Z",
+      "collectedAt": "2026-12-18T16:52:05.893Z",
       "firstSeenAt": "2026-12-16T03:37:54.620Z",
-      "lastSeenAt": "2026-12-18T14:51:40.326Z"
+      "lastSeenAt": "2026-12-18T16:52:05.893Z"
+    },
+    {
+      "id": "b2b3db31812c",
+      "title": "[{\"name\":\"演唱会\",\"id\":\"1\"},{\"name\":\"话剧歌剧\",\"id\":\"3\"},{\"name\":\"体育比赛\",\"id\":\"6\"},{\"name\":\"儿童亲子\",\"id\":\"100\"}]",
+      "type": "线下活动窗口",
+      "confidence": "低",
+      "score": 68,
+      "date": "待确认",
+      "departments": [
+        "销售",
+        "营销",
+        "媒介"
+      ],
+      "sourceTier": "T1 大麦",
+      "stage": "演出节点期",
+      "query": "演唱会 巡回 开票 预售",
+      "signals": [
+        "演唱会节点",
+        "演唱会"
+      ],
+      "object": "艺人项目方、演出主办、粉丝站、本地品牌",
+      "event": "大麦出现相关节点：[{\"name\":\"演唱会\",\"id\":\"1\"},{\"name\":\"话剧歌剧\",\"id\":\"3\"},{\"name\":\"体育比赛\",\"id\":\"6\"},{\"name\":\"儿童亲子\",\"id\":\"100\"}]",
+      "opportunity": "可围绕快闪、门店、商圈和城市路线做导流曝光。",
+      "next": "这个线下节点可以先按城市和人流动线筛一版户外资源。",
+      "source": "https://www.damai.cn/",
+      "sourceName": "大麦",
+      "sourceKind": "票务平台",
+      "collectedAt": "2026-12-18T16:52:05.893Z",
+      "firstSeenAt": "2026-07-10T01:00:03.106Z",
+      "lastSeenAt": "2026-12-18T16:52:05.893Z"
     },
     {
       "id": "1deb05c4631b",
@@ -1525,9 +1555,9 @@
       "source": "https://show.maoyan.com/",
       "sourceName": "猫眼演出",
       "sourceKind": "票务平台",
-      "collectedAt": "2026-12-18T14:51:40.326Z",
+      "collectedAt": "2026-12-18T16:52:05.893Z",
       "firstSeenAt": "2026-12-14T14:59:59.709Z",
-      "lastSeenAt": "2026-12-18T14:51:40.326Z"
+      "lastSeenAt": "2026-12-18T16:52:05.893Z"
     },
     {
       "id": "31ae5fa25b81",
@@ -1555,9 +1585,9 @@
       "source": "https://show.maoyan.com/",
       "sourceName": "猫眼演出",
       "sourceKind": "票务平台",
-      "collectedAt": "2026-12-18T14:51:40.326Z",
+      "collectedAt": "2026-12-18T16:52:05.893Z",
       "firstSeenAt": "2026-12-16T03:37:54.620Z",
-      "lastSeenAt": "2026-12-18T14:51:40.326Z"
+      "lastSeenAt": "2026-12-18T16:52:05.893Z"
     },
     {
       "id": "79bcec6d3ad4",
@@ -1585,9 +1615,9 @@
       "source": "https://show.maoyan.com/",
       "sourceName": "猫眼演出",
       "sourceKind": "票务平台",
-      "collectedAt": "2026-12-18T14:51:40.326Z",
+      "collectedAt": "2026-12-18T16:52:05.893Z",
       "firstSeenAt": "2026-12-17T06:44:50.147Z",
-      "lastSeenAt": "2026-12-18T14:51:40.326Z"
+      "lastSeenAt": "2026-12-18T16:52:05.893Z"
     },
     {
       "id": "25c265d131e6",
@@ -1615,9 +1645,9 @@
       "source": "https://show.maoyan.com/",
       "sourceName": "猫眼演出",
       "sourceKind": "票务平台",
-      "collectedAt": "2026-12-18T14:51:40.326Z",
+      "collectedAt": "2026-12-18T16:52:05.893Z",
       "firstSeenAt": "2026-12-18T05:59:48.565Z",
-      "lastSeenAt": "2026-12-18T14:51:40.326Z"
+      "lastSeenAt": "2026-12-18T16:52:05.893Z"
     },
     {
       "id": "1d3fd51a47fb",
@@ -1645,9 +1675,9 @@
       "source": "https://show.maoyan.com/",
       "sourceName": "猫眼演出",
       "sourceKind": "票务平台",
-      "collectedAt": "2026-12-18T14:51:40.326Z",
+      "collectedAt": "2026-12-18T16:52:05.893Z",
       "firstSeenAt": "2026-12-17T06:44:50.147Z",
-      "lastSeenAt": "2026-12-18T14:51:40.326Z"
+      "lastSeenAt": "2026-12-18T16:52:05.893Z"
     },
     {
       "id": "ef546aa560c0",
@@ -1677,9 +1707,9 @@
       "source": "https://www.adquan.com/article/366499",
       "sourceName": "广告门",
       "sourceKind": "品牌营销",
-      "collectedAt": "2026-12-18T14:51:40.326Z",
+      "collectedAt": "2026-12-18T16:52:05.893Z",
       "firstSeenAt": "2026-12-18T10:44:37.609Z",
-      "lastSeenAt": "2026-12-18T14:51:40.326Z"
+      "lastSeenAt": "2026-12-18T16:52:05.893Z"
     },
     {
       "id": "fb49c3010e60",
@@ -1708,9 +1738,9 @@
       "source": "https://show.maoyan.com/",
       "sourceName": "猫眼演出",
       "sourceKind": "票务平台",
-      "collectedAt": "2026-12-18T14:51:40.326Z",
+      "collectedAt": "2026-12-18T16:52:05.893Z",
       "firstSeenAt": "2026-12-17T11:11:36.236Z",
-      "lastSeenAt": "2026-12-18T14:51:40.326Z"
+      "lastSeenAt": "2026-12-18T16:52:05.893Z"
     },
     {
       "id": "3203ecde34cc",
@@ -1738,9 +1768,9 @@
       "source": "https://show.maoyan.com/",
       "sourceName": "猫眼演出",
       "sourceKind": "票务平台",
-      "collectedAt": "2026-12-18T14:51:40.326Z",
+      "collectedAt": "2026-12-18T16:52:05.893Z",
       "firstSeenAt": "2026-12-15T04:53:52.031Z",
-      "lastSeenAt": "2026-12-18T14:51:40.326Z"
+      "lastSeenAt": "2026-12-18T16:52:05.893Z"
     },
     {
       "id": "ea918e504923",
@@ -1768,9 +1798,9 @@
       "source": "https://show.maoyan.com/",
       "sourceName": "猫眼演出",
       "sourceKind": "票务平台",
-      "collectedAt": "2026-12-18T14:51:40.326Z",
+      "collectedAt": "2026-12-18T16:52:05.893Z",
       "firstSeenAt": "2026-12-09T12:07:49.892Z",
-      "lastSeenAt": "2026-12-18T14:51:40.326Z"
+      "lastSeenAt": "2026-12-18T16:52:05.893Z"
     },
     {
       "id": "4399386b7dc6",
@@ -1800,9 +1830,9 @@
       "source": "https://www.adquan.com/article/304042",
       "sourceName": "广告门",
       "sourceKind": "品牌营销",
-      "collectedAt": "2026-12-18T14:51:40.326Z",
+      "collectedAt": "2026-12-18T16:52:05.893Z",
       "firstSeenAt": "2026-12-16T03:37:54.620Z",
-      "lastSeenAt": "2026-12-18T14:51:40.326Z"
+      "lastSeenAt": "2026-12-18T16:52:05.893Z"
     },
     {
       "id": "b06f086cda5b",
@@ -1832,9 +1862,9 @@
       "source": "https://www.adquan.com/article/366451",
       "sourceName": "广告门",
       "sourceKind": "品牌营销",
-      "collectedAt": "2026-12-18T14:51:40.326Z",
+      "collectedAt": "2026-12-18T16:52:05.893Z",
       "firstSeenAt": "2026-12-18T10:44:37.609Z",
-      "lastSeenAt": "2026-12-18T14:51:40.326Z"
+      "lastSeenAt": "2026-12-18T16:52:05.893Z"
     },
     {
       "id": "92f784c9ab7f",
@@ -1862,9 +1892,9 @@
       "source": "https://show.maoyan.com/",
       "sourceName": "猫眼演出",
       "sourceKind": "票务平台",
-      "collectedAt": "2026-12-18T14:51:40.326Z",
+      "collectedAt": "2026-12-18T16:52:05.893Z",
       "firstSeenAt": "2026-12-15T19:54:03.419Z",
-      "lastSeenAt": "2026-12-18T14:51:40.326Z"
+      "lastSeenAt": "2026-12-18T16:52:05.893Z"
     },
     {
       "id": "18929d8ad914",
@@ -1892,9 +1922,9 @@
       "source": "https://show.maoyan.com/",
       "sourceName": "猫眼演出",
       "sourceKind": "票务平台",
-      "collectedAt": "2026-12-18T14:51:40.326Z",
+      "collectedAt": "2026-12-18T16:52:05.893Z",
       "firstSeenAt": "2026-12-17T11:11:36.236Z",
-      "lastSeenAt": "2026-12-18T14:51:40.326Z"
+      "lastSeenAt": "2026-12-18T16:52:05.893Z"
     },
     {
       "id": "2362bc19d9c1",
@@ -1922,9 +1952,9 @@
       "source": "https://show.maoyan.com/",
       "sourceName": "猫眼演出",
       "sourceKind": "票务平台",
-      "collectedAt": "2026-12-18T14:51:40.326Z",
+      "collectedAt": "2026-12-18T16:52:05.893Z",
       "firstSeenAt": "2026-12-02T22:12:10.117Z",
-      "lastSeenAt": "2026-12-18T14:51:40.326Z"
+      "lastSeenAt": "2026-12-18T16:52:05.893Z"
     },
     {
       "id": "860b7f87ad75",
@@ -1952,9 +1982,9 @@
       "source": "https://show.maoyan.com/",
       "sourceName": "猫眼演出",
       "sourceKind": "票务平台",
-      "collectedAt": "2026-12-18T14:51:40.326Z",
+      "collectedAt": "2026-12-18T16:52:05.893Z",
       "firstSeenAt": "2026-12-18T05:59:48.565Z",
-      "lastSeenAt": "2026-12-18T14:51:40.326Z"
+      "lastSeenAt": "2026-12-18T16:52:05.893Z"
     },
     {
       "id": "a39fca14c4ba",
@@ -1962,7 +1992,7 @@
       "type": "线下活动窗口",
       "confidence": "低",
       "score": 67,
-      "date": "2026.12.19 - 2027.02.28",
+      "date": "2026.12.18 - 2028.05.14",
       "departments": [
         "销售",
         "营销",
@@ -1982,9 +2012,9 @@
       "source": "https://show.maoyan.com/",
       "sourceName": "猫眼演出",
       "sourceKind": "票务平台",
-      "collectedAt": "2026-12-18T14:51:40.326Z",
+      "collectedAt": "2026-12-18T16:52:05.893Z",
       "firstSeenAt": "2026-11-12T07:50:10.687Z",
-      "lastSeenAt": "2026-12-18T14:51:40.326Z"
+      "lastSeenAt": "2026-12-18T16:52:05.893Z"
     },
     {
       "id": "b078a608f225",
@@ -2012,9 +2042,9 @@
       "source": "https://show.maoyan.com/",
       "sourceName": "猫眼演出",
       "sourceKind": "票务平台",
-      "collectedAt": "2026-12-18T14:51:40.326Z",
+      "collectedAt": "2026-12-18T16:52:05.893Z",
       "firstSeenAt": "2026-12-15T19:54:03.419Z",
-      "lastSeenAt": "2026-12-18T14:51:40.326Z"
+      "lastSeenAt": "2026-12-18T16:52:05.893Z"
     },
     {
       "id": "f0ada97c2648",
@@ -2042,9 +2072,9 @@
       "source": "https://show.maoyan.com/",
       "sourceName": "猫眼演出",
       "sourceKind": "票务平台",
-      "collectedAt": "2026-12-18T14:51:40.326Z",
+      "collectedAt": "2026-12-18T16:52:05.893Z",
       "firstSeenAt": "2026-12-17T11:11:36.236Z",
-      "lastSeenAt": "2026-12-18T14:51:40.326Z"
+      "lastSeenAt": "2026-12-18T16:52:05.893Z"
     },
     {
       "id": "e6321b714a77",
@@ -2072,9 +2102,9 @@
       "source": "https://show.maoyan.com/",
       "sourceName": "猫眼演出",
       "sourceKind": "票务平台",
-      "collectedAt": "2026-12-18T14:51:40.326Z",
+      "collectedAt": "2026-12-18T16:52:05.893Z",
       "firstSeenAt": "2026-12-18T10:44:37.609Z",
-      "lastSeenAt": "2026-12-18T14:51:40.326Z"
+      "lastSeenAt": "2026-12-18T16:52:05.893Z"
     },
     {
       "id": "83a685514bc5",
@@ -2102,9 +2132,39 @@
       "source": "https://show.maoyan.com/",
       "sourceName": "猫眼演出",
       "sourceKind": "票务平台",
-      "collectedAt": "2026-12-18T14:51:40.326Z",
+      "collectedAt": "2026-12-18T16:52:05.893Z",
       "firstSeenAt": "2026-12-02T22:12:10.117Z",
-      "lastSeenAt": "2026-12-18T14:51:40.326Z"
+      "lastSeenAt": "2026-12-18T16:52:05.893Z"
+    },
+    {
+      "id": "2d2994739aa5",
+      "title": "想象现实——蓬皮杜中心典藏展（五）",
+      "type": "线下活动窗口",
+      "confidence": "低",
+      "score": 67,
+      "date": "2026.12.18 - 2028.05.14",
+      "departments": [
+        "销售",
+        "营销",
+        "媒介"
+      ],
+      "sourceTier": "T1 猫眼演出",
+      "stage": "机会观察期",
+      "query": "漫展 展会 IP 国漫",
+      "signals": [
+        "二次元/IP活动",
+        "游戏"
+      ],
+      "object": "艺人项目方、粉丝站、本地商圈、品牌合作方",
+      "event": "猫眼演出出现相关节点：想象现实——蓬皮杜中心典藏展（五）",
+      "opportunity": "可围绕快闪、门店、商圈和城市路线做导流曝光。",
+      "next": "这个线下节点可以先按城市和人流动线筛一版户外资源。",
+      "source": "https://show.maoyan.com/",
+      "sourceName": "猫眼演出",
+      "sourceKind": "票务平台",
+      "collectedAt": "2026-12-18T16:52:05.893Z",
+      "firstSeenAt": "2026-12-14T14:59:59.709Z",
+      "lastSeenAt": "2026-12-18T16:52:05.893Z"
     },
     {
       "id": "ea7b6a5e3715",
@@ -2132,9 +2192,9 @@
       "source": "https://show.maoyan.com/",
       "sourceName": "猫眼演出",
       "sourceKind": "票务平台",
-      "collectedAt": "2026-12-18T14:51:40.326Z",
+      "collectedAt": "2026-12-18T16:52:05.893Z",
       "firstSeenAt": "2026-08-23T02:17:14.308Z",
-      "lastSeenAt": "2026-12-18T14:51:40.326Z"
+      "lastSeenAt": "2026-12-18T16:52:05.893Z"
     },
     {
       "id": "c0a7011e8838",
@@ -2162,9 +2222,9 @@
       "source": "https://show.maoyan.com/",
       "sourceName": "猫眼演出",
       "sourceKind": "票务平台",
-      "collectedAt": "2026-12-18T14:51:40.326Z",
+      "collectedAt": "2026-12-18T16:52:05.893Z",
       "firstSeenAt": "2026-09-29T14:47:02.618Z",
-      "lastSeenAt": "2026-12-18T14:51:40.326Z"
+      "lastSeenAt": "2026-12-18T16:52:05.893Z"
     },
     {
       "id": "8bdd6caa2606",
@@ -2192,9 +2252,9 @@
       "source": "https://show.bilibili.com/",
       "sourceName": "B站会员购",
       "sourceKind": "二次元/IP活动",
-      "collectedAt": "2026-12-18T14:51:40.326Z",
+      "collectedAt": "2026-12-18T16:52:05.893Z",
       "firstSeenAt": "2026-07-10T01:27:48.564Z",
-      "lastSeenAt": "2026-12-18T14:51:40.326Z"
+      "lastSeenAt": "2026-12-18T16:52:05.893Z"
     },
     {
       "id": "1efbfc238591",
@@ -2222,9 +2282,9 @@
       "source": "https://bw.bilibili.com/",
       "sourceName": "Bilibili World",
       "sourceKind": "二次元/IP活动",
-      "collectedAt": "2026-12-18T14:51:40.326Z",
+      "collectedAt": "2026-12-18T16:52:05.893Z",
       "firstSeenAt": "2026-07-10T01:27:48.564Z",
-      "lastSeenAt": "2026-12-18T14:51:40.326Z"
+      "lastSeenAt": "2026-12-18T16:52:05.893Z"
     },
     {
       "id": "badac41406ce",
@@ -2252,9 +2312,9 @@
       "source": "https://show.maoyan.com/",
       "sourceName": "猫眼演出",
       "sourceKind": "票务平台",
-      "collectedAt": "2026-12-18T14:51:40.326Z",
+      "collectedAt": "2026-12-18T16:52:05.893Z",
       "firstSeenAt": "2026-08-23T02:17:14.308Z",
-      "lastSeenAt": "2026-12-18T14:51:40.326Z"
+      "lastSeenAt": "2026-12-18T16:52:05.893Z"
     },
     {
       "id": "df0c12e7a464",
@@ -2285,9 +2345,9 @@
       "source": "https://www.adquan.com/company/7544",
       "sourceName": "广告门",
       "sourceKind": "品牌营销",
-      "collectedAt": "2026-12-18T14:51:40.326Z",
+      "collectedAt": "2026-12-18T16:52:05.893Z",
       "firstSeenAt": "2026-12-17T11:11:36.236Z",
-      "lastSeenAt": "2026-12-18T14:51:40.326Z"
+      "lastSeenAt": "2026-12-18T16:52:05.893Z"
     },
     {
       "id": "6ba55825df3d",
@@ -2317,9 +2377,9 @@
       "source": "https://www.adquan.com/article/366427",
       "sourceName": "广告门",
       "sourceKind": "品牌营销",
-      "collectedAt": "2026-12-18T14:51:40.326Z",
+      "collectedAt": "2026-12-18T16:52:05.893Z",
       "firstSeenAt": "2026-12-17T11:11:36.236Z",
-      "lastSeenAt": "2026-12-18T14:51:40.326Z"
+      "lastSeenAt": "2026-12-18T16:52:05.893Z"
     },
     {
       "id": "f6988f3c5028",
@@ -2349,9 +2409,71 @@
       "source": "https://www.adquan.com/article/366424",
       "sourceName": "广告门",
       "sourceKind": "品牌营销",
-      "collectedAt": "2026-12-18T14:51:40.326Z",
+      "collectedAt": "2026-12-18T16:52:05.893Z",
       "firstSeenAt": "2026-12-16T11:58:06.085Z",
-      "lastSeenAt": "2026-12-18T14:51:40.326Z"
+      "lastSeenAt": "2026-12-18T16:52:05.893Z"
+    },
+    {
+      "id": "1d0775ee1363",
+      "title": "全案服务 | 广告创意 | 线下活动",
+      "type": "品牌宣发",
+      "confidence": "低",
+      "score": 66,
+      "date": "待确认",
+      "departments": [
+        "销售",
+        "营销",
+        "媒介"
+      ],
+      "sourceTier": "T1.5 广告门",
+      "stage": "线下执行期",
+      "query": "品牌 官宣 代言 全球 快闪 打卡 门店 商圈",
+      "signals": [
+        "品牌宣发",
+        "广告",
+        "线下活动窗口",
+        "线下"
+      ],
+      "object": "品牌市场部、代理公司、公关公司",
+      "event": "广告门出现相关节点：全案服务 | 广告创意 | 线下活动",
+      "opportunity": "可从品牌新品、代言官宣、季度传播和海外扩散角度切入户外投放方案。",
+      "next": "看到你们近期有传播动作，如果需要把声量扩到线下或海外，我们可以先按预算做一版户外组合。",
+      "source": "https://www.adquan.com/",
+      "sourceName": "广告门",
+      "sourceKind": "品牌营销",
+      "collectedAt": "2026-12-18T16:52:05.893Z",
+      "firstSeenAt": "2026-09-19T14:37:30.333Z",
+      "lastSeenAt": "2026-12-18T16:52:05.893Z"
+    },
+    {
+      "id": "c20d1f00794f",
+      "title": "天猫「明日之家企划」：为家装下一个AI童话",
+      "type": "粉丝生日应援",
+      "confidence": "低",
+      "score": 66,
+      "date": "待确认",
+      "departments": [
+        "销售",
+        "营销",
+        "媒介"
+      ],
+      "sourceTier": "T1.5 梅花网",
+      "stage": "企划征集期",
+      "query": "生日 生贺 应援 招募",
+      "signals": [
+        "粉丝生日应援",
+        "企划"
+      ],
+      "object": "品牌市场部、代理公司、公关公司",
+      "event": "梅花网出现相关节点：天猫「明日之家企划」：为家装下一个AI童话",
+      "opportunity": "可切入生日屏、城市地标屏、交通媒体、主题打卡和公益联动。",
+      "next": "看到你们在筹备生日节点，如果城市和形式还没完全确定，我们可以先给一版应援组合建议。",
+      "source": "https://www.meihua.info/shots/7096665363303424",
+      "sourceName": "梅花网",
+      "sourceKind": "品牌营销",
+      "collectedAt": "2026-12-18T16:52:05.893Z",
+      "firstSeenAt": "2026-11-29T16:52:21.013Z",
+      "lastSeenAt": "2026-12-18T16:52:05.893Z"
     },
     {
       "id": "c4942e89a70e",
@@ -2381,9 +2503,9 @@
       "source": "https://socialbeta.com/campaign/29238",
       "sourceName": "SocialBeta",
       "sourceKind": "品牌营销",
-      "collectedAt": "2026-12-18T14:51:40.326Z",
+      "collectedAt": "2026-12-18T16:52:05.893Z",
       "firstSeenAt": "2026-12-15T08:50:13.419Z",
-      "lastSeenAt": "2026-12-18T14:51:40.326Z"
+      "lastSeenAt": "2026-12-18T16:52:05.893Z"
     },
     {
       "id": "82745fee33f8",
@@ -2413,9 +2535,9 @@
       "source": "https://k.sina.com.cn/article_5737990122_15602c7ea04001gci9.html?from=ent",
       "sourceName": "新浪娱乐",
       "sourceKind": "娱乐资讯",
-      "collectedAt": "2026-12-18T14:51:40.326Z",
+      "collectedAt": "2026-12-18T16:52:05.893Z",
       "firstSeenAt": "2026-12-18T10:44:37.609Z",
-      "lastSeenAt": "2026-12-18T14:51:40.326Z"
+      "lastSeenAt": "2026-12-18T16:52:05.893Z"
     },
     {
       "id": "511b0af27caf",
@@ -2445,9 +2567,9 @@
       "source": "https://www.adquan.com/",
       "sourceName": "广告门",
       "sourceKind": "品牌营销",
-      "collectedAt": "2026-12-18T14:51:40.326Z",
+      "collectedAt": "2026-12-18T16:52:05.893Z",
       "firstSeenAt": "2026-12-16T11:58:06.085Z",
-      "lastSeenAt": "2026-12-18T14:51:40.326Z"
+      "lastSeenAt": "2026-12-18T16:52:05.893Z"
     },
     {
       "id": "2ea8872c6893",
@@ -2475,9 +2597,9 @@
       "source": "https://show.maoyan.com/",
       "sourceName": "猫眼演出",
       "sourceKind": "票务平台",
-      "collectedAt": "2026-12-18T14:51:40.326Z",
+      "collectedAt": "2026-12-18T16:52:05.893Z",
       "firstSeenAt": "2026-12-11T15:55:13.035Z",
-      "lastSeenAt": "2026-12-18T14:51:40.326Z"
+      "lastSeenAt": "2026-12-18T16:52:05.893Z"
     },
     {
       "id": "38a017875c7e",
@@ -2506,9 +2628,9 @@
       "source": "https://www.prnasia.com/lightnews/lightnews-1-35-101252.shtml",
       "sourceName": "美通社亚洲",
       "sourceKind": "品牌公关",
-      "collectedAt": "2026-12-18T14:51:40.326Z",
+      "collectedAt": "2026-12-18T16:52:05.893Z",
       "firstSeenAt": "2026-12-14T14:59:59.709Z",
-      "lastSeenAt": "2026-12-18T14:51:40.326Z"
+      "lastSeenAt": "2026-12-18T16:52:05.893Z"
     },
     {
       "id": "f8914575cff3",
@@ -2537,9 +2659,9 @@
       "source": "https://www.adquan.com/article/366516",
       "sourceName": "广告门",
       "sourceKind": "品牌营销",
-      "collectedAt": "2026-12-18T14:51:40.326Z",
+      "collectedAt": "2026-12-18T16:52:05.893Z",
       "firstSeenAt": "2026-12-18T05:59:48.565Z",
-      "lastSeenAt": "2026-12-18T14:51:40.326Z"
+      "lastSeenAt": "2026-12-18T16:52:05.893Z"
     },
     {
       "id": "12934be2b246",
@@ -2568,9 +2690,9 @@
       "source": "https://www.prnasia.com/lightnews/lightnews-1-35-101051.shtml",
       "sourceName": "美通社亚洲",
       "sourceKind": "品牌公关",
-      "collectedAt": "2026-12-18T14:51:40.326Z",
+      "collectedAt": "2026-12-18T16:52:05.893Z",
       "firstSeenAt": "2026-11-27T09:13:35.726Z",
-      "lastSeenAt": "2026-12-18T14:51:40.326Z"
+      "lastSeenAt": "2026-12-18T16:52:05.893Z"
     },
     {
       "id": "3a0c88a12fcb",
@@ -2599,9 +2721,9 @@
       "source": "https://www.adquan.com/article/366392",
       "sourceName": "广告门",
       "sourceKind": "品牌营销",
-      "collectedAt": "2026-12-18T14:51:40.326Z",
+      "collectedAt": "2026-12-18T16:52:05.893Z",
       "firstSeenAt": "2026-12-15T08:50:13.419Z",
-      "lastSeenAt": "2026-12-18T14:51:40.326Z"
+      "lastSeenAt": "2026-12-18T16:52:05.893Z"
     },
     {
       "id": "77fa011a65da",
@@ -2630,9 +2752,9 @@
       "source": "https://www.adquan.com/article/366407",
       "sourceName": "广告门",
       "sourceKind": "品牌营销",
-      "collectedAt": "2026-12-18T14:51:40.326Z",
+      "collectedAt": "2026-12-18T16:52:05.893Z",
       "firstSeenAt": "2026-12-15T19:54:03.419Z",
-      "lastSeenAt": "2026-12-18T14:51:40.326Z"
+      "lastSeenAt": "2026-12-18T16:52:05.893Z"
     },
     {
       "id": "fdbb06d9af80",
@@ -2660,9 +2782,9 @@
       "source": "https://www.showstart.com/",
       "sourceName": "秀动",
       "sourceKind": "票务平台",
-      "collectedAt": "2026-12-18T14:51:40.326Z",
+      "collectedAt": "2026-12-18T16:52:05.893Z",
       "firstSeenAt": "2026-07-10T01:27:48.564Z",
-      "lastSeenAt": "2026-12-18T14:51:40.326Z"
+      "lastSeenAt": "2026-12-18T16:52:05.893Z"
     },
     {
       "id": "414234b379cb",
@@ -2691,9 +2813,9 @@
       "source": "https://www.adquan.com/",
       "sourceName": "广告门",
       "sourceKind": "品牌营销",
-      "collectedAt": "2026-12-18T14:51:40.326Z",
+      "collectedAt": "2026-12-18T16:52:05.893Z",
       "firstSeenAt": "2026-12-15T08:50:13.419Z",
-      "lastSeenAt": "2026-12-18T14:51:40.326Z"
+      "lastSeenAt": "2026-12-18T16:52:05.893Z"
     },
     {
       "id": "db7fbbf0af43",
@@ -2722,9 +2844,9 @@
       "source": "https://socialbeta.com/",
       "sourceName": "SocialBeta",
       "sourceKind": "品牌营销",
-      "collectedAt": "2026-12-18T14:51:40.326Z",
+      "collectedAt": "2026-12-18T16:52:05.893Z",
       "firstSeenAt": "2026-12-15T08:50:13.419Z",
-      "lastSeenAt": "2026-12-18T14:51:40.326Z"
+      "lastSeenAt": "2026-12-18T16:52:05.893Z"
     },
     {
       "id": "fc0c5fbdf97e",
@@ -2752,9 +2874,9 @@
       "source": "https://show.maoyan.com/",
       "sourceName": "猫眼演出",
       "sourceKind": "票务平台",
-      "collectedAt": "2026-12-18T14:51:40.326Z",
+      "collectedAt": "2026-12-18T16:52:05.893Z",
       "firstSeenAt": "2026-12-18T14:51:40.326Z",
-      "lastSeenAt": "2026-12-18T14:51:40.326Z"
+      "lastSeenAt": "2026-12-18T16:52:05.893Z"
     },
     {
       "id": "c696eb8673a1",
@@ -2782,9 +2904,9 @@
       "source": "https://show.maoyan.com/",
       "sourceName": "猫眼演出",
       "sourceKind": "票务平台",
-      "collectedAt": "2026-12-18T14:51:40.326Z",
+      "collectedAt": "2026-12-18T16:52:05.893Z",
       "firstSeenAt": "2026-12-09T12:07:49.892Z",
-      "lastSeenAt": "2026-12-18T14:51:40.326Z"
+      "lastSeenAt": "2026-12-18T16:52:05.893Z"
     },
     {
       "id": "aea1979494e8",
@@ -2812,9 +2934,9 @@
       "source": "https://show.maoyan.com/",
       "sourceName": "猫眼演出",
       "sourceKind": "票务平台",
-      "collectedAt": "2026-12-18T14:51:40.326Z",
+      "collectedAt": "2026-12-18T16:52:05.893Z",
       "firstSeenAt": "2026-12-10T14:54:42.059Z",
-      "lastSeenAt": "2026-12-18T14:51:40.326Z"
+      "lastSeenAt": "2026-12-18T16:52:05.893Z"
     },
     {
       "id": "8754d4531e1b",
@@ -2842,9 +2964,9 @@
       "source": "https://show.maoyan.com/",
       "sourceName": "猫眼演出",
       "sourceKind": "票务平台",
-      "collectedAt": "2026-12-18T14:51:40.326Z",
+      "collectedAt": "2026-12-18T16:52:05.893Z",
       "firstSeenAt": "2026-12-09T12:07:49.892Z",
-      "lastSeenAt": "2026-12-18T14:51:40.326Z"
+      "lastSeenAt": "2026-12-18T16:52:05.893Z"
     },
     {
       "id": "559fc88b2e48",
@@ -2872,9 +2994,9 @@
       "source": "https://show.maoyan.com/",
       "sourceName": "猫眼演出",
       "sourceKind": "票务平台",
-      "collectedAt": "2026-12-18T14:51:40.326Z",
+      "collectedAt": "2026-12-18T16:52:05.893Z",
       "firstSeenAt": "2026-12-10T14:54:42.059Z",
-      "lastSeenAt": "2026-12-18T14:51:40.326Z"
+      "lastSeenAt": "2026-12-18T16:52:05.893Z"
     },
     {
       "id": "4247a68292f5",
@@ -2902,9 +3024,9 @@
       "source": "https://www.showstart.com/",
       "sourceName": "秀动",
       "sourceKind": "票务平台",
-      "collectedAt": "2026-12-18T14:51:40.326Z",
+      "collectedAt": "2026-12-18T16:52:05.893Z",
       "firstSeenAt": "2026-07-10T01:27:48.564Z",
-      "lastSeenAt": "2026-12-18T14:51:40.326Z"
+      "lastSeenAt": "2026-12-18T16:52:05.893Z"
     },
     {
       "id": "7e62d9e4c713",
@@ -2933,9 +3055,9 @@
       "source": "https://www.adquan.com/",
       "sourceName": "广告门",
       "sourceKind": "品牌营销",
-      "collectedAt": "2026-12-18T14:51:40.326Z",
+      "collectedAt": "2026-12-18T16:52:05.893Z",
       "firstSeenAt": "2026-12-18T05:59:48.565Z",
-      "lastSeenAt": "2026-12-18T14:51:40.326Z"
+      "lastSeenAt": "2026-12-18T16:52:05.893Z"
     },
     {
       "id": "ed51d349711d",
@@ -2963,9 +3085,9 @@
       "source": "https://show.maoyan.com/",
       "sourceName": "猫眼演出",
       "sourceKind": "票务平台",
-      "collectedAt": "2026-12-18T14:51:40.326Z",
+      "collectedAt": "2026-12-18T16:52:05.893Z",
       "firstSeenAt": "2026-12-10T14:54:42.059Z",
-      "lastSeenAt": "2026-12-18T14:51:40.326Z"
+      "lastSeenAt": "2026-12-18T16:52:05.893Z"
     },
     {
       "id": "c5849a8b6e2d",
@@ -2993,9 +3115,9 @@
       "source": "https://show.maoyan.com/",
       "sourceName": "猫眼演出",
       "sourceKind": "票务平台",
-      "collectedAt": "2026-12-18T14:51:40.326Z",
+      "collectedAt": "2026-12-18T16:52:05.893Z",
       "firstSeenAt": "2026-12-10T14:54:42.059Z",
-      "lastSeenAt": "2026-12-18T14:51:40.326Z"
+      "lastSeenAt": "2026-12-18T16:52:05.893Z"
     },
     {
       "id": "f546670dd708",
@@ -3024,9 +3146,9 @@
       "source": "https://www.prnasia.com/mkt_events/sn_1069.shtml",
       "sourceName": "美通社亚洲",
       "sourceKind": "品牌公关",
-      "collectedAt": "2026-12-18T14:51:40.326Z",
+      "collectedAt": "2026-12-18T16:52:05.893Z",
       "firstSeenAt": "2026-07-10T01:49:01.962Z",
-      "lastSeenAt": "2026-12-18T14:51:40.326Z"
+      "lastSeenAt": "2026-12-18T16:52:05.893Z"
     },
     {
       "id": "567fff4708ad",
@@ -3054,9 +3176,9 @@
       "source": "https://weibo.com/1642591402/NwWAguBQ6",
       "sourceName": "新浪娱乐",
       "sourceKind": "娱乐资讯",
-      "collectedAt": "2026-12-18T14:51:40.326Z",
+      "collectedAt": "2026-12-18T16:52:05.893Z",
       "firstSeenAt": "2026-07-10T01:49:01.962Z",
-      "lastSeenAt": "2026-12-18T14:51:40.326Z"
+      "lastSeenAt": "2026-12-18T16:52:05.893Z"
     },
     {
       "id": "0f9f8cdd5eaa",
@@ -3084,9 +3206,279 @@
       "source": "https://www.prnasia.com/lightnews/lightnews-1-77-101308.shtml",
       "sourceName": "美通社亚洲",
       "sourceKind": "品牌公关",
-      "collectedAt": "2026-12-18T14:51:40.326Z",
+      "collectedAt": "2026-12-18T16:52:05.893Z",
       "firstSeenAt": "2026-12-18T10:44:37.609Z",
-      "lastSeenAt": "2026-12-18T14:51:40.326Z"
+      "lastSeenAt": "2026-12-18T16:52:05.893Z"
+    },
+    {
+      "id": "f2c28ccfd303",
+      "title": "成毅官宣微博跨年开幕官",
+      "type": "品牌宣发",
+      "confidence": "低",
+      "score": 64,
+      "date": "待确认",
+      "departments": [
+        "销售",
+        "营销",
+        "媒介"
+      ],
+      "sourceTier": "T1.5 新浪娱乐",
+      "stage": "官宣扩散期",
+      "query": "品牌 官宣 代言 全球",
+      "signals": [
+        "品牌宣发",
+        "官宣"
+      ],
+      "object": "艺人项目方、片方、平台宣发、粉丝组织",
+      "event": "新浪娱乐出现相关节点：成毅官宣微博跨年开幕官",
+      "opportunity": "可从品牌新品、代言官宣、季度传播和海外扩散角度切入户外投放方案。",
+      "next": "看到你们近期有传播动作，如果需要把声量扩到线下或海外，我们可以先按预算做一版户外组合。",
+      "source": "https://weibo.com/1642591402/Nx3QNmtNr",
+      "sourceName": "新浪娱乐",
+      "sourceKind": "娱乐资讯",
+      "collectedAt": "2026-12-18T16:52:05.893Z",
+      "firstSeenAt": "2026-07-10T01:49:01.962Z",
+      "lastSeenAt": "2026-12-18T16:52:05.893Z"
+    },
+    {
+      "id": "06b062b908ef",
+      "title": "谷粒多扛扛扛恒源祥羊羊羊 跨界联名，暖乎过冬",
+      "type": "品牌宣发",
+      "confidence": "低",
+      "score": 64,
+      "date": "待确认",
+      "departments": [
+        "销售",
+        "营销",
+        "媒介"
+      ],
+      "sourceTier": "T1.5 梅花网",
+      "stage": "机会观察期",
+      "query": "品牌 官宣 代言 全球",
+      "signals": [
+        "品牌宣发",
+        "广告"
+      ],
+      "object": "品牌市场部、代理公司、公关公司",
+      "event": "梅花网出现相关节点：谷粒多扛扛扛恒源祥羊羊羊 跨界联名，暖乎过冬",
+      "opportunity": "可从品牌新品、代言官宣、季度传播和海外扩散角度切入户外投放方案。",
+      "next": "看到你们近期有传播动作，如果需要把声量扩到线下或海外，我们可以先按预算做一版户外组合。",
+      "source": "https://www.meihua.info/shots/7136297043756032",
+      "sourceName": "梅花网",
+      "sourceKind": "品牌营销",
+      "collectedAt": "2026-12-18T16:52:05.893Z",
+      "firstSeenAt": "2026-12-16T15:34:47.179Z",
+      "lastSeenAt": "2026-12-18T16:52:05.893Z"
+    },
+    {
+      "id": "1a87ddace330",
+      "title": "海澜之家 × 张雪机车达成 2027 MXGP 全球冠名合作",
+      "type": "品牌宣发",
+      "confidence": "低",
+      "score": 64,
+      "date": "2026-12-15",
+      "departments": [
+        "销售",
+        "营销",
+        "媒介"
+      ],
+      "sourceTier": "T1.5 SocialBeta",
+      "stage": "机会观察期",
+      "query": "品牌 官宣 代言 全球",
+      "signals": [
+        "品牌宣发",
+        "全球"
+      ],
+      "object": "品牌市场部、代理公司、内容营销团队",
+      "event": "SocialBeta出现相关节点：海澜之家 × 张雪机车达成 2027 MXGP 全球冠名合作",
+      "opportunity": "可从品牌新品、代言官宣、季度传播和海外扩散角度切入户外投放方案。",
+      "next": "看到你们近期有传播动作，如果需要把声量扩到线下或海外，我们可以先按预算做一版户外组合。",
+      "source": "https://socialbeta.com/campaign/29244",
+      "sourceName": "SocialBeta",
+      "sourceKind": "品牌营销",
+      "collectedAt": "2026-12-18T16:52:05.893Z",
+      "firstSeenAt": "2026-12-15T08:50:13.419Z",
+      "lastSeenAt": "2026-12-18T16:52:05.893Z"
+    },
+    {
+      "id": "ad24c8a35910",
+      "title": "基于对全球 3000 多名记者的洞察，我们将系统解析成功推介的核心策略...",
+      "type": "品牌宣发",
+      "confidence": "低",
+      "score": 64,
+      "date": "待确认",
+      "departments": [
+        "销售",
+        "营销",
+        "媒介"
+      ],
+      "sourceTier": "T1.5 美通社亚洲",
+      "stage": "官宣扩散期",
+      "query": "品牌 官宣 代言 全球",
+      "signals": [
+        "品牌宣发",
+        "全球"
+      ],
+      "object": "品牌市场部、公关公司、出海项目团队",
+      "event": "美通社亚洲出现相关节点：基于对全球 3000 多名记者的洞察，我们将系统解析成功推介的核心策略...",
+      "opportunity": "可从品牌新品、代言官宣、季度传播和海外扩散角度切入户外投放方案。",
+      "next": "看到你们近期有传播动作，如果需要把声量扩到线下或海外，我们可以先按预算做一版户外组合。",
+      "source": "https://www.prnasia.com/",
+      "sourceName": "美通社亚洲",
+      "sourceKind": "品牌公关",
+      "collectedAt": "2026-12-18T16:52:05.893Z",
+      "firstSeenAt": "2026-07-10T01:49:01.962Z",
+      "lastSeenAt": "2026-12-18T16:52:05.893Z"
+    },
+    {
+      "id": "355baf6f9ea6",
+      "title": "美通社官网-PR_Newswire-新闻稿发布-全球领先的企业新闻稿发布机构",
+      "type": "品牌宣发",
+      "confidence": "低",
+      "score": 64,
+      "date": "待确认",
+      "departments": [
+        "销售",
+        "营销",
+        "媒介"
+      ],
+      "sourceTier": "T1.5 美通社亚洲",
+      "stage": "官宣扩散期",
+      "query": "品牌 官宣 代言 全球",
+      "signals": [
+        "品牌宣发",
+        "全球"
+      ],
+      "object": "品牌市场部、公关公司、出海项目团队",
+      "event": "美通社亚洲出现相关节点：美通社官网-PR_Newswire-新闻稿发布-全球领先的企业新闻稿发布机构",
+      "opportunity": "可从品牌新品、代言官宣、季度传播和海外扩散角度切入户外投放方案。",
+      "next": "看到你们近期有传播动作，如果需要把声量扩到线下或海外，我们可以先按预算做一版户外组合。",
+      "source": "https://www.prnasia.com/",
+      "sourceName": "美通社亚洲",
+      "sourceKind": "品牌公关",
+      "collectedAt": "2026-12-18T16:52:05.893Z",
+      "firstSeenAt": "2026-07-10T01:49:01.962Z",
+      "lastSeenAt": "2026-12-18T16:52:05.893Z"
+    },
+    {
+      "id": "85aaa6bc8f3f",
+      "title": "邵艺辉为亚朵星球拍了部「反内卷」品牌短片",
+      "type": "品牌宣发",
+      "confidence": "低",
+      "score": 64,
+      "date": "待确认",
+      "departments": [
+        "销售",
+        "营销",
+        "媒介"
+      ],
+      "sourceTier": "T1.5 梅花网",
+      "stage": "机会观察期",
+      "query": "品牌 官宣 代言 全球",
+      "signals": [
+        "品牌宣发",
+        "品牌"
+      ],
+      "object": "品牌市场部、代理公司、公关公司",
+      "event": "梅花网出现相关节点：邵艺辉为亚朵星球拍了部「反内卷」品牌短片",
+      "opportunity": "可从品牌新品、代言官宣、季度传播和海外扩散角度切入户外投放方案。",
+      "next": "看到你们近期有传播动作，如果需要把声量扩到线下或海外，我们可以先按预算做一版户外组合。",
+      "source": "https://www.meihua.info/shots/6975349113881600",
+      "sourceName": "梅花网",
+      "sourceKind": "品牌营销",
+      "collectedAt": "2026-12-18T16:52:05.893Z",
+      "firstSeenAt": "2026-12-10T14:54:42.059Z",
+      "lastSeenAt": "2026-12-18T16:52:05.893Z"
+    },
+    {
+      "id": "ddacca4bdf4e",
+      "title": "天猫双旦礼遇季 X 许飞：挑一份礼，想一遍你",
+      "type": "品牌宣发",
+      "confidence": "低",
+      "score": 64,
+      "date": "待确认",
+      "departments": [
+        "销售",
+        "营销",
+        "媒介"
+      ],
+      "sourceTier": "T1.5 梅花网",
+      "stage": "机会观察期",
+      "query": "品牌 官宣 代言 全球",
+      "signals": [
+        "品牌宣发",
+        "广告"
+      ],
+      "object": "品牌市场部、代理公司、公关公司",
+      "event": "梅花网出现相关节点：天猫双旦礼遇季 X 许飞：挑一份礼，想一遍你",
+      "opportunity": "可从品牌新品、代言官宣、季度传播和海外扩散角度切入户外投放方案。",
+      "next": "看到你们近期有传播动作，如果需要把声量扩到线下或海外，我们可以先按预算做一版户外组合。",
+      "source": "https://www.meihua.info/shots/7140276608207872",
+      "sourceName": "梅花网",
+      "sourceKind": "品牌营销",
+      "collectedAt": "2026-12-18T16:52:05.893Z",
+      "firstSeenAt": "2026-12-18T16:52:05.893Z",
+      "lastSeenAt": "2026-12-18T16:52:05.893Z"
+    },
+    {
+      "id": "db2746e8c802",
+      "title": "语言 (Languages)",
+      "type": "品牌宣发",
+      "confidence": "低",
+      "score": 64,
+      "date": "待确认",
+      "departments": [
+        "销售",
+        "营销",
+        "媒介"
+      ],
+      "sourceTier": "T1.5 美通社亚洲",
+      "stage": "官宣扩散期",
+      "query": "品牌 官宣 代言 全球",
+      "signals": [
+        "品牌宣发",
+        "全球"
+      ],
+      "object": "品牌市场部、公关公司、出海项目团队",
+      "event": "美通社亚洲出现相关节点：语言 (Languages)",
+      "opportunity": "可从品牌新品、代言官宣、季度传播和海外扩散角度切入户外投放方案。",
+      "next": "看到你们近期有传播动作，如果需要把声量扩到线下或海外，我们可以先按预算做一版户外组合。",
+      "source": "https://www.prnasia.com/",
+      "sourceName": "美通社亚洲",
+      "sourceKind": "品牌公关",
+      "collectedAt": "2026-12-18T16:52:05.893Z",
+      "firstSeenAt": "2026-07-10T01:49:01.962Z",
+      "lastSeenAt": "2026-12-18T16:52:05.893Z"
+    },
+    {
+      "id": "75460ba3aceb",
+      "title": "BSI受邀出席网络安全技术及出海合规研讨会，深度解读GDPR与Europrivacy出海合规之道",
+      "type": "二次元/IP活动",
+      "confidence": "低",
+      "score": 64,
+      "date": "2026-12-18",
+      "departments": [
+        "销售",
+        "营销",
+        "媒介"
+      ],
+      "sourceTier": "T1.5 美通社亚洲",
+      "stage": "机会观察期",
+      "query": "品牌 官宣 代言 全球",
+      "signals": [
+        "品牌宣发",
+        "出海"
+      ],
+      "object": "品牌市场部、公关公司、出海项目团队",
+      "event": "美通社亚洲出现相关节点：BSI受邀出席网络安全技术及出海合规研讨会，深度解读GDPR与Europrivacy出海合规之道",
+      "opportunity": "适合做展会前预热、现场导流、IP周年氛围、商圈屏和粉丝打卡。",
+      "next": "这个节点适合做展会和IP氛围，可以先看主会场、商圈和粉丝动线附近资源。",
+      "source": "https://www.prnasia.com/lightnews/lightnews-1-77-101314.shtml",
+      "sourceName": "美通社亚洲",
+      "sourceKind": "品牌公关",
+      "collectedAt": "2026-12-18T16:52:05.893Z",
+      "firstSeenAt": "2026-12-18T10:44:37.609Z",
+      "lastSeenAt": "2026-12-18T16:52:05.893Z"
     },
     {
       "id": "363e2fd61ce3",
@@ -3116,96 +3508,6 @@
       "sourceKind": "品牌公关",
       "collectedAt": "2026-12-18T14:51:40.326Z",
       "firstSeenAt": "2026-12-17T17:16:41.235Z",
-      "lastSeenAt": "2026-12-18T14:51:40.326Z"
-    },
-    {
-      "id": "f2c28ccfd303",
-      "title": "成毅官宣微博跨年开幕官",
-      "type": "品牌宣发",
-      "confidence": "低",
-      "score": 64,
-      "date": "待确认",
-      "departments": [
-        "销售",
-        "营销",
-        "媒介"
-      ],
-      "sourceTier": "T1.5 新浪娱乐",
-      "stage": "官宣扩散期",
-      "query": "品牌 官宣 代言 全球",
-      "signals": [
-        "品牌宣发",
-        "官宣"
-      ],
-      "object": "艺人项目方、片方、平台宣发、粉丝组织",
-      "event": "新浪娱乐出现相关节点：成毅官宣微博跨年开幕官",
-      "opportunity": "可从品牌新品、代言官宣、季度传播和海外扩散角度切入户外投放方案。",
-      "next": "看到你们近期有传播动作，如果需要把声量扩到线下或海外，我们可以先按预算做一版户外组合。",
-      "source": "https://weibo.com/1642591402/Nx3QNmtNr",
-      "sourceName": "新浪娱乐",
-      "sourceKind": "娱乐资讯",
-      "collectedAt": "2026-12-18T14:51:40.326Z",
-      "firstSeenAt": "2026-07-10T01:49:01.962Z",
-      "lastSeenAt": "2026-12-18T14:51:40.326Z"
-    },
-    {
-      "id": "1a87ddace330",
-      "title": "海澜之家 × 张雪机车达成 2027 MXGP 全球冠名合作",
-      "type": "品牌宣发",
-      "confidence": "低",
-      "score": 64,
-      "date": "2026-12-15",
-      "departments": [
-        "销售",
-        "营销",
-        "媒介"
-      ],
-      "sourceTier": "T1.5 SocialBeta",
-      "stage": "机会观察期",
-      "query": "品牌 官宣 代言 全球",
-      "signals": [
-        "品牌宣发",
-        "全球"
-      ],
-      "object": "品牌市场部、代理公司、内容营销团队",
-      "event": "SocialBeta出现相关节点：海澜之家 × 张雪机车达成 2027 MXGP 全球冠名合作",
-      "opportunity": "可从品牌新品、代言官宣、季度传播和海外扩散角度切入户外投放方案。",
-      "next": "看到你们近期有传播动作，如果需要把声量扩到线下或海外，我们可以先按预算做一版户外组合。",
-      "source": "https://socialbeta.com/campaign/29244",
-      "sourceName": "SocialBeta",
-      "sourceKind": "品牌营销",
-      "collectedAt": "2026-12-18T14:51:40.326Z",
-      "firstSeenAt": "2026-12-15T08:50:13.419Z",
-      "lastSeenAt": "2026-12-18T14:51:40.326Z"
-    },
-    {
-      "id": "ad24c8a35910",
-      "title": "基于对全球 3000 多名记者的洞察，我们将系统解析成功推介的核心策略...",
-      "type": "品牌宣发",
-      "confidence": "低",
-      "score": 64,
-      "date": "待确认",
-      "departments": [
-        "销售",
-        "营销",
-        "媒介"
-      ],
-      "sourceTier": "T1.5 美通社亚洲",
-      "stage": "官宣扩散期",
-      "query": "品牌 官宣 代言 全球",
-      "signals": [
-        "品牌宣发",
-        "全球"
-      ],
-      "object": "品牌市场部、公关公司、出海项目团队",
-      "event": "美通社亚洲出现相关节点：基于对全球 3000 多名记者的洞察，我们将系统解析成功推介的核心策略...",
-      "opportunity": "可从品牌新品、代言官宣、季度传播和海外扩散角度切入户外投放方案。",
-      "next": "看到你们近期有传播动作，如果需要把声量扩到线下或海外，我们可以先按预算做一版户外组合。",
-      "source": "https://www.prnasia.com/",
-      "sourceName": "美通社亚洲",
-      "sourceKind": "品牌公关",
-      "collectedAt": "2026-12-18T14:51:40.326Z",
-      "firstSeenAt": "2026-07-10T01:49:01.962Z",
       "lastSeenAt": "2026-12-18T14:51:40.326Z"
     },
     {
@@ -3239,36 +3541,6 @@
       "lastSeenAt": "2026-12-18T14:51:40.326Z"
     },
     {
-      "id": "355baf6f9ea6",
-      "title": "美通社官网-PR_Newswire-新闻稿发布-全球领先的企业新闻稿发布机构",
-      "type": "品牌宣发",
-      "confidence": "低",
-      "score": 64,
-      "date": "待确认",
-      "departments": [
-        "销售",
-        "营销",
-        "媒介"
-      ],
-      "sourceTier": "T1.5 美通社亚洲",
-      "stage": "官宣扩散期",
-      "query": "品牌 官宣 代言 全球",
-      "signals": [
-        "品牌宣发",
-        "全球"
-      ],
-      "object": "品牌市场部、公关公司、出海项目团队",
-      "event": "美通社亚洲出现相关节点：美通社官网-PR_Newswire-新闻稿发布-全球领先的企业新闻稿发布机构",
-      "opportunity": "可从品牌新品、代言官宣、季度传播和海外扩散角度切入户外投放方案。",
-      "next": "看到你们近期有传播动作，如果需要把声量扩到线下或海外，我们可以先按预算做一版户外组合。",
-      "source": "https://www.prnasia.com/",
-      "sourceName": "美通社亚洲",
-      "sourceKind": "品牌公关",
-      "collectedAt": "2026-12-18T14:51:40.326Z",
-      "firstSeenAt": "2026-07-10T01:49:01.962Z",
-      "lastSeenAt": "2026-12-18T14:51:40.326Z"
-    },
-    {
       "id": "ef466c836ee0",
       "title": "美团外卖暑期呈现｜小候鸟的食堂",
       "type": "品牌宣发",
@@ -3299,36 +3571,6 @@
       "lastSeenAt": "2026-12-18T14:51:40.326Z"
     },
     {
-      "id": "db2746e8c802",
-      "title": "语言 (Languages)",
-      "type": "品牌宣发",
-      "confidence": "低",
-      "score": 64,
-      "date": "待确认",
-      "departments": [
-        "销售",
-        "营销",
-        "媒介"
-      ],
-      "sourceTier": "T1.5 美通社亚洲",
-      "stage": "官宣扩散期",
-      "query": "品牌 官宣 代言 全球",
-      "signals": [
-        "品牌宣发",
-        "全球"
-      ],
-      "object": "品牌市场部、公关公司、出海项目团队",
-      "event": "美通社亚洲出现相关节点：语言 (Languages)",
-      "opportunity": "可从品牌新品、代言官宣、季度传播和海外扩散角度切入户外投放方案。",
-      "next": "看到你们近期有传播动作，如果需要把声量扩到线下或海外，我们可以先按预算做一版户外组合。",
-      "source": "https://www.prnasia.com/",
-      "sourceName": "美通社亚洲",
-      "sourceKind": "品牌公关",
-      "collectedAt": "2026-12-18T14:51:40.326Z",
-      "firstSeenAt": "2026-07-10T01:49:01.962Z",
-      "lastSeenAt": "2026-12-18T14:51:40.326Z"
-    },
-    {
       "id": "e2a9cd0a7612",
       "title": "这个天猫双11，我们做了一部真·AI漫剧",
       "type": "品牌宣发",
@@ -3356,36 +3598,6 @@
       "sourceKind": "品牌营销",
       "collectedAt": "2026-12-18T14:51:40.326Z",
       "firstSeenAt": "2026-12-11T01:23:22.099Z",
-      "lastSeenAt": "2026-12-18T14:51:40.326Z"
-    },
-    {
-      "id": "75460ba3aceb",
-      "title": "BSI受邀出席网络安全技术及出海合规研讨会，深度解读GDPR与Europrivacy出海合规之道",
-      "type": "二次元/IP活动",
-      "confidence": "低",
-      "score": 64,
-      "date": "2026-12-18",
-      "departments": [
-        "销售",
-        "营销",
-        "媒介"
-      ],
-      "sourceTier": "T1.5 美通社亚洲",
-      "stage": "机会观察期",
-      "query": "品牌 官宣 代言 全球",
-      "signals": [
-        "品牌宣发",
-        "出海"
-      ],
-      "object": "品牌市场部、公关公司、出海项目团队",
-      "event": "美通社亚洲出现相关节点：BSI受邀出席网络安全技术及出海合规研讨会，深度解读GDPR与Europrivacy出海合规之道",
-      "opportunity": "适合做展会前预热、现场导流、IP周年氛围、商圈屏和粉丝打卡。",
-      "next": "这个节点适合做展会和IP氛围，可以先看主会场、商圈和粉丝动线附近资源。",
-      "source": "https://www.prnasia.com/lightnews/lightnews-1-77-101314.shtml",
-      "sourceName": "美通社亚洲",
-      "sourceKind": "品牌公关",
-      "collectedAt": "2026-12-18T14:51:40.326Z",
-      "firstSeenAt": "2026-12-18T10:44:37.609Z",
       "lastSeenAt": "2026-12-18T14:51:40.326Z"
     },
     {
@@ -3541,36 +3753,6 @@
       "lastSeenAt": "2026-12-18T10:44:37.609Z"
     },
     {
-      "id": "b2b3db31812c",
-      "title": "[{\"name\":\"演唱会\",\"id\":\"1\"},{\"name\":\"话剧歌剧\",\"id\":\"3\"},{\"name\":\"体育比赛\",\"id\":\"6\"},{\"name\":\"儿童亲子\",\"id\":\"100\"}]",
-      "type": "线下活动窗口",
-      "confidence": "低",
-      "score": 68,
-      "date": "待确认",
-      "departments": [
-        "销售",
-        "营销",
-        "媒介"
-      ],
-      "sourceTier": "T1 大麦",
-      "stage": "演出节点期",
-      "query": "演唱会 巡回 开票 预售",
-      "signals": [
-        "演唱会节点",
-        "演唱会"
-      ],
-      "object": "艺人项目方、演出主办、粉丝站、本地品牌",
-      "event": "大麦出现相关节点：[{\"name\":\"演唱会\",\"id\":\"1\"},{\"name\":\"话剧歌剧\",\"id\":\"3\"},{\"name\":\"体育比赛\",\"id\":\"6\"},{\"name\":\"儿童亲子\",\"id\":\"100\"}]",
-      "opportunity": "可围绕快闪、门店、商圈和城市路线做导流曝光。",
-      "next": "这个线下节点可以先按城市和人流动线筛一版户外资源。",
-      "source": "https://www.damai.cn/",
-      "sourceName": "大麦",
-      "sourceKind": "票务平台",
-      "collectedAt": "2026-12-18T10:44:37.609Z",
-      "firstSeenAt": "2026-07-10T01:00:03.106Z",
-      "lastSeenAt": "2026-12-18T10:44:37.609Z"
-    },
-    {
       "id": "002630251e3b",
       "title": "ALASH「无界时间」2026 巡回演出 北京站",
       "type": "演唱会节点",
@@ -3628,68 +3810,6 @@
       "sourceKind": "票务平台",
       "collectedAt": "2026-12-18T10:44:37.609Z",
       "firstSeenAt": "2026-12-17T14:59:24.276Z",
-      "lastSeenAt": "2026-12-18T10:44:37.609Z"
-    },
-    {
-      "id": "1d0775ee1363",
-      "title": "全案服务 | 广告创意 | 线下活动",
-      "type": "品牌宣发",
-      "confidence": "低",
-      "score": 66,
-      "date": "待确认",
-      "departments": [
-        "销售",
-        "营销",
-        "媒介"
-      ],
-      "sourceTier": "T1.5 广告门",
-      "stage": "线下执行期",
-      "query": "品牌 官宣 代言 全球 快闪 打卡 门店 商圈",
-      "signals": [
-        "品牌宣发",
-        "广告",
-        "线下活动窗口",
-        "线下"
-      ],
-      "object": "品牌市场部、代理公司、公关公司",
-      "event": "广告门出现相关节点：全案服务 | 广告创意 | 线下活动",
-      "opportunity": "可从品牌新品、代言官宣、季度传播和海外扩散角度切入户外投放方案。",
-      "next": "看到你们近期有传播动作，如果需要把声量扩到线下或海外，我们可以先按预算做一版户外组合。",
-      "source": "https://www.adquan.com/",
-      "sourceName": "广告门",
-      "sourceKind": "品牌营销",
-      "collectedAt": "2026-12-18T10:44:37.609Z",
-      "firstSeenAt": "2026-09-19T14:37:30.333Z",
-      "lastSeenAt": "2026-12-18T10:44:37.609Z"
-    },
-    {
-      "id": "06b062b908ef",
-      "title": "谷粒多扛扛扛恒源祥羊羊羊 跨界联名，暖乎过冬",
-      "type": "品牌宣发",
-      "confidence": "低",
-      "score": 64,
-      "date": "待确认",
-      "departments": [
-        "销售",
-        "营销",
-        "媒介"
-      ],
-      "sourceTier": "T1.5 梅花网",
-      "stage": "机会观察期",
-      "query": "品牌 官宣 代言 全球",
-      "signals": [
-        "品牌宣发",
-        "广告"
-      ],
-      "object": "品牌市场部、代理公司、公关公司",
-      "event": "梅花网出现相关节点：谷粒多扛扛扛恒源祥羊羊羊 跨界联名，暖乎过冬",
-      "opportunity": "可从品牌新品、代言官宣、季度传播和海外扩散角度切入户外投放方案。",
-      "next": "看到你们近期有传播动作，如果需要把声量扩到线下或海外，我们可以先按预算做一版户外组合。",
-      "source": "https://www.meihua.info/shots/7136297043756032",
-      "sourceName": "梅花网",
-      "sourceKind": "品牌营销",
-      "collectedAt": "2026-12-18T10:44:37.609Z",
-      "firstSeenAt": "2026-12-16T15:34:47.179Z",
       "lastSeenAt": "2026-12-18T10:44:37.609Z"
     },
     {
@@ -4513,36 +4633,6 @@
       "lastSeenAt": "2026-12-17T17:16:41.235Z"
     },
     {
-      "id": "2d2994739aa5",
-      "title": "想象现实——蓬皮杜中心典藏展（五）",
-      "type": "线下活动窗口",
-      "confidence": "低",
-      "score": 67,
-      "date": "2026.12.18 - 2028.05.14",
-      "departments": [
-        "销售",
-        "营销",
-        "媒介"
-      ],
-      "sourceTier": "T1 猫眼演出",
-      "stage": "机会观察期",
-      "query": "漫展 展会 IP 国漫",
-      "signals": [
-        "二次元/IP活动",
-        "游戏"
-      ],
-      "object": "艺人项目方、粉丝站、本地商圈、品牌合作方",
-      "event": "猫眼演出出现相关节点：想象现实——蓬皮杜中心典藏展（五）",
-      "opportunity": "可围绕快闪、门店、商圈和城市路线做导流曝光。",
-      "next": "这个线下节点可以先按城市和人流动线筛一版户外资源。",
-      "source": "https://show.maoyan.com/",
-      "sourceName": "猫眼演出",
-      "sourceKind": "票务平台",
-      "collectedAt": "2026-12-17T17:16:41.235Z",
-      "firstSeenAt": "2026-12-14T14:59:59.709Z",
-      "lastSeenAt": "2026-12-17T17:16:41.235Z"
-    },
-    {
       "id": "58d7b8ba9730",
       "title": "云初令开播25小时热度破9500，短剧IP长剧化",
       "type": "二次元/IP活动",
@@ -4756,36 +4846,6 @@
       "sourceKind": "品牌营销",
       "collectedAt": "2026-12-17T17:16:41.235Z",
       "firstSeenAt": "2026-12-04T16:50:37.072Z",
-      "lastSeenAt": "2026-12-17T17:16:41.235Z"
-    },
-    {
-      "id": "85aaa6bc8f3f",
-      "title": "邵艺辉为亚朵星球拍了部「反内卷」品牌短片",
-      "type": "品牌宣发",
-      "confidence": "低",
-      "score": 64,
-      "date": "待确认",
-      "departments": [
-        "销售",
-        "营销",
-        "媒介"
-      ],
-      "sourceTier": "T1.5 梅花网",
-      "stage": "机会观察期",
-      "query": "品牌 官宣 代言 全球",
-      "signals": [
-        "品牌宣发",
-        "品牌"
-      ],
-      "object": "品牌市场部、代理公司、公关公司",
-      "event": "梅花网出现相关节点：邵艺辉为亚朵星球拍了部「反内卷」品牌短片",
-      "opportunity": "可从品牌新品、代言官宣、季度传播和海外扩散角度切入户外投放方案。",
-      "next": "看到你们近期有传播动作，如果需要把声量扩到线下或海外，我们可以先按预算做一版户外组合。",
-      "source": "https://www.meihua.info/shots/6975349113881600",
-      "sourceName": "梅花网",
-      "sourceKind": "品牌营销",
-      "collectedAt": "2026-12-17T17:16:41.235Z",
-      "firstSeenAt": "2026-12-10T14:54:42.059Z",
       "lastSeenAt": "2026-12-17T17:16:41.235Z"
     },
     {
@@ -8135,36 +8195,6 @@
       "lastSeenAt": "2026-12-12T19:59:18.928Z"
     },
     {
-      "id": "c20d1f00794f",
-      "title": "天猫「明日之家企划」：为家装下一个AI童话",
-      "type": "粉丝生日应援",
-      "confidence": "低",
-      "score": 66,
-      "date": "待确认",
-      "departments": [
-        "销售",
-        "营销",
-        "媒介"
-      ],
-      "sourceTier": "T1.5 梅花网",
-      "stage": "企划征集期",
-      "query": "生日 生贺 应援 招募",
-      "signals": [
-        "粉丝生日应援",
-        "企划"
-      ],
-      "object": "品牌市场部、代理公司、公关公司",
-      "event": "梅花网出现相关节点：天猫「明日之家企划」：为家装下一个AI童话",
-      "opportunity": "可切入生日屏、城市地标屏、交通媒体、主题打卡和公益联动。",
-      "next": "看到你们在筹备生日节点，如果城市和形式还没完全确定，我们可以先给一版应援组合建议。",
-      "source": "https://www.meihua.info/shots/7096665363303424",
-      "sourceName": "梅花网",
-      "sourceKind": "品牌营销",
-      "collectedAt": "2026-12-12T19:59:18.928Z",
-      "firstSeenAt": "2026-11-29T16:52:21.013Z",
-      "lastSeenAt": "2026-12-12T19:59:18.928Z"
-    },
-    {
       "id": "ebf737967549",
       "title": "零距离！互动破案！《暴雨将至2》环境式悬疑剧",
       "type": "线下活动窗口",
@@ -8618,66 +8648,6 @@
       "collectedAt": "2026-12-12T01:21:56.839Z",
       "firstSeenAt": "2026-12-08T15:49:19.034Z",
       "lastSeenAt": "2026-12-12T01:21:56.839Z"
-    },
-    {
-      "id": "12a2c6f764ea",
-      "title": "美团团购 X 洗浴指南：我们需要一个地方",
-      "type": "品牌宣发",
-      "confidence": "低",
-      "score": 64,
-      "date": "待确认",
-      "departments": [
-        "销售",
-        "营销",
-        "媒介"
-      ],
-      "sourceTier": "T1.5 梅花网",
-      "stage": "机会观察期",
-      "query": "品牌 官宣 代言 全球",
-      "signals": [
-        "品牌宣发",
-        "广告"
-      ],
-      "object": "品牌市场部、代理公司、公关公司",
-      "event": "梅花网出现相关节点：美团团购 X 洗浴指南：我们需要一个地方",
-      "opportunity": "可从品牌新品、代言官宣、季度传播和海外扩散角度切入户外投放方案。",
-      "next": "看到你们近期有传播动作，如果需要把声量扩到线下或海外，我们可以先按预算做一版户外组合。",
-      "source": "https://www.meihua.info/shots/7096659095866368",
-      "sourceName": "梅花网",
-      "sourceKind": "品牌营销",
-      "collectedAt": "2026-12-11T15:55:13.035Z",
-      "firstSeenAt": "2026-11-30T09:12:18.738Z",
-      "lastSeenAt": "2026-12-11T15:55:13.035Z"
-    },
-    {
-      "id": "b3e88bc6e2d3",
-      "title": "徐志胜时尚大片首秀：会摸鱼的人在黑五",
-      "type": "品牌宣发",
-      "confidence": "低",
-      "score": 64,
-      "date": "待确认",
-      "departments": [
-        "销售",
-        "营销",
-        "媒介"
-      ],
-      "sourceTier": "T1.5 梅花网",
-      "stage": "机会观察期",
-      "query": "品牌 官宣 代言 全球",
-      "signals": [
-        "品牌宣发",
-        "广告"
-      ],
-      "object": "品牌市场部、代理公司、公关公司",
-      "event": "梅花网出现相关节点：徐志胜时尚大片首秀：会摸鱼的人在黑五",
-      "opportunity": "可从品牌新品、代言官宣、季度传播和海外扩散角度切入户外投放方案。",
-      "next": "看到你们近期有传播动作，如果需要把声量扩到线下或海外，我们可以先按预算做一版户外组合。",
-      "source": "https://www.meihua.info/shots/7120701091447808",
-      "sourceName": "梅花网",
-      "sourceKind": "品牌营销",
-      "collectedAt": "2026-12-11T15:55:13.035Z",
-      "firstSeenAt": "2026-12-04T19:49:40.279Z",
-      "lastSeenAt": "2026-12-11T15:55:13.035Z"
     }
   ],
   "leads": [
@@ -8710,9 +8680,9 @@
       "source": "https://show.maoyan.com/",
       "sourceName": "猫眼演出",
       "sourceKind": "票务平台",
-      "collectedAt": "2026-12-18T14:51:40.326Z",
+      "collectedAt": "2026-12-18T16:52:05.893Z",
       "firstSeenAt": "2026-11-16T13:03:53.319Z",
-      "lastSeenAt": "2026-12-18T14:51:40.326Z"
+      "lastSeenAt": "2026-12-18T16:52:05.893Z"
     },
     {
       "id": "7e313f4681cf",
@@ -9005,9 +8975,9 @@
       "source": "https://show.maoyan.com/",
       "sourceName": "猫眼演出",
       "sourceKind": "票务平台",
-      "collectedAt": "2026-12-18T14:51:40.326Z",
+      "collectedAt": "2026-12-18T16:52:05.893Z",
       "firstSeenAt": "2026-12-17T06:44:50.147Z",
-      "lastSeenAt": "2026-12-18T14:51:40.326Z"
+      "lastSeenAt": "2026-12-18T16:52:05.893Z"
     },
     {
       "id": "edc8a87cb810",
@@ -9037,9 +9007,9 @@
       "source": "https://www.prnasia.com/lightnews/lightnews-1-77-101313.shtml",
       "sourceName": "美通社亚洲",
       "sourceKind": "品牌公关",
-      "collectedAt": "2026-12-18T14:51:40.326Z",
+      "collectedAt": "2026-12-18T16:52:05.893Z",
       "firstSeenAt": "2026-12-18T10:44:37.609Z",
-      "lastSeenAt": "2026-12-18T14:51:40.326Z"
+      "lastSeenAt": "2026-12-18T16:52:05.893Z"
     },
     {
       "id": "bccb78f9b22f",
@@ -9195,9 +9165,9 @@
       "source": "https://show.maoyan.com/",
       "sourceName": "猫眼演出",
       "sourceKind": "票务平台",
-      "collectedAt": "2026-12-18T14:51:40.326Z",
+      "collectedAt": "2026-12-18T16:52:05.893Z",
       "firstSeenAt": "2026-12-18T05:59:48.565Z",
-      "lastSeenAt": "2026-12-18T14:51:40.326Z"
+      "lastSeenAt": "2026-12-18T16:52:05.893Z"
     },
     {
       "id": "b6f42f8650ad",
@@ -9225,9 +9195,9 @@
       "source": "https://show.maoyan.com/",
       "sourceName": "猫眼演出",
       "sourceKind": "票务平台",
-      "collectedAt": "2026-12-18T14:51:40.326Z",
+      "collectedAt": "2026-12-18T16:52:05.893Z",
       "firstSeenAt": "2026-12-17T06:44:50.147Z",
-      "lastSeenAt": "2026-12-18T14:51:40.326Z"
+      "lastSeenAt": "2026-12-18T16:52:05.893Z"
     },
     {
       "id": "81f873ebe244",
@@ -9255,9 +9225,9 @@
       "source": "https://show.maoyan.com/",
       "sourceName": "猫眼演出",
       "sourceKind": "票务平台",
-      "collectedAt": "2026-12-18T14:51:40.326Z",
+      "collectedAt": "2026-12-18T16:52:05.893Z",
       "firstSeenAt": "2026-12-07T16:02:24.808Z",
-      "lastSeenAt": "2026-12-18T14:51:40.326Z"
+      "lastSeenAt": "2026-12-18T16:52:05.893Z"
     },
     {
       "id": "2348e72c40f9",
@@ -9285,9 +9255,9 @@
       "source": "https://show.maoyan.com/",
       "sourceName": "猫眼演出",
       "sourceKind": "票务平台",
-      "collectedAt": "2026-12-18T14:51:40.326Z",
+      "collectedAt": "2026-12-18T16:52:05.893Z",
       "firstSeenAt": "2026-12-18T14:51:40.326Z",
-      "lastSeenAt": "2026-12-18T14:51:40.326Z"
+      "lastSeenAt": "2026-12-18T16:52:05.893Z"
     },
     {
       "id": "f60451a0afc1",
