@@ -2,19 +2,19 @@
   "schemaVersion": 2,
   "name": "全球星榜潜客 HOT",
   "date": "2026-12-31",
-  "updatedAt": "2026-12-30T18:38:31.898Z",
-  "updatedAtText": "2026/12/31 02:38",
+  "updatedAt": "2026-12-31T07:31:55.453Z",
+  "updatedAtText": "2026/12/31 15:31",
   "summary": {
     "total": 30,
     "selectedTotal": 30,
-    "allTotal": 277,
-    "currentTotal": 108,
-    "newToday": 1,
+    "allTotal": 273,
+    "currentTotal": 89,
+    "newToday": 6,
     "high": 0,
     "mid": 30,
     "low": 0,
     "sourceCount": 12,
-    "healthySourceCount": 10,
+    "healthySourceCount": 9,
     "historyDays": 7
   },
   "sources": [
@@ -27,7 +27,7 @@
       "ok": true,
       "status": 200,
       "error": "",
-      "candidateCount": 42
+      "candidateCount": 39
     },
     {
       "id": "damai",
@@ -35,10 +35,10 @@
       "tier": "T1",
       "kind": "票务平台",
       "url": "https://www.damai.cn/",
-      "ok": true,
-      "status": 200,
-      "error": "",
-      "candidateCount": 1
+      "ok": false,
+      "status": 500,
+      "error": "HTTP 500",
+      "candidateCount": 0
     },
     {
       "id": "showstart",
@@ -82,7 +82,7 @@
       "ok": true,
       "status": 200,
       "error": "",
-      "candidateCount": 17
+      "candidateCount": 11
     },
     {
       "id": "socialbeta",
@@ -115,7 +115,7 @@
       "ok": true,
       "status": 200,
       "error": "",
-      "candidateCount": 6
+      "candidateCount": 5
     },
     {
       "id": "prnasia",
@@ -126,7 +126,7 @@
       "ok": true,
       "status": 200,
       "error": "",
-      "candidateCount": 11
+      "candidateCount": 8
     },
     {
       "id": "sina-ent",
@@ -137,7 +137,7 @@
       "ok": true,
       "status": 200,
       "error": "",
-      "candidateCount": 23
+      "candidateCount": 16
     },
     {
       "id": "1905-news",
@@ -181,9 +181,9 @@
       "source": "https://show.maoyan.com/",
       "sourceName": "猫眼演出",
       "sourceKind": "票务平台",
-      "collectedAt": "2026-12-30T18:38:31.898Z",
+      "collectedAt": "2026-12-31T07:31:55.453Z",
       "firstSeenAt": "2026-11-16T13:03:53.319Z",
-      "lastSeenAt": "2026-12-30T18:38:31.898Z"
+      "lastSeenAt": "2026-12-31T07:31:55.453Z"
     },
     {
       "id": "da50a7474dda",
@@ -215,9 +215,9 @@
       "source": "https://ent.sina.com.cn/m/f/2026-12-26/doc-inkfnrfk0245584.shtml",
       "sourceName": "新浪娱乐",
       "sourceKind": "娱乐资讯",
-      "collectedAt": "2026-12-30T18:38:31.898Z",
+      "collectedAt": "2026-12-31T07:31:55.453Z",
       "firstSeenAt": "2026-12-26T16:56:24.687Z",
-      "lastSeenAt": "2026-12-30T18:38:31.898Z"
+      "lastSeenAt": "2026-12-31T07:31:55.453Z"
     },
     {
       "id": "8fbb1bc5df6f",
@@ -384,38 +384,6 @@
       "lastSeenAt": "2026-12-25T07:11:06.812Z"
     },
     {
-      "id": "b40b8113c53c",
-      "title": "DOKIFES！心跳冬日庆典",
-      "type": "二次元/IP活动",
-      "confidence": "中",
-      "score": 77,
-      "date": "0.01",
-      "departments": [
-        "销售",
-        "营销",
-        "媒介"
-      ],
-      "sourceTier": "T1 秀动",
-      "stage": "演出节点期",
-      "query": "演唱会 巡回 开票 预售 漫展 展会 IP 国漫",
-      "signals": [
-        "演唱会节点",
-        "演唱会",
-        "二次元/IP活动",
-        "周年"
-      ],
-      "object": "音乐节主办、Livehouse 主办、本地商圈",
-      "event": "秀动出现相关节点：DOKIFES！心跳冬日庆典",
-      "opportunity": "适合做展会前预热、现场导流、IP周年氛围、商圈屏和粉丝打卡。",
-      "next": "这个节点适合做展会和IP氛围，可以先看主会场、商圈和粉丝动线附近资源。",
-      "source": "https://www.showstart.com/",
-      "sourceName": "秀动",
-      "sourceKind": "票务平台",
-      "collectedAt": "2026-12-24T06:53:00.026Z",
-      "firstSeenAt": "2026-12-20T05:45:51.395Z",
-      "lastSeenAt": "2026-12-24T06:53:00.026Z"
-    },
-    {
       "id": "3529c9a6e102",
       "title": "vivo V80 × ENHYPEN：用一次同频沟通，完成一场声量突围",
       "type": "品牌宣发",
@@ -443,9 +411,9 @@
       "source": "https://www.adquan.com/article/366783",
       "sourceName": "广告门",
       "sourceKind": "品牌营销",
-      "collectedAt": "2026-12-30T18:38:31.898Z",
+      "collectedAt": "2026-12-31T07:31:55.453Z",
       "firstSeenAt": "2026-12-29T12:58:00.198Z",
-      "lastSeenAt": "2026-12-30T18:38:31.898Z"
+      "lastSeenAt": "2026-12-31T07:31:55.453Z"
     },
     {
       "id": "f1ff0a6a963d",
@@ -612,9 +580,9 @@
       "source": "https://ent.sina.com.cn/m/f/2026-12-26/doc-inkfnrfz6338994.shtml",
       "sourceName": "新浪娱乐",
       "sourceKind": "娱乐资讯",
-      "collectedAt": "2026-12-30T18:38:31.898Z",
+      "collectedAt": "2026-12-31T07:31:55.453Z",
       "firstSeenAt": "2026-12-26T16:56:24.687Z",
-      "lastSeenAt": "2026-12-30T18:38:31.898Z"
+      "lastSeenAt": "2026-12-31T07:31:55.453Z"
     },
     {
       "id": "e26115f12a42",
@@ -644,9 +612,70 @@
       "source": "https://ent.sina.com.cn/m/f/2026-12-26/doc-inkfnrfz6332436.shtml",
       "sourceName": "新浪娱乐",
       "sourceKind": "娱乐资讯",
-      "collectedAt": "2026-12-30T18:38:31.898Z",
+      "collectedAt": "2026-12-31T07:31:55.453Z",
       "firstSeenAt": "2026-12-27T06:42:40.673Z",
-      "lastSeenAt": "2026-12-30T18:38:31.898Z"
+      "lastSeenAt": "2026-12-31T07:31:55.453Z"
+    },
+    {
+      "id": "486097eb9988",
+      "title": "《且看唐诗》戴敦邦沉浸式国风艺术展｜戴敦邦艺术馆新年巨制",
+      "type": "线下活动窗口",
+      "confidence": "中",
+      "score": 73,
+      "date": "2027.01.08 - 05.09",
+      "departments": [
+        "销售",
+        "营销",
+        "媒介"
+      ],
+      "sourceTier": "T1 猫眼演出",
+      "stage": "开票窗口期",
+      "query": "漫展 展会 IP 国漫",
+      "signals": [
+        "二次元/IP活动",
+        "游戏",
+        "嘉年华"
+      ],
+      "object": "艺人项目方、粉丝站、本地商圈、品牌合作方",
+      "event": "猫眼演出出现相关节点：《且看唐诗》戴敦邦沉浸式国风艺术展｜戴敦邦艺术馆新年巨制",
+      "opportunity": "可围绕快闪、门店、商圈和城市路线做导流曝光。",
+      "next": "这个线下节点可以先按城市和人流动线筛一版户外资源。",
+      "source": "https://show.maoyan.com/",
+      "sourceName": "猫眼演出",
+      "sourceKind": "票务平台",
+      "collectedAt": "2026-12-31T07:31:55.453Z",
+      "firstSeenAt": "2026-12-31T07:31:55.453Z",
+      "lastSeenAt": "2026-12-31T07:31:55.453Z"
+    },
+    {
+      "id": "f34eb3304ba4",
+      "title": "【情人节专场】“真的爱你”致敬Beyond黄家驹摇滚演唱会",
+      "type": "二次元/IP活动",
+      "confidence": "中",
+      "score": 73,
+      "date": "2027.02.14",
+      "departments": [
+        "销售",
+        "营销",
+        "媒介"
+      ],
+      "sourceTier": "T1 猫眼演出",
+      "stage": "开票窗口期",
+      "query": "演唱会 巡回 开票 预售",
+      "signals": [
+        "演唱会节点",
+        "演唱会"
+      ],
+      "object": "艺人项目方、粉丝站、本地商圈、品牌合作方",
+      "event": "猫眼演出出现相关节点：【情人节专场】“真的爱你”致敬Beyond黄家驹摇滚演唱会",
+      "opportunity": "适合做展会前预热、现场导流、IP周年氛围、商圈屏和粉丝打卡。",
+      "next": "这个节点适合做展会和IP氛围，可以先看主会场、商圈和粉丝动线附近资源。",
+      "source": "https://show.maoyan.com/",
+      "sourceName": "猫眼演出",
+      "sourceKind": "票务平台",
+      "collectedAt": "2026-12-31T07:31:55.453Z",
+      "firstSeenAt": "2026-12-31T07:31:55.453Z",
+      "lastSeenAt": "2026-12-31T07:31:55.453Z"
     },
     {
       "id": "01bc64f711f7",
@@ -678,36 +707,6 @@
       "sourceKind": "品牌营销",
       "collectedAt": "2026-12-30T18:38:31.898Z",
       "firstSeenAt": "2026-12-21T06:35:57.113Z",
-      "lastSeenAt": "2026-12-30T18:38:31.898Z"
-    },
-    {
-      "id": "b506d0e4c472",
-      "title": "声声不息2027-港乐经典金曲新年演唱会",
-      "type": "二次元/IP活动",
-      "confidence": "中",
-      "score": 73,
-      "date": "2027.02.11",
-      "departments": [
-        "销售",
-        "营销",
-        "媒介"
-      ],
-      "sourceTier": "T1 猫眼演出",
-      "stage": "开票窗口期",
-      "query": "演唱会 巡回 开票 预售",
-      "signals": [
-        "演唱会节点",
-        "演唱会"
-      ],
-      "object": "艺人项目方、粉丝站、本地商圈、品牌合作方",
-      "event": "猫眼演出出现相关节点：声声不息2027-港乐经典金曲新年演唱会",
-      "opportunity": "适合做展会前预热、现场导流、IP周年氛围、商圈屏和粉丝打卡。",
-      "next": "这个节点适合做展会和IP氛围，可以先看主会场、商圈和粉丝动线附近资源。",
-      "source": "https://show.maoyan.com/",
-      "sourceName": "猫眼演出",
-      "sourceKind": "票务平台",
-      "collectedAt": "2026-12-30T18:38:31.898Z",
-      "firstSeenAt": "2026-12-22T11:59:05.716Z",
       "lastSeenAt": "2026-12-30T18:38:31.898Z"
     },
     {
@@ -801,9 +800,9 @@
       "source": "https://ent.sina.com.cn/m/f/2026-12-29/doc-inkfvach1186629.shtml",
       "sourceName": "新浪娱乐",
       "sourceKind": "娱乐资讯",
-      "collectedAt": "2026-12-30T18:38:31.898Z",
+      "collectedAt": "2026-12-31T07:31:55.453Z",
       "firstSeenAt": "2026-12-29T12:58:00.198Z",
-      "lastSeenAt": "2026-12-30T18:38:31.898Z"
+      "lastSeenAt": "2026-12-31T07:31:55.453Z"
     },
     {
       "id": "ddf04f90a186",
@@ -831,9 +830,9 @@
       "source": "https://show.maoyan.com/",
       "sourceName": "猫眼演出",
       "sourceKind": "票务平台",
-      "collectedAt": "2026-12-30T18:38:31.898Z",
+      "collectedAt": "2026-12-31T07:31:55.453Z",
       "firstSeenAt": "2026-12-30T15:57:04.138Z",
-      "lastSeenAt": "2026-12-30T18:38:31.898Z"
+      "lastSeenAt": "2026-12-31T07:31:55.453Z"
     },
     {
       "id": "1ca0ebcdee48",
@@ -861,9 +860,9 @@
       "source": "https://show.maoyan.com/",
       "sourceName": "猫眼演出",
       "sourceKind": "票务平台",
-      "collectedAt": "2026-12-30T18:38:31.898Z",
+      "collectedAt": "2026-12-31T07:31:55.453Z",
       "firstSeenAt": "2026-12-30T07:27:56.970Z",
-      "lastSeenAt": "2026-12-30T18:38:31.898Z"
+      "lastSeenAt": "2026-12-31T07:31:55.453Z"
     },
     {
       "id": "3889f732a340",
@@ -1093,7 +1092,7 @@
       "type": "线下活动窗口",
       "confidence": "中",
       "score": 70,
-      "date": "2026.12.31 - 2027.01.31",
+      "date": "2027.01.01 - 2027.01.31",
       "departments": [
         "销售",
         "营销",
@@ -1113,9 +1112,9 @@
       "source": "https://show.maoyan.com/",
       "sourceName": "猫眼演出",
       "sourceKind": "票务平台",
-      "collectedAt": "2026-12-30T18:38:31.898Z",
+      "collectedAt": "2026-12-31T07:31:55.453Z",
       "firstSeenAt": "2026-12-25T15:37:08.623Z",
-      "lastSeenAt": "2026-12-30T18:38:31.898Z"
+      "lastSeenAt": "2026-12-31T07:31:55.453Z"
     }
   ],
   "allItems": [
@@ -1148,9 +1147,9 @@
       "source": "https://show.maoyan.com/",
       "sourceName": "猫眼演出",
       "sourceKind": "票务平台",
-      "collectedAt": "2026-12-30T18:38:31.898Z",
+      "collectedAt": "2026-12-31T07:31:55.453Z",
       "firstSeenAt": "2026-11-16T13:03:53.319Z",
-      "lastSeenAt": "2026-12-30T18:38:31.898Z"
+      "lastSeenAt": "2026-12-31T07:31:55.453Z"
     },
     {
       "id": "da50a7474dda",
@@ -1182,9 +1181,9 @@
       "source": "https://ent.sina.com.cn/m/f/2026-12-26/doc-inkfnrfk0245584.shtml",
       "sourceName": "新浪娱乐",
       "sourceKind": "娱乐资讯",
-      "collectedAt": "2026-12-30T18:38:31.898Z",
+      "collectedAt": "2026-12-31T07:31:55.453Z",
       "firstSeenAt": "2026-12-26T16:56:24.687Z",
-      "lastSeenAt": "2026-12-30T18:38:31.898Z"
+      "lastSeenAt": "2026-12-31T07:31:55.453Z"
     },
     {
       "id": "3529c9a6e102",
@@ -1214,9 +1213,9 @@
       "source": "https://www.adquan.com/article/366783",
       "sourceName": "广告门",
       "sourceKind": "品牌营销",
-      "collectedAt": "2026-12-30T18:38:31.898Z",
+      "collectedAt": "2026-12-31T07:31:55.453Z",
       "firstSeenAt": "2026-12-29T12:58:00.198Z",
-      "lastSeenAt": "2026-12-30T18:38:31.898Z"
+      "lastSeenAt": "2026-12-31T07:31:55.453Z"
     },
     {
       "id": "29ae95865e17",
@@ -1246,9 +1245,9 @@
       "source": "https://ent.sina.com.cn/m/f/2026-12-26/doc-inkfnrfz6338994.shtml",
       "sourceName": "新浪娱乐",
       "sourceKind": "娱乐资讯",
-      "collectedAt": "2026-12-30T18:38:31.898Z",
+      "collectedAt": "2026-12-31T07:31:55.453Z",
       "firstSeenAt": "2026-12-26T16:56:24.687Z",
-      "lastSeenAt": "2026-12-30T18:38:31.898Z"
+      "lastSeenAt": "2026-12-31T07:31:55.453Z"
     },
     {
       "id": "e26115f12a42",
@@ -1278,9 +1277,2579 @@
       "source": "https://ent.sina.com.cn/m/f/2026-12-26/doc-inkfnrfz6332436.shtml",
       "sourceName": "新浪娱乐",
       "sourceKind": "娱乐资讯",
-      "collectedAt": "2026-12-30T18:38:31.898Z",
+      "collectedAt": "2026-12-31T07:31:55.453Z",
       "firstSeenAt": "2026-12-27T06:42:40.673Z",
-      "lastSeenAt": "2026-12-30T18:38:31.898Z"
+      "lastSeenAt": "2026-12-31T07:31:55.453Z"
+    },
+    {
+      "id": "486097eb9988",
+      "title": "《且看唐诗》戴敦邦沉浸式国风艺术展｜戴敦邦艺术馆新年巨制",
+      "type": "线下活动窗口",
+      "confidence": "中",
+      "score": 73,
+      "date": "2027.01.08 - 05.09",
+      "departments": [
+        "销售",
+        "营销",
+        "媒介"
+      ],
+      "sourceTier": "T1 猫眼演出",
+      "stage": "开票窗口期",
+      "query": "漫展 展会 IP 国漫",
+      "signals": [
+        "二次元/IP活动",
+        "游戏",
+        "嘉年华"
+      ],
+      "object": "艺人项目方、粉丝站、本地商圈、品牌合作方",
+      "event": "猫眼演出出现相关节点：《且看唐诗》戴敦邦沉浸式国风艺术展｜戴敦邦艺术馆新年巨制",
+      "opportunity": "可围绕快闪、门店、商圈和城市路线做导流曝光。",
+      "next": "这个线下节点可以先按城市和人流动线筛一版户外资源。",
+      "source": "https://show.maoyan.com/",
+      "sourceName": "猫眼演出",
+      "sourceKind": "票务平台",
+      "collectedAt": "2026-12-31T07:31:55.453Z",
+      "firstSeenAt": "2026-12-31T07:31:55.453Z",
+      "lastSeenAt": "2026-12-31T07:31:55.453Z"
+    },
+    {
+      "id": "f34eb3304ba4",
+      "title": "【情人节专场】“真的爱你”致敬Beyond黄家驹摇滚演唱会",
+      "type": "二次元/IP活动",
+      "confidence": "中",
+      "score": 73,
+      "date": "2027.02.14",
+      "departments": [
+        "销售",
+        "营销",
+        "媒介"
+      ],
+      "sourceTier": "T1 猫眼演出",
+      "stage": "开票窗口期",
+      "query": "演唱会 巡回 开票 预售",
+      "signals": [
+        "演唱会节点",
+        "演唱会"
+      ],
+      "object": "艺人项目方、粉丝站、本地商圈、品牌合作方",
+      "event": "猫眼演出出现相关节点：【情人节专场】“真的爱你”致敬Beyond黄家驹摇滚演唱会",
+      "opportunity": "适合做展会前预热、现场导流、IP周年氛围、商圈屏和粉丝打卡。",
+      "next": "这个节点适合做展会和IP氛围，可以先看主会场、商圈和粉丝动线附近资源。",
+      "source": "https://show.maoyan.com/",
+      "sourceName": "猫眼演出",
+      "sourceKind": "票务平台",
+      "collectedAt": "2026-12-31T07:31:55.453Z",
+      "firstSeenAt": "2026-12-31T07:31:55.453Z",
+      "lastSeenAt": "2026-12-31T07:31:55.453Z"
+    },
+    {
+      "id": "16f2d3bde011",
+      "title": "《异形》独立新电影开发中 瓦尼契克担任主创",
+      "type": "品牌宣发",
+      "confidence": "中",
+      "score": 72,
+      "date": "待确认",
+      "departments": [
+        "销售",
+        "营销",
+        "媒介"
+      ],
+      "sourceTier": "T1.5 新浪娱乐",
+      "stage": "官宣扩散期",
+      "query": "品牌 官宣 代言 全球 定档 开播 预告 主演",
+      "signals": [
+        "品牌宣发",
+        "官宣",
+        "剧集/内容宣发",
+        "定档",
+        "预告"
+      ],
+      "object": "艺人项目方、片方、平台宣发、粉丝组织",
+      "event": "新浪娱乐出现相关节点：《异形》独立新电影开发中 瓦尼契克担任主创",
+      "opportunity": "可从品牌新品、代言官宣、季度传播和海外扩散角度切入户外投放方案。",
+      "next": "看到你们近期有传播动作，如果需要把声量扩到线下或海外，我们可以先按预算做一版户外组合。",
+      "source": "https://ent.sina.com.cn/m/f/2026-12-29/doc-inkfvach1186629.shtml",
+      "sourceName": "新浪娱乐",
+      "sourceKind": "娱乐资讯",
+      "collectedAt": "2026-12-31T07:31:55.453Z",
+      "firstSeenAt": "2026-12-29T12:58:00.198Z",
+      "lastSeenAt": "2026-12-31T07:31:55.453Z"
+    },
+    {
+      "id": "ddf04f90a186",
+      "title": "演艺厅高清放映 - 《死魂灵》",
+      "type": "线下活动窗口",
+      "confidence": "中",
+      "score": 72,
+      "date": "2027.02.11",
+      "departments": [
+        "销售",
+        "营销",
+        "媒介"
+      ],
+      "sourceTier": "T1 猫眼演出",
+      "stage": "开票窗口期",
+      "query": "漫展 展会 IP 国漫",
+      "signals": [
+        "二次元/IP活动",
+        "周年"
+      ],
+      "object": "艺人项目方、粉丝站、本地商圈、品牌合作方",
+      "event": "猫眼演出出现相关节点：演艺厅高清放映 - 《死魂灵》",
+      "opportunity": "可围绕快闪、门店、商圈和城市路线做导流曝光。",
+      "next": "这个线下节点可以先按城市和人流动线筛一版户外资源。",
+      "source": "https://show.maoyan.com/",
+      "sourceName": "猫眼演出",
+      "sourceKind": "票务平台",
+      "collectedAt": "2026-12-31T07:31:55.453Z",
+      "firstSeenAt": "2026-12-30T15:57:04.138Z",
+      "lastSeenAt": "2026-12-31T07:31:55.453Z"
+    },
+    {
+      "id": "1ca0ebcdee48",
+      "title": "演艺厅高清放映 -《罗杰斯与汉默斯坦80周年纪念音乐会》",
+      "type": "线下活动窗口",
+      "confidence": "中",
+      "score": 72,
+      "date": "2027.02.08",
+      "departments": [
+        "销售",
+        "营销",
+        "媒介"
+      ],
+      "sourceTier": "T1 猫眼演出",
+      "stage": "开票窗口期",
+      "query": "漫展 展会 IP 国漫",
+      "signals": [
+        "二次元/IP活动",
+        "周年"
+      ],
+      "object": "艺人项目方、粉丝站、本地商圈、品牌合作方",
+      "event": "猫眼演出出现相关节点：演艺厅高清放映 -《罗杰斯与汉默斯坦80周年纪念音乐会》",
+      "opportunity": "可围绕快闪、门店、商圈和城市路线做导流曝光。",
+      "next": "这个线下节点可以先按城市和人流动线筛一版户外资源。",
+      "source": "https://show.maoyan.com/",
+      "sourceName": "猫眼演出",
+      "sourceKind": "票务平台",
+      "collectedAt": "2026-12-31T07:31:55.453Z",
+      "firstSeenAt": "2026-12-30T07:27:56.970Z",
+      "lastSeenAt": "2026-12-31T07:31:55.453Z"
+    },
+    {
+      "id": "2975b64d355b",
+      "title": "【外滩必打卡|亲子特惠】魔法儿童剧《魔法与物理奇妙秀》|沉浸互动|爆笑200％上海外滩专场",
+      "type": "线下活动窗口",
+      "confidence": "中",
+      "score": 70,
+      "date": "2027.01.01 - 2027.01.31",
+      "departments": [
+        "销售",
+        "营销",
+        "媒介"
+      ],
+      "sourceTier": "T1 猫眼演出",
+      "stage": "线下执行期",
+      "query": "快闪 打卡 门店 商圈",
+      "signals": [
+        "线下活动窗口",
+        "打卡"
+      ],
+      "object": "艺人项目方、粉丝站、本地商圈、品牌合作方",
+      "event": "猫眼演出出现相关节点：【外滩必打卡|亲子特惠】魔法儿童剧《魔法与物理奇妙秀》|沉浸互动|爆笑200％上海外滩专场",
+      "opportunity": "可围绕快闪、门店、商圈和城市路线做导流曝光。",
+      "next": "这个线下节点可以先按城市和人流动线筛一版户外资源。",
+      "source": "https://show.maoyan.com/",
+      "sourceName": "猫眼演出",
+      "sourceKind": "票务平台",
+      "collectedAt": "2026-12-31T07:31:55.453Z",
+      "firstSeenAt": "2026-12-25T15:37:08.623Z",
+      "lastSeenAt": "2026-12-31T07:31:55.453Z"
+    },
+    {
+      "id": "690ba214b848",
+      "title": "《谭咏麟与您「刻骨铭心」巡回演唱会 - 终极篇》上海站",
+      "type": "演唱会节点",
+      "confidence": "低",
+      "score": 69,
+      "date": "2026.12.31",
+      "departments": [
+        "销售",
+        "营销",
+        "媒介"
+      ],
+      "sourceTier": "T1 猫眼演出",
+      "stage": "演出节点期",
+      "query": "演唱会 巡回 开票 预售",
+      "signals": [
+        "演唱会节点",
+        "演唱会",
+        "巡回"
+      ],
+      "object": "艺人项目方、粉丝站、本地商圈、品牌合作方",
+      "event": "猫眼演出出现相关节点：《谭咏麟与您「刻骨铭心」巡回演唱会 - 终极篇》上海站",
+      "opportunity": "场馆周边、城市欢迎屏、商圈打卡、品牌联动和粉丝二现场氛围都可以切入。",
+      "next": "看到这个演出节点，如果你们需要城市氛围或场馆周边曝光，我们可以先整理一版可执行点位。",
+      "source": "https://show.maoyan.com/",
+      "sourceName": "猫眼演出",
+      "sourceKind": "票务平台",
+      "collectedAt": "2026-12-31T07:31:55.453Z",
+      "firstSeenAt": "2026-12-17T11:11:36.236Z",
+      "lastSeenAt": "2026-12-31T07:31:55.453Z"
+    },
+    {
+      "id": "7bb0679c1034",
+      "title": "2027动力火车“一路向前”巡回演唱会-上海站",
+      "type": "演唱会节点",
+      "confidence": "低",
+      "score": 69,
+      "date": "2027.02.27",
+      "departments": [
+        "销售",
+        "营销",
+        "媒介"
+      ],
+      "sourceTier": "T1 猫眼演出",
+      "stage": "演出节点期",
+      "query": "演唱会 巡回 开票 预售",
+      "signals": [
+        "演唱会节点",
+        "演唱会",
+        "巡回"
+      ],
+      "object": "艺人项目方、粉丝站、本地商圈、品牌合作方",
+      "event": "猫眼演出出现相关节点：2027动力火车“一路向前”巡回演唱会-上海站",
+      "opportunity": "场馆周边、城市欢迎屏、商圈打卡、品牌联动和粉丝二现场氛围都可以切入。",
+      "next": "看到这个演出节点，如果你们需要城市氛围或场馆周边曝光，我们可以先整理一版可执行点位。",
+      "source": "https://show.maoyan.com/",
+      "sourceName": "猫眼演出",
+      "sourceKind": "票务平台",
+      "collectedAt": "2026-12-31T07:31:55.453Z",
+      "firstSeenAt": "2026-12-29T07:47:22.517Z",
+      "lastSeenAt": "2026-12-31T07:31:55.453Z"
+    },
+    {
+      "id": "407e9516f3f0",
+      "title": "曾沛慈《礼物》巡回演唱会 上海站",
+      "type": "演唱会节点",
+      "confidence": "低",
+      "score": 69,
+      "date": "2027.03.20",
+      "departments": [
+        "销售",
+        "营销",
+        "媒介"
+      ],
+      "sourceTier": "T1 猫眼演出",
+      "stage": "演出节点期",
+      "query": "演唱会 巡回 开票 预售",
+      "signals": [
+        "演唱会节点",
+        "演唱会",
+        "巡回"
+      ],
+      "object": "艺人项目方、粉丝站、本地商圈、品牌合作方",
+      "event": "猫眼演出出现相关节点：曾沛慈《礼物》巡回演唱会 上海站",
+      "opportunity": "场馆周边、城市欢迎屏、商圈打卡、品牌联动和粉丝二现场氛围都可以切入。",
+      "next": "看到这个演出节点，如果你们需要城市氛围或场馆周边曝光，我们可以先整理一版可执行点位。",
+      "source": "https://show.maoyan.com/",
+      "sourceName": "猫眼演出",
+      "sourceKind": "票务平台",
+      "collectedAt": "2026-12-31T07:31:55.453Z",
+      "firstSeenAt": "2026-12-11T15:55:13.035Z",
+      "lastSeenAt": "2026-12-31T07:31:55.453Z"
+    },
+    {
+      "id": "665887ce981a",
+      "title": "梁咏琪 LOVE GiGi爱自己 巡回演唱会-上海站",
+      "type": "演唱会节点",
+      "confidence": "低",
+      "score": 69,
+      "date": "2027.01.09",
+      "departments": [
+        "销售",
+        "营销",
+        "媒介"
+      ],
+      "sourceTier": "T1 猫眼演出",
+      "stage": "演出节点期",
+      "query": "演唱会 巡回 开票 预售",
+      "signals": [
+        "演唱会节点",
+        "演唱会",
+        "巡回"
+      ],
+      "object": "艺人项目方、粉丝站、本地商圈、品牌合作方",
+      "event": "猫眼演出出现相关节点：梁咏琪 LOVE GiGi爱自己 巡回演唱会-上海站",
+      "opportunity": "场馆周边、城市欢迎屏、商圈打卡、品牌联动和粉丝二现场氛围都可以切入。",
+      "next": "看到这个演出节点，如果你们需要城市氛围或场馆周边曝光，我们可以先整理一版可执行点位。",
+      "source": "https://show.maoyan.com/",
+      "sourceName": "猫眼演出",
+      "sourceKind": "票务平台",
+      "collectedAt": "2026-12-31T07:31:55.453Z",
+      "firstSeenAt": "2026-11-25T09:21:02.990Z",
+      "lastSeenAt": "2026-12-31T07:31:55.453Z"
+    },
+    {
+      "id": "c5408989c0a2",
+      "title": "上海LIVERSE音宇宙艺术中心",
+      "type": "演唱会节点",
+      "confidence": "低",
+      "score": 69,
+      "date": "2027.03.20",
+      "departments": [
+        "销售",
+        "营销",
+        "媒介"
+      ],
+      "sourceTier": "T1 猫眼演出",
+      "stage": "演出节点期",
+      "query": "演唱会 巡回 开票 预售",
+      "signals": [
+        "演唱会节点",
+        "演唱会",
+        "巡回"
+      ],
+      "object": "艺人项目方、粉丝站、本地商圈、品牌合作方",
+      "event": "猫眼演出出现相关节点：上海LIVERSE音宇宙艺术中心",
+      "opportunity": "场馆周边、城市欢迎屏、商圈打卡、品牌联动和粉丝二现场氛围都可以切入。",
+      "next": "看到这个演出节点，如果你们需要城市氛围或场馆周边曝光，我们可以先整理一版可执行点位。",
+      "source": "https://show.maoyan.com/",
+      "sourceName": "猫眼演出",
+      "sourceKind": "票务平台",
+      "collectedAt": "2026-12-31T07:31:55.453Z",
+      "firstSeenAt": "2026-12-24T06:53:00.026Z",
+      "lastSeenAt": "2026-12-31T07:31:55.453Z"
+    },
+    {
+      "id": "f8b9e99e4bc7",
+      "title": "VISA｜中国建设银行龙卡VISA信用卡倾情呈献 About Life刘德华巡回演唱会-上海站",
+      "type": "演唱会节点",
+      "confidence": "低",
+      "score": 69,
+      "date": "2027.02.13 - 02.28",
+      "departments": [
+        "销售",
+        "营销",
+        "媒介"
+      ],
+      "sourceTier": "T1 猫眼演出",
+      "stage": "演出节点期",
+      "query": "演唱会 巡回 开票 预售",
+      "signals": [
+        "演唱会节点",
+        "演唱会",
+        "巡回"
+      ],
+      "object": "艺人项目方、粉丝站、本地商圈、品牌合作方",
+      "event": "猫眼演出出现相关节点：VISA｜中国建设银行龙卡VISA信用卡倾情呈献 About Life刘德华巡回演唱会-上海站",
+      "opportunity": "场馆周边、城市欢迎屏、商圈打卡、品牌联动和粉丝二现场氛围都可以切入。",
+      "next": "看到这个演出节点，如果你们需要城市氛围或场馆周边曝光，我们可以先整理一版可执行点位。",
+      "source": "https://show.maoyan.com/",
+      "sourceName": "猫眼演出",
+      "sourceKind": "票务平台",
+      "collectedAt": "2026-12-31T07:31:55.453Z",
+      "firstSeenAt": "2026-12-26T06:51:18.784Z",
+      "lastSeenAt": "2026-12-31T07:31:55.453Z"
+    },
+    {
+      "id": "174b92d1d46d",
+      "title": "“同唱一首歌”一场爱国情怀表达浪潮的世界级挑战",
+      "type": "二次元/IP活动",
+      "confidence": "低",
+      "score": 68,
+      "date": "待确认",
+      "departments": [
+        "销售",
+        "营销",
+        "媒介"
+      ],
+      "sourceTier": "T1.5 广告门",
+      "stage": "机会观察期",
+      "query": "品牌 官宣 代言 全球 漫展 展会 IP 国漫",
+      "signals": [
+        "品牌宣发",
+        "品牌",
+        "二次元/IP活动",
+        "游戏"
+      ],
+      "object": "品牌市场部、代理公司、公关公司",
+      "event": "广告门出现相关节点：“同唱一首歌”一场爱国情怀表达浪潮的世界级挑战",
+      "opportunity": "适合做展会前预热、现场导流、IP周年氛围、商圈屏和粉丝打卡。",
+      "next": "这个节点适合做展会和IP氛围，可以先看主会场、商圈和粉丝动线附近资源。",
+      "source": "https://www.adquan.com/article/289962",
+      "sourceName": "广告门",
+      "sourceKind": "品牌营销",
+      "collectedAt": "2026-12-31T07:31:55.453Z",
+      "firstSeenAt": "2026-12-16T03:37:54.620Z",
+      "lastSeenAt": "2026-12-31T07:31:55.453Z"
+    },
+    {
+      "id": "b3bae109ff16",
+      "title": "《卢浮镌韵 法国皇家雕版艺术展》(上海)",
+      "type": "线下活动窗口",
+      "confidence": "低",
+      "score": 68,
+      "date": "2027.02.20 / 02.21",
+      "departments": [
+        "销售",
+        "营销",
+        "媒介"
+      ],
+      "sourceTier": "T1 猫眼演出",
+      "stage": "机会观察期",
+      "query": "漫展 展会 IP 国漫",
+      "signals": [
+        "二次元/IP活动",
+        "游戏",
+        "嘉年华"
+      ],
+      "object": "艺人项目方、粉丝站、本地商圈、品牌合作方",
+      "event": "猫眼演出出现相关节点：《卢浮镌韵 法国皇家雕版艺术展》(上海)",
+      "opportunity": "可围绕快闪、门店、商圈和城市路线做导流曝光。",
+      "next": "这个线下节点可以先按城市和人流动线筛一版户外资源。",
+      "source": "https://show.maoyan.com/",
+      "sourceName": "猫眼演出",
+      "sourceKind": "票务平台",
+      "collectedAt": "2026-12-31T07:31:55.453Z",
+      "firstSeenAt": "2026-12-31T07:31:55.453Z",
+      "lastSeenAt": "2026-12-31T07:31:55.453Z"
+    },
+    {
+      "id": "4e2c3d837a46",
+      "title": "《上海•「进行时」2027山鬼演唱会-上海站》",
+      "type": "演唱会节点",
+      "confidence": "低",
+      "score": 68,
+      "date": "2027.01.16",
+      "departments": [
+        "销售",
+        "营销",
+        "媒介"
+      ],
+      "sourceTier": "T1 猫眼演出",
+      "stage": "演出节点期",
+      "query": "演唱会 巡回 开票 预售",
+      "signals": [
+        "演唱会节点",
+        "演唱会"
+      ],
+      "object": "艺人项目方、粉丝站、本地商圈、品牌合作方",
+      "event": "猫眼演出出现相关节点：《上海•「进行时」2027山鬼演唱会-上海站》",
+      "opportunity": "场馆周边、城市欢迎屏、商圈打卡、品牌联动和粉丝二现场氛围都可以切入。",
+      "next": "看到这个演出节点，如果你们需要城市氛围或场馆周边曝光，我们可以先整理一版可执行点位。",
+      "source": "https://show.maoyan.com/",
+      "sourceName": "猫眼演出",
+      "sourceKind": "票务平台",
+      "collectedAt": "2026-12-31T07:31:55.453Z",
+      "firstSeenAt": "2026-12-20T05:45:51.395Z",
+      "lastSeenAt": "2026-12-31T07:31:55.453Z"
+    },
+    {
+      "id": "31ae5fa25b81",
+      "title": "《我只在乎你》海派邓丽君吕雅芬专场演唱会",
+      "type": "线下活动窗口",
+      "confidence": "低",
+      "score": 68,
+      "date": "2027.01.16",
+      "departments": [
+        "销售",
+        "营销",
+        "媒介"
+      ],
+      "sourceTier": "T1 猫眼演出",
+      "stage": "演出节点期",
+      "query": "演唱会 巡回 开票 预售",
+      "signals": [
+        "演唱会节点",
+        "演唱会"
+      ],
+      "object": "艺人项目方、粉丝站、本地商圈、品牌合作方",
+      "event": "猫眼演出出现相关节点：《我只在乎你》海派邓丽君吕雅芬专场演唱会",
+      "opportunity": "可围绕快闪、门店、商圈和城市路线做导流曝光。",
+      "next": "这个线下节点可以先按城市和人流动线筛一版户外资源。",
+      "source": "https://show.maoyan.com/",
+      "sourceName": "猫眼演出",
+      "sourceKind": "票务平台",
+      "collectedAt": "2026-12-31T07:31:55.453Z",
+      "firstSeenAt": "2026-12-16T03:37:54.620Z",
+      "lastSeenAt": "2026-12-31T07:31:55.453Z"
+    },
+    {
+      "id": "e1225426cc87",
+      "title": "『我怀念的』2027跨年演唱会｜千禧年起2000-2026年TOP金曲大赏-北京站",
+      "type": "演唱会节点",
+      "confidence": "低",
+      "score": 68,
+      "date": "待确认",
+      "departments": [
+        "销售",
+        "营销",
+        "媒介"
+      ],
+      "sourceTier": "T1 秀动",
+      "stage": "演出节点期",
+      "query": "演唱会 巡回 开票 预售",
+      "signals": [
+        "演唱会节点",
+        "演唱会"
+      ],
+      "object": "音乐节主办、Livehouse 主办、本地商圈",
+      "event": "秀动出现相关节点：『我怀念的』2027跨年演唱会｜千禧年起2000-2026年TOP金曲大赏-北京站",
+      "opportunity": "场馆周边、城市欢迎屏、商圈打卡、品牌联动和粉丝二现场氛围都可以切入。",
+      "next": "看到这个演出节点，如果你们需要城市氛围或场馆周边曝光，我们可以先整理一版可执行点位。",
+      "source": "https://www.showstart.com/",
+      "sourceName": "秀动",
+      "sourceKind": "票务平台",
+      "collectedAt": "2026-12-31T07:31:55.453Z",
+      "firstSeenAt": "2026-12-28T13:36:09.358Z",
+      "lastSeenAt": "2026-12-31T07:31:55.453Z"
+    },
+    {
+      "id": "d874ef8ecfe9",
+      "title": "『最初的梦想』2027跨年演唱会｜千禧年起2000-2026年TOP金曲大赏-上海站",
+      "type": "演唱会节点",
+      "confidence": "低",
+      "score": 68,
+      "date": "2027.02.11",
+      "departments": [
+        "销售",
+        "营销",
+        "媒介"
+      ],
+      "sourceTier": "T1 猫眼演出",
+      "stage": "演出节点期",
+      "query": "演唱会 巡回 开票 预售",
+      "signals": [
+        "演唱会节点",
+        "演唱会"
+      ],
+      "object": "艺人项目方、粉丝站、本地商圈、品牌合作方",
+      "event": "猫眼演出出现相关节点：『最初的梦想』2027跨年演唱会｜千禧年起2000-2026年TOP金曲大赏-上海站",
+      "opportunity": "场馆周边、城市欢迎屏、商圈打卡、品牌联动和粉丝二现场氛围都可以切入。",
+      "next": "看到这个演出节点，如果你们需要城市氛围或场馆周边曝光，我们可以先整理一版可执行点位。",
+      "source": "https://show.maoyan.com/",
+      "sourceName": "猫眼演出",
+      "sourceKind": "票务平台",
+      "collectedAt": "2026-12-31T07:31:55.453Z",
+      "firstSeenAt": "2026-12-17T06:44:50.147Z",
+      "lastSeenAt": "2026-12-31T07:31:55.453Z"
+    },
+    {
+      "id": "cd6a81e2ae8a",
+      "title": "【给未来的自己】2027新年演唱会，一起321，此刻将来我们万岁！（北京站）",
+      "type": "演唱会节点",
+      "confidence": "低",
+      "score": 68,
+      "date": "待确认",
+      "departments": [
+        "销售",
+        "营销",
+        "媒介"
+      ],
+      "sourceTier": "T1 秀动",
+      "stage": "演出节点期",
+      "query": "演唱会 巡回 开票 预售",
+      "signals": [
+        "演唱会节点",
+        "演唱会"
+      ],
+      "object": "音乐节主办、Livehouse 主办、本地商圈",
+      "event": "秀动出现相关节点：【给未来的自己】2027新年演唱会，一起321，此刻将来我们万岁！（北京站）",
+      "opportunity": "场馆周边、城市欢迎屏、商圈打卡、品牌联动和粉丝二现场氛围都可以切入。",
+      "next": "看到这个演出节点，如果你们需要城市氛围或场馆周边曝光，我们可以先整理一版可执行点位。",
+      "source": "https://www.showstart.com/",
+      "sourceName": "秀动",
+      "sourceKind": "票务平台",
+      "collectedAt": "2026-12-31T07:31:55.453Z",
+      "firstSeenAt": "2026-12-29T12:58:00.198Z",
+      "lastSeenAt": "2026-12-31T07:31:55.453Z"
+    },
+    {
+      "id": "29e7c3a22139",
+      "title": "2026-2027赛季中国男子篮球职业联赛CBA-杭州赛区浙商证券主场比赛",
+      "type": "演唱会节点",
+      "confidence": "低",
+      "score": 68,
+      "date": "2027.01.03 / 01.06",
+      "departments": [
+        "销售",
+        "营销",
+        "媒介"
+      ],
+      "sourceTier": "T1 猫眼演出",
+      "stage": "演出节点期",
+      "query": "演唱会 巡回 开票 预售",
+      "signals": [
+        "演唱会节点",
+        "体育场"
+      ],
+      "object": "艺人项目方、粉丝站、本地商圈、品牌合作方",
+      "event": "猫眼演出出现相关节点：2026-2027赛季中国男子篮球职业联赛CBA-杭州赛区浙商证券主场比赛",
+      "opportunity": "场馆周边、城市欢迎屏、商圈打卡、品牌联动和粉丝二现场氛围都可以切入。",
+      "next": "看到这个演出节点，如果你们需要城市氛围或场馆周边曝光，我们可以先整理一版可执行点位。",
+      "source": "https://show.maoyan.com/",
+      "sourceName": "猫眼演出",
+      "sourceKind": "票务平台",
+      "collectedAt": "2026-12-31T07:31:55.453Z",
+      "firstSeenAt": "2026-12-30T12:10:37.650Z",
+      "lastSeenAt": "2026-12-31T07:31:55.453Z"
+    },
+    {
+      "id": "79bcec6d3ad4",
+      "title": "2027 跨年倒计时演唱会『共赴美好时光』经典情歌 & 流行金曲狂欢夜-上海站",
+      "type": "演唱会节点",
+      "confidence": "低",
+      "score": 68,
+      "date": "2027.05.29 - 06.06",
+      "departments": [
+        "销售",
+        "营销",
+        "媒介"
+      ],
+      "sourceTier": "T1 猫眼演出",
+      "stage": "演出节点期",
+      "query": "演唱会 巡回 开票 预售",
+      "signals": [
+        "演唱会节点",
+        "演唱会"
+      ],
+      "object": "艺人项目方、粉丝站、本地商圈、品牌合作方",
+      "event": "猫眼演出出现相关节点：2027 跨年倒计时演唱会『共赴美好时光』经典情歌 & 流行金曲狂欢夜-上海站",
+      "opportunity": "场馆周边、城市欢迎屏、商圈打卡、品牌联动和粉丝二现场氛围都可以切入。",
+      "next": "看到这个演出节点，如果你们需要城市氛围或场馆周边曝光，我们可以先整理一版可执行点位。",
+      "source": "https://show.maoyan.com/",
+      "sourceName": "猫眼演出",
+      "sourceKind": "票务平台",
+      "collectedAt": "2026-12-31T07:31:55.453Z",
+      "firstSeenAt": "2026-12-17T06:44:50.147Z",
+      "lastSeenAt": "2026-12-31T07:31:55.453Z"
+    },
+    {
+      "id": "25c265d131e6",
+      "title": "2027 Light UP重燃巅峰演唱会-上海站",
+      "type": "演唱会节点",
+      "confidence": "低",
+      "score": 68,
+      "date": "2027.01.16",
+      "departments": [
+        "销售",
+        "营销",
+        "媒介"
+      ],
+      "sourceTier": "T1 猫眼演出",
+      "stage": "演出节点期",
+      "query": "演唱会 巡回 开票 预售",
+      "signals": [
+        "演唱会节点",
+        "演唱会"
+      ],
+      "object": "艺人项目方、粉丝站、本地商圈、品牌合作方",
+      "event": "猫眼演出出现相关节点：2027 Light UP重燃巅峰演唱会-上海站",
+      "opportunity": "场馆周边、城市欢迎屏、商圈打卡、品牌联动和粉丝二现场氛围都可以切入。",
+      "next": "看到这个演出节点，如果你们需要城市氛围或场馆周边曝光，我们可以先整理一版可执行点位。",
+      "source": "https://show.maoyan.com/",
+      "sourceName": "猫眼演出",
+      "sourceKind": "票务平台",
+      "collectedAt": "2026-12-31T07:31:55.453Z",
+      "firstSeenAt": "2026-12-18T05:59:48.565Z",
+      "lastSeenAt": "2026-12-31T07:31:55.453Z"
+    },
+    {
+      "id": "5e3fd186865e",
+      "title": "2027跨年狂欢&倒计时【派对动物】演唱会，地表最嗨，你你你你要跳舞吗！（北京站）",
+      "type": "演唱会节点",
+      "confidence": "低",
+      "score": 68,
+      "date": "待确认",
+      "departments": [
+        "销售",
+        "营销",
+        "媒介"
+      ],
+      "sourceTier": "T1 秀动",
+      "stage": "演出节点期",
+      "query": "演唱会 巡回 开票 预售",
+      "signals": [
+        "演唱会节点",
+        "演唱会"
+      ],
+      "object": "音乐节主办、Livehouse 主办、本地商圈",
+      "event": "秀动出现相关节点：2027跨年狂欢&倒计时【派对动物】演唱会，地表最嗨，你你你你要跳舞吗！（北京站）",
+      "opportunity": "场馆周边、城市欢迎屏、商圈打卡、品牌联动和粉丝二现场氛围都可以切入。",
+      "next": "看到这个演出节点，如果你们需要城市氛围或场馆周边曝光，我们可以先整理一版可执行点位。",
+      "source": "https://www.showstart.com/",
+      "sourceName": "秀动",
+      "sourceKind": "票务平台",
+      "collectedAt": "2026-12-31T07:31:55.453Z",
+      "firstSeenAt": "2026-12-27T15:14:41.847Z",
+      "lastSeenAt": "2026-12-31T07:31:55.453Z"
+    },
+    {
+      "id": "7c042cec9442",
+      "title": "2027跨年演唱会《美好的时光》—北京站",
+      "type": "演唱会节点",
+      "confidence": "低",
+      "score": 68,
+      "date": "待确认",
+      "departments": [
+        "销售",
+        "营销",
+        "媒介"
+      ],
+      "sourceTier": "T1 秀动",
+      "stage": "演出节点期",
+      "query": "演唱会 巡回 开票 预售",
+      "signals": [
+        "演唱会节点",
+        "演唱会"
+      ],
+      "object": "音乐节主办、Livehouse 主办、本地商圈",
+      "event": "秀动出现相关节点：2027跨年演唱会《美好的时光》—北京站",
+      "opportunity": "场馆周边、城市欢迎屏、商圈打卡、品牌联动和粉丝二现场氛围都可以切入。",
+      "next": "看到这个演出节点，如果你们需要城市氛围或场馆周边曝光，我们可以先整理一版可执行点位。",
+      "source": "https://www.showstart.com/",
+      "sourceName": "秀动",
+      "sourceKind": "票务平台",
+      "collectedAt": "2026-12-31T07:31:55.453Z",
+      "firstSeenAt": "2026-12-27T15:14:41.847Z",
+      "lastSeenAt": "2026-12-31T07:31:55.453Z"
+    },
+    {
+      "id": "e47acb0c0bd9",
+      "title": "2027跨年演唱会「最美好的相遇」北京站",
+      "type": "演唱会节点",
+      "confidence": "低",
+      "score": 68,
+      "date": "待确认",
+      "departments": [
+        "销售",
+        "营销",
+        "媒介"
+      ],
+      "sourceTier": "T1 秀动",
+      "stage": "演出节点期",
+      "query": "演唱会 巡回 开票 预售",
+      "signals": [
+        "演唱会节点",
+        "演唱会"
+      ],
+      "object": "音乐节主办、Livehouse 主办、本地商圈",
+      "event": "秀动出现相关节点：2027跨年演唱会「最美好的相遇」北京站",
+      "opportunity": "场馆周边、城市欢迎屏、商圈打卡、品牌联动和粉丝二现场氛围都可以切入。",
+      "next": "看到这个演出节点，如果你们需要城市氛围或场馆周边曝光，我们可以先整理一版可执行点位。",
+      "source": "https://www.showstart.com/",
+      "sourceName": "秀动",
+      "sourceKind": "票务平台",
+      "collectedAt": "2026-12-31T07:31:55.453Z",
+      "firstSeenAt": "2026-12-27T15:14:41.847Z",
+      "lastSeenAt": "2026-12-31T07:31:55.453Z"
+    },
+    {
+      "id": "1d3fd51a47fb",
+      "title": "2027跨年演唱会『最美的期待』华语金曲狂欢夜-上海站",
+      "type": "演唱会节点",
+      "confidence": "低",
+      "score": 68,
+      "date": "2026.12.31",
+      "departments": [
+        "销售",
+        "营销",
+        "媒介"
+      ],
+      "sourceTier": "T1 猫眼演出",
+      "stage": "演出节点期",
+      "query": "演唱会 巡回 开票 预售",
+      "signals": [
+        "演唱会节点",
+        "演唱会"
+      ],
+      "object": "艺人项目方、粉丝站、本地商圈、品牌合作方",
+      "event": "猫眼演出出现相关节点：2027跨年演唱会『最美的期待』华语金曲狂欢夜-上海站",
+      "opportunity": "场馆周边、城市欢迎屏、商圈打卡、品牌联动和粉丝二现场氛围都可以切入。",
+      "next": "看到这个演出节点，如果你们需要城市氛围或场馆周边曝光，我们可以先整理一版可执行点位。",
+      "source": "https://show.maoyan.com/",
+      "sourceName": "猫眼演出",
+      "sourceKind": "票务平台",
+      "collectedAt": "2026-12-31T07:31:55.453Z",
+      "firstSeenAt": "2026-12-17T06:44:50.147Z",
+      "lastSeenAt": "2026-12-31T07:31:55.453Z"
+    },
+    {
+      "id": "14e43650b061",
+      "title": "2027年做好GEO：既要AI“能见度”，也要消费者“能信度”",
+      "type": "二次元/IP活动",
+      "confidence": "低",
+      "score": 68,
+      "date": "2026/12/28",
+      "departments": [
+        "销售",
+        "营销",
+        "媒介"
+      ],
+      "sourceTier": "T1.5 广告门",
+      "stage": "机会观察期",
+      "query": "品牌 官宣 代言 全球 漫展 展会 IP 国漫",
+      "signals": [
+        "品牌宣发",
+        "品牌",
+        "二次元/IP活动",
+        "IP"
+      ],
+      "object": "品牌市场部、代理公司、公关公司",
+      "event": "广告门出现相关节点：2027年做好GEO：既要AI“能见度”，也要消费者“能信度”",
+      "opportunity": "适合做展会前预热、现场导流、IP周年氛围、商圈屏和粉丝打卡。",
+      "next": "这个节点适合做展会和IP氛围，可以先看主会场、商圈和粉丝动线附近资源。",
+      "source": "https://www.adquan.com/article/366760",
+      "sourceName": "广告门",
+      "sourceKind": "品牌营销",
+      "collectedAt": "2026-12-31T07:31:55.453Z",
+      "firstSeenAt": "2026-12-28T07:33:44.086Z",
+      "lastSeenAt": "2026-12-31T07:31:55.453Z"
+    },
+    {
+      "id": "39d05956c854",
+      "title": "2027新年演唱会「以爱之名」·北京站",
+      "type": "演唱会节点",
+      "confidence": "低",
+      "score": 68,
+      "date": "待确认",
+      "departments": [
+        "销售",
+        "营销",
+        "媒介"
+      ],
+      "sourceTier": "T1 秀动",
+      "stage": "演出节点期",
+      "query": "演唱会 巡回 开票 预售",
+      "signals": [
+        "演唱会节点",
+        "演唱会"
+      ],
+      "object": "音乐节主办、Livehouse 主办、本地商圈",
+      "event": "秀动出现相关节点：2027新年演唱会「以爱之名」·北京站",
+      "opportunity": "场馆周边、城市欢迎屏、商圈打卡、品牌联动和粉丝二现场氛围都可以切入。",
+      "next": "看到这个演出节点，如果你们需要城市氛围或场馆周边曝光，我们可以先整理一版可执行点位。",
+      "source": "https://www.showstart.com/",
+      "sourceName": "秀动",
+      "sourceKind": "票务平台",
+      "collectedAt": "2026-12-31T07:31:55.453Z",
+      "firstSeenAt": "2026-12-27T15:14:41.847Z",
+      "lastSeenAt": "2026-12-31T07:31:55.453Z"
+    },
+    {
+      "id": "5b95e0cf7898",
+      "title": "从村口打到国际机场 , 千问办公杀疯了！",
+      "type": "二次元/IP活动",
+      "confidence": "低",
+      "score": 68,
+      "date": "2026/12/28",
+      "departments": [
+        "销售",
+        "营销",
+        "媒介"
+      ],
+      "sourceTier": "T1.5 广告门",
+      "stage": "机会观察期",
+      "query": "品牌 官宣 代言 全球 漫展 展会 IP 国漫",
+      "signals": [
+        "品牌宣发",
+        "广告",
+        "二次元/IP活动",
+        "IP"
+      ],
+      "object": "品牌市场部、代理公司、公关公司",
+      "event": "广告门出现相关节点：从村口打到国际机场 , 千问办公杀疯了！",
+      "opportunity": "适合做展会前预热、现场导流、IP周年氛围、商圈屏和粉丝打卡。",
+      "next": "这个节点适合做展会和IP氛围，可以先看主会场、商圈和粉丝动线附近资源。",
+      "source": "https://www.adquan.com/article/366762",
+      "sourceName": "广告门",
+      "sourceKind": "品牌营销",
+      "collectedAt": "2026-12-31T07:31:55.453Z",
+      "firstSeenAt": "2026-12-28T07:33:44.086Z",
+      "lastSeenAt": "2026-12-31T07:31:55.453Z"
+    },
+    {
+      "id": "fcf0e0ff052c",
+      "title": "跨年演唱会【第25小时】@朝阳-千禧年历年金曲串烧&2027跨年倒计时（北京站）",
+      "type": "演唱会节点",
+      "confidence": "低",
+      "score": 68,
+      "date": "待确认",
+      "departments": [
+        "销售",
+        "营销",
+        "媒介"
+      ],
+      "sourceTier": "T1 秀动",
+      "stage": "演出节点期",
+      "query": "演唱会 巡回 开票 预售",
+      "signals": [
+        "演唱会节点",
+        "演唱会"
+      ],
+      "object": "音乐节主办、Livehouse 主办、本地商圈",
+      "event": "秀动出现相关节点：跨年演唱会【第25小时】@朝阳-千禧年历年金曲串烧&2027跨年倒计时（北京站）",
+      "opportunity": "场馆周边、城市欢迎屏、商圈打卡、品牌联动和粉丝二现场氛围都可以切入。",
+      "next": "看到这个演出节点，如果你们需要城市氛围或场馆周边曝光，我们可以先整理一版可执行点位。",
+      "source": "https://www.showstart.com/",
+      "sourceName": "秀动",
+      "sourceKind": "票务平台",
+      "collectedAt": "2026-12-31T07:31:55.453Z",
+      "firstSeenAt": "2026-12-27T15:14:41.847Z",
+      "lastSeenAt": "2026-12-31T07:31:55.453Z"
+    },
+    {
+      "id": "960befa9f8ad",
+      "title": "上海第二届世界树动漫游戏嘉年华",
+      "type": "线下活动窗口",
+      "confidence": "低",
+      "score": 68,
+      "date": "2027.01.08 - 05.09",
+      "departments": [
+        "销售",
+        "营销",
+        "媒介"
+      ],
+      "sourceTier": "T1 猫眼演出",
+      "stage": "机会观察期",
+      "query": "漫展 展会 IP 国漫",
+      "signals": [
+        "二次元/IP活动",
+        "游戏",
+        "嘉年华"
+      ],
+      "object": "艺人项目方、粉丝站、本地商圈、品牌合作方",
+      "event": "猫眼演出出现相关节点：上海第二届世界树动漫游戏嘉年华",
+      "opportunity": "可围绕快闪、门店、商圈和城市路线做导流曝光。",
+      "next": "这个线下节点可以先按城市和人流动线筛一版户外资源。",
+      "source": "https://show.maoyan.com/",
+      "sourceName": "猫眼演出",
+      "sourceKind": "票务平台",
+      "collectedAt": "2026-12-31T07:31:55.453Z",
+      "firstSeenAt": "2026-12-31T07:31:55.453Z",
+      "lastSeenAt": "2026-12-31T07:31:55.453Z"
+    },
+    {
+      "id": "ea918e504923",
+      "title": "上海京剧院2027年新年演唱会",
+      "type": "演唱会节点",
+      "confidence": "低",
+      "score": 68,
+      "date": "2027.01.01",
+      "departments": [
+        "销售",
+        "营销",
+        "媒介"
+      ],
+      "sourceTier": "T1 猫眼演出",
+      "stage": "演出节点期",
+      "query": "演唱会 巡回 开票 预售",
+      "signals": [
+        "演唱会节点",
+        "演唱会"
+      ],
+      "object": "艺人项目方、粉丝站、本地商圈、品牌合作方",
+      "event": "猫眼演出出现相关节点：上海京剧院2027年新年演唱会",
+      "opportunity": "场馆周边、城市欢迎屏、商圈打卡、品牌联动和粉丝二现场氛围都可以切入。",
+      "next": "看到这个演出节点，如果你们需要城市氛围或场馆周边曝光，我们可以先整理一版可执行点位。",
+      "source": "https://show.maoyan.com/",
+      "sourceName": "猫眼演出",
+      "sourceKind": "票务平台",
+      "collectedAt": "2026-12-31T07:31:55.453Z",
+      "firstSeenAt": "2026-12-09T12:07:49.892Z",
+      "lastSeenAt": "2026-12-31T07:31:55.453Z"
+    },
+    {
+      "id": "b506d0e4c472",
+      "title": "声声不息2027-港乐经典金曲新年演唱会",
+      "type": "演唱会节点",
+      "confidence": "低",
+      "score": 68,
+      "date": "2027.02.14",
+      "departments": [
+        "销售",
+        "营销",
+        "媒介"
+      ],
+      "sourceTier": "T1 猫眼演出",
+      "stage": "演出节点期",
+      "query": "演唱会 巡回 开票 预售",
+      "signals": [
+        "演唱会节点",
+        "演唱会"
+      ],
+      "object": "艺人项目方、粉丝站、本地商圈、品牌合作方",
+      "event": "猫眼演出出现相关节点：声声不息2027-港乐经典金曲新年演唱会",
+      "opportunity": "场馆周边、城市欢迎屏、商圈打卡、品牌联动和粉丝二现场氛围都可以切入。",
+      "next": "看到这个演出节点，如果你们需要城市氛围或场馆周边曝光，我们可以先整理一版可执行点位。",
+      "source": "https://show.maoyan.com/",
+      "sourceName": "猫眼演出",
+      "sourceKind": "票务平台",
+      "collectedAt": "2026-12-31T07:31:55.453Z",
+      "firstSeenAt": "2026-12-22T11:59:05.716Z",
+      "lastSeenAt": "2026-12-31T07:31:55.453Z"
+    },
+    {
+      "id": "4399386b7dc6",
+      "title": "腾讯游戏人生助力品牌商户生意“增长战役”，免费转化游戏用户成为你的顾客！",
+      "type": "二次元/IP活动",
+      "confidence": "低",
+      "score": 68,
+      "date": "待确认",
+      "departments": [
+        "销售",
+        "营销",
+        "媒介"
+      ],
+      "sourceTier": "T1.5 广告门",
+      "stage": "机会观察期",
+      "query": "品牌 官宣 代言 全球 漫展 展会 IP 国漫",
+      "signals": [
+        "品牌宣发",
+        "品牌",
+        "二次元/IP活动",
+        "游戏"
+      ],
+      "object": "品牌市场部、代理公司、公关公司",
+      "event": "广告门出现相关节点：腾讯游戏人生助力品牌商户生意“增长战役”，免费转化游戏用户成为你的顾客！",
+      "opportunity": "适合做展会前预热、现场导流、IP周年氛围、商圈屏和粉丝打卡。",
+      "next": "这个节点适合做展会和IP氛围，可以先看主会场、商圈和粉丝动线附近资源。",
+      "source": "https://www.adquan.com/article/304042",
+      "sourceName": "广告门",
+      "sourceKind": "品牌营销",
+      "collectedAt": "2026-12-31T07:31:55.453Z",
+      "firstSeenAt": "2026-12-16T03:37:54.620Z",
+      "lastSeenAt": "2026-12-31T07:31:55.453Z"
+    },
+    {
+      "id": "fd364c058c24",
+      "title": "星巴克究竟在联名物料里藏了多少创意？",
+      "type": "二次元/IP活动",
+      "confidence": "低",
+      "score": 68,
+      "date": "2026/12/28",
+      "departments": [
+        "销售",
+        "营销",
+        "媒介"
+      ],
+      "sourceTier": "T1.5 广告门",
+      "stage": "机会观察期",
+      "query": "品牌 官宣 代言 全球 漫展 展会 IP 国漫",
+      "signals": [
+        "品牌宣发",
+        "品牌",
+        "二次元/IP活动",
+        "IP"
+      ],
+      "object": "品牌市场部、代理公司、公关公司",
+      "event": "广告门出现相关节点：星巴克究竟在联名物料里藏了多少创意？",
+      "opportunity": "适合做展会前预热、现场导流、IP周年氛围、商圈屏和粉丝打卡。",
+      "next": "这个节点适合做展会和IP氛围，可以先看主会场、商圈和粉丝动线附近资源。",
+      "source": "https://www.adquan.com/article/366761",
+      "sourceName": "广告门",
+      "sourceKind": "品牌营销",
+      "collectedAt": "2026-12-31T07:31:55.453Z",
+      "firstSeenAt": "2026-12-28T07:33:44.086Z",
+      "lastSeenAt": "2026-12-31T07:31:55.453Z"
+    },
+    {
+      "id": "1727c1780820",
+      "title": "杨策《Infinite无限》新专辑巡演 北京站",
+      "type": "演唱会节点",
+      "confidence": "低",
+      "score": 68,
+      "date": "待确认",
+      "departments": [
+        "销售",
+        "营销",
+        "媒介"
+      ],
+      "sourceTier": "T1 秀动",
+      "stage": "演出节点期",
+      "query": "演唱会 巡回 开票 预售",
+      "signals": [
+        "演唱会节点",
+        "演唱会"
+      ],
+      "object": "音乐节主办、Livehouse 主办、本地商圈",
+      "event": "秀动出现相关节点：杨策《Infinite无限》新专辑巡演 北京站",
+      "opportunity": "场馆周边、城市欢迎屏、商圈打卡、品牌联动和粉丝二现场氛围都可以切入。",
+      "next": "看到这个演出节点，如果你们需要城市氛围或场馆周边曝光，我们可以先整理一版可执行点位。",
+      "source": "https://www.showstart.com/",
+      "sourceName": "秀动",
+      "sourceKind": "票务平台",
+      "collectedAt": "2026-12-31T07:31:55.453Z",
+      "firstSeenAt": "2026-12-27T15:14:41.847Z",
+      "lastSeenAt": "2026-12-31T07:31:55.453Z"
+    },
+    {
+      "id": "b34009546d6a",
+      "title": "【上海首演】开心麻花首部爆笑循环大戏《回魂耶》",
+      "type": "二次元/IP活动",
+      "confidence": "低",
+      "score": 67,
+      "date": "2027.03.20",
+      "departments": [
+        "销售",
+        "营销",
+        "媒介"
+      ],
+      "sourceTier": "T1 猫眼演出",
+      "stage": "机会观察期",
+      "query": "漫展 展会 IP 国漫",
+      "signals": [
+        "二次元/IP活动",
+        "国漫"
+      ],
+      "object": "艺人项目方、粉丝站、本地商圈、品牌合作方",
+      "event": "猫眼演出出现相关节点：【上海首演】开心麻花首部爆笑循环大戏《回魂耶》",
+      "opportunity": "适合做展会前预热、现场导流、IP周年氛围、商圈屏和粉丝打卡。",
+      "next": "这个节点适合做展会和IP氛围，可以先看主会场、商圈和粉丝动线附近资源。",
+      "source": "https://show.maoyan.com/",
+      "sourceName": "猫眼演出",
+      "sourceKind": "票务平台",
+      "collectedAt": "2026-12-31T07:31:55.453Z",
+      "firstSeenAt": "2026-12-29T07:47:22.517Z",
+      "lastSeenAt": "2026-12-31T07:31:55.453Z"
+    },
+    {
+      "id": "a39fca14c4ba",
+      "title": "古影沉浸式互动游戏剧场 《1941·新和医院》",
+      "type": "线下活动窗口",
+      "confidence": "低",
+      "score": 67,
+      "date": "2026.11.01 - 12.31",
+      "departments": [
+        "销售",
+        "营销",
+        "媒介"
+      ],
+      "sourceTier": "T1 猫眼演出",
+      "stage": "机会观察期",
+      "query": "漫展 展会 IP 国漫",
+      "signals": [
+        "二次元/IP活动",
+        "游戏"
+      ],
+      "object": "艺人项目方、粉丝站、本地商圈、品牌合作方",
+      "event": "猫眼演出出现相关节点：古影沉浸式互动游戏剧场 《1941·新和医院》",
+      "opportunity": "可围绕快闪、门店、商圈和城市路线做导流曝光。",
+      "next": "这个线下节点可以先按城市和人流动线筛一版户外资源。",
+      "source": "https://show.maoyan.com/",
+      "sourceName": "猫眼演出",
+      "sourceKind": "票务平台",
+      "collectedAt": "2026-12-31T07:31:55.453Z",
+      "firstSeenAt": "2026-11-12T07:50:10.687Z",
+      "lastSeenAt": "2026-12-31T07:31:55.453Z"
+    },
+    {
+      "id": "25f172516afd",
+      "title": "临港少年宫童梦剧场 | 玩库科学知识儿童剧《人体秘境大救援》",
+      "type": "线下活动窗口",
+      "confidence": "低",
+      "score": 67,
+      "date": "2027.04.02 - 04.11",
+      "departments": [
+        "销售",
+        "营销",
+        "媒介"
+      ],
+      "sourceTier": "T1 猫眼演出",
+      "stage": "机会观察期",
+      "query": "漫展 展会 IP 国漫",
+      "signals": [
+        "二次元/IP活动",
+        "国漫"
+      ],
+      "object": "艺人项目方、粉丝站、本地商圈、品牌合作方",
+      "event": "猫眼演出出现相关节点：临港少年宫童梦剧场 | 玩库科学知识儿童剧《人体秘境大救援》",
+      "opportunity": "可围绕快闪、门店、商圈和城市路线做导流曝光。",
+      "next": "这个线下节点可以先按城市和人流动线筛一版户外资源。",
+      "source": "https://show.maoyan.com/",
+      "sourceName": "猫眼演出",
+      "sourceKind": "票务平台",
+      "collectedAt": "2026-12-31T07:31:55.453Z",
+      "firstSeenAt": "2026-12-29T07:47:22.517Z",
+      "lastSeenAt": "2026-12-31T07:31:55.453Z"
+    },
+    {
+      "id": "9ba38a218e51",
+      "title": "数字一大·初心之旅+力量之源·信仰堡垒联票",
+      "type": "二次元/IP活动",
+      "confidence": "低",
+      "score": 67,
+      "date": "2026.12.31",
+      "departments": [
+        "销售",
+        "营销",
+        "媒介"
+      ],
+      "sourceTier": "T1 猫眼演出",
+      "stage": "机会观察期",
+      "query": "漫展 展会 IP 国漫",
+      "signals": [
+        "二次元/IP活动",
+        "ONLY"
+      ],
+      "object": "艺人项目方、粉丝站、本地商圈、品牌合作方",
+      "event": "猫眼演出出现相关节点：数字一大·初心之旅+力量之源·信仰堡垒联票",
+      "opportunity": "适合做展会前预热、现场导流、IP周年氛围、商圈屏和粉丝打卡。",
+      "next": "这个节点适合做展会和IP氛围，可以先看主会场、商圈和粉丝动线附近资源。",
+      "source": "https://show.maoyan.com/",
+      "sourceName": "猫眼演出",
+      "sourceKind": "票务平台",
+      "collectedAt": "2026-12-31T07:31:55.453Z",
+      "firstSeenAt": "2026-12-24T06:53:00.026Z",
+      "lastSeenAt": "2026-12-31T07:31:55.453Z"
+    },
+    {
+      "id": "a9fb85a96dd5",
+      "title": "王者荣耀Only",
+      "type": "二次元/IP活动",
+      "confidence": "低",
+      "score": 67,
+      "date": "2026.12.22 - 2027.12.31",
+      "departments": [
+        "销售",
+        "营销",
+        "媒介"
+      ],
+      "sourceTier": "T1 猫眼演出",
+      "stage": "机会观察期",
+      "query": "漫展 展会 IP 国漫",
+      "signals": [
+        "二次元/IP活动",
+        "ONLY"
+      ],
+      "object": "艺人项目方、粉丝站、本地商圈、品牌合作方",
+      "event": "猫眼演出出现相关节点：王者荣耀Only",
+      "opportunity": "适合做展会前预热、现场导流、IP周年氛围、商圈屏和粉丝打卡。",
+      "next": "这个节点适合做展会和IP氛围，可以先看主会场、商圈和粉丝动线附近资源。",
+      "source": "https://show.maoyan.com/",
+      "sourceName": "猫眼演出",
+      "sourceKind": "票务平台",
+      "collectedAt": "2026-12-31T07:31:55.453Z",
+      "firstSeenAt": "2026-12-21T12:13:48.494Z",
+      "lastSeenAt": "2026-12-31T07:31:55.453Z"
+    },
+    {
+      "id": "ea7b6a5e3715",
+      "title": "新世纪福音战士·30周年纪念活动-上海新世界E展空间",
+      "type": "二次元/IP活动",
+      "confidence": "低",
+      "score": 67,
+      "date": "2027.01.02 / 01.03",
+      "departments": [
+        "销售",
+        "营销",
+        "媒介"
+      ],
+      "sourceTier": "T1 猫眼演出",
+      "stage": "机会观察期",
+      "query": "漫展 展会 IP 国漫",
+      "signals": [
+        "二次元/IP活动",
+        "周年"
+      ],
+      "object": "艺人项目方、粉丝站、本地商圈、品牌合作方",
+      "event": "猫眼演出出现相关节点：新世纪福音战士·30周年纪念活动-上海新世界E展空间",
+      "opportunity": "适合做展会前预热、现场导流、IP周年氛围、商圈屏和粉丝打卡。",
+      "next": "这个节点适合做展会和IP氛围，可以先看主会场、商圈和粉丝动线附近资源。",
+      "source": "https://show.maoyan.com/",
+      "sourceName": "猫眼演出",
+      "sourceKind": "票务平台",
+      "collectedAt": "2026-12-31T07:31:55.453Z",
+      "firstSeenAt": "2026-08-23T02:17:14.308Z",
+      "lastSeenAt": "2026-12-31T07:31:55.453Z"
+    },
+    {
+      "id": "22032f21552b",
+      "title": "演艺厅高清放映 - 《弗兰肯斯坦》",
+      "type": "线下活动窗口",
+      "confidence": "低",
+      "score": 67,
+      "date": "2027.02.08",
+      "departments": [
+        "销售",
+        "营销",
+        "媒介"
+      ],
+      "sourceTier": "T1 猫眼演出",
+      "stage": "机会观察期",
+      "query": "漫展 展会 IP 国漫",
+      "signals": [
+        "二次元/IP活动",
+        "周年"
+      ],
+      "object": "艺人项目方、粉丝站、本地商圈、品牌合作方",
+      "event": "猫眼演出出现相关节点：演艺厅高清放映 - 《弗兰肯斯坦》",
+      "opportunity": "可围绕快闪、门店、商圈和城市路线做导流曝光。",
+      "next": "这个线下节点可以先按城市和人流动线筛一版户外资源。",
+      "source": "https://show.maoyan.com/",
+      "sourceName": "猫眼演出",
+      "sourceKind": "票务平台",
+      "collectedAt": "2026-12-31T07:31:55.453Z",
+      "firstSeenAt": "2026-12-30T07:27:56.970Z",
+      "lastSeenAt": "2026-12-31T07:31:55.453Z"
+    },
+    {
+      "id": "ddd19049143c",
+      "title": "阅文国漫2.5次元《狐妖小红娘》粉丝剧第一部互动版上海站",
+      "type": "线下活动窗口",
+      "confidence": "低",
+      "score": 67,
+      "date": "2027.01.24",
+      "departments": [
+        "销售",
+        "营销",
+        "媒介"
+      ],
+      "sourceTier": "T1 猫眼演出",
+      "stage": "机会观察期",
+      "query": "漫展 展会 IP 国漫",
+      "signals": [
+        "二次元/IP活动",
+        "国漫"
+      ],
+      "object": "艺人项目方、粉丝站、本地商圈、品牌合作方",
+      "event": "猫眼演出出现相关节点：阅文国漫2.5次元《狐妖小红娘》粉丝剧第一部互动版上海站",
+      "opportunity": "可围绕快闪、门店、商圈和城市路线做导流曝光。",
+      "next": "这个线下节点可以先按城市和人流动线筛一版户外资源。",
+      "source": "https://show.maoyan.com/",
+      "sourceName": "猫眼演出",
+      "sourceKind": "票务平台",
+      "collectedAt": "2026-12-31T07:31:55.453Z",
+      "firstSeenAt": "2026-12-29T07:47:22.517Z",
+      "lastSeenAt": "2026-12-31T07:31:55.453Z"
+    },
+    {
+      "id": "2ebb47133ddc",
+      "title": "Art Shanghai 欧洲国家珍藏展-外滩源壹号",
+      "type": "线下活动窗口",
+      "confidence": "低",
+      "score": 67,
+      "date": "2027.01.01 - 02.28",
+      "departments": [
+        "销售",
+        "营销",
+        "媒介"
+      ],
+      "sourceTier": "T1 猫眼演出",
+      "stage": "机会观察期",
+      "query": "漫展 展会 IP 国漫",
+      "signals": [
+        "二次元/IP活动",
+        "游戏"
+      ],
+      "object": "艺人项目方、粉丝站、本地商圈、品牌合作方",
+      "event": "猫眼演出出现相关节点：Art Shanghai 欧洲国家珍藏展-外滩源壹号",
+      "opportunity": "可围绕快闪、门店、商圈和城市路线做导流曝光。",
+      "next": "这个线下节点可以先按城市和人流动线筛一版户外资源。",
+      "source": "https://show.maoyan.com/",
+      "sourceName": "猫眼演出",
+      "sourceKind": "票务平台",
+      "collectedAt": "2026-12-31T07:31:55.453Z",
+      "firstSeenAt": "2026-12-05T16:59:54.171Z",
+      "lastSeenAt": "2026-12-31T07:31:55.453Z"
+    },
+    {
+      "id": "8bdd6caa2606",
+      "title": "bilibili会员购",
+      "type": "二次元/IP活动",
+      "confidence": "低",
+      "score": 67,
+      "date": "待确认",
+      "departments": [
+        "销售",
+        "营销",
+        "媒介"
+      ],
+      "sourceTier": "T1 B站会员购",
+      "stage": "机会观察期",
+      "query": "漫展 展会 IP 国漫",
+      "signals": [
+        "二次元/IP活动",
+        "Bilibili"
+      ],
+      "object": "IP方、展会主办、游戏发行方、品牌联名团队",
+      "event": "B站会员购出现相关节点：bilibili会员购",
+      "opportunity": "适合做展会前预热、现场导流、IP周年氛围、商圈屏和粉丝打卡。",
+      "next": "这个节点适合做展会和IP氛围，可以先看主会场、商圈和粉丝动线附近资源。",
+      "source": "https://show.bilibili.com/",
+      "sourceName": "B站会员购",
+      "sourceKind": "二次元/IP活动",
+      "collectedAt": "2026-12-31T07:31:55.453Z",
+      "firstSeenAt": "2026-07-10T01:27:48.564Z",
+      "lastSeenAt": "2026-12-31T07:31:55.453Z"
+    },
+    {
+      "id": "1efbfc238591",
+      "title": "BW2026，次元新航线！",
+      "type": "二次元/IP活动",
+      "confidence": "低",
+      "score": 67,
+      "date": "待确认",
+      "departments": [
+        "销售",
+        "营销",
+        "媒介"
+      ],
+      "sourceTier": "T1 Bilibili World",
+      "stage": "机会观察期",
+      "query": "漫展 展会 IP 国漫",
+      "signals": [
+        "二次元/IP活动",
+        "BW"
+      ],
+      "object": "展会主办、品牌合作方、IP合作方",
+      "event": "Bilibili World出现相关节点：BW2026，次元新航线！",
+      "opportunity": "适合做展会前预热、现场导流、IP周年氛围、商圈屏和粉丝打卡。",
+      "next": "这个节点适合做展会和IP氛围，可以先看主会场、商圈和粉丝动线附近资源。",
+      "source": "https://bw.bilibili.com/",
+      "sourceName": "Bilibili World",
+      "sourceKind": "二次元/IP活动",
+      "collectedAt": "2026-12-31T07:31:55.453Z",
+      "firstSeenAt": "2026-07-10T01:27:48.564Z",
+      "lastSeenAt": "2026-12-31T07:31:55.453Z"
+    },
+    {
+      "id": "badac41406ce",
+      "title": "EVA新世纪福音战士 30周年纪念活动【上海新世界 E展空间】",
+      "type": "二次元/IP活动",
+      "confidence": "低",
+      "score": 67,
+      "date": "2026.12.31 - 2027.01.03",
+      "departments": [
+        "销售",
+        "营销",
+        "媒介"
+      ],
+      "sourceTier": "T1 猫眼演出",
+      "stage": "机会观察期",
+      "query": "漫展 展会 IP 国漫",
+      "signals": [
+        "二次元/IP活动",
+        "周年"
+      ],
+      "object": "艺人项目方、粉丝站、本地商圈、品牌合作方",
+      "event": "猫眼演出出现相关节点：EVA新世纪福音战士 30周年纪念活动【上海新世界 E展空间】",
+      "opportunity": "适合做展会前预热、现场导流、IP周年氛围、商圈屏和粉丝打卡。",
+      "next": "这个节点适合做展会和IP氛围，可以先看主会场、商圈和粉丝动线附近资源。",
+      "source": "https://show.maoyan.com/",
+      "sourceName": "猫眼演出",
+      "sourceKind": "票务平台",
+      "collectedAt": "2026-12-31T07:31:55.453Z",
+      "firstSeenAt": "2026-08-23T02:17:14.308Z",
+      "lastSeenAt": "2026-12-31T07:31:55.453Z"
+    },
+    {
+      "id": "b3f3f4f8b930",
+      "title": "《哈利·波特》首播观看量创纪录 超《龙之家族》",
+      "type": "二次元/IP活动",
+      "confidence": "低",
+      "score": 66,
+      "date": "待确认",
+      "departments": [
+        "销售",
+        "营销",
+        "媒介"
+      ],
+      "sourceTier": "T1.5 新浪娱乐",
+      "stage": "官宣扩散期",
+      "query": "漫展 展会 IP 国漫 定档 开播 预告 主演",
+      "signals": [
+        "二次元/IP活动",
+        "游戏",
+        "剧集/内容宣发",
+        "预告"
+      ],
+      "object": "艺人项目方、片方、平台宣发、粉丝组织",
+      "event": "新浪娱乐出现相关节点：《哈利·波特》首播观看量创纪录 超《龙之家族》",
+      "opportunity": "适合做展会前预热、现场导流、IP周年氛围、商圈屏和粉丝打卡。",
+      "next": "这个节点适合做展会和IP氛围，可以先看主会场、商圈和粉丝动线附近资源。",
+      "source": "https://ent.sina.com.cn/v/u/2026-12-29/doc-inkfvaca9766511.shtml",
+      "sourceName": "新浪娱乐",
+      "sourceKind": "娱乐资讯",
+      "collectedAt": "2026-12-31T07:31:55.453Z",
+      "firstSeenAt": "2026-12-29T12:58:00.198Z",
+      "lastSeenAt": "2026-12-31T07:31:55.453Z"
+    },
+    {
+      "id": "421b5275e35f",
+      "title": "《驱魔人：殉道者》发布新预告 惊悚猫鼠游戏上演",
+      "type": "二次元/IP活动",
+      "confidence": "低",
+      "score": 66,
+      "date": "待确认",
+      "departments": [
+        "销售",
+        "营销",
+        "媒介"
+      ],
+      "sourceTier": "T1.5 新浪娱乐",
+      "stage": "官宣扩散期",
+      "query": "漫展 展会 IP 国漫 定档 开播 预告 主演",
+      "signals": [
+        "二次元/IP活动",
+        "游戏",
+        "剧集/内容宣发",
+        "预告"
+      ],
+      "object": "艺人项目方、片方、平台宣发、粉丝组织",
+      "event": "新浪娱乐出现相关节点：《驱魔人：殉道者》发布新预告 惊悚猫鼠游戏上演",
+      "opportunity": "适合做展会前预热、现场导流、IP周年氛围、商圈屏和粉丝打卡。",
+      "next": "这个节点适合做展会和IP氛围，可以先看主会场、商圈和粉丝动线附近资源。",
+      "source": "https://ent.sina.com.cn/m/f/2026-12-29/doc-inkfvace5609901.shtml",
+      "sourceName": "新浪娱乐",
+      "sourceKind": "娱乐资讯",
+      "collectedAt": "2026-12-31T07:31:55.453Z",
+      "firstSeenAt": "2026-12-29T12:58:00.198Z",
+      "lastSeenAt": "2026-12-31T07:31:55.453Z"
+    },
+    {
+      "id": "c58066dca896",
+      "title": "剧版《神经漫游者》发布海报 重启头脑风暴",
+      "type": "二次元/IP活动",
+      "confidence": "低",
+      "score": 66,
+      "date": "待确认",
+      "departments": [
+        "销售",
+        "营销",
+        "媒介"
+      ],
+      "sourceTier": "T1.5 新浪娱乐",
+      "stage": "官宣扩散期",
+      "query": "漫展 展会 IP 国漫 定档 开播 预告 主演",
+      "signals": [
+        "二次元/IP活动",
+        "游戏",
+        "剧集/内容宣发",
+        "预告"
+      ],
+      "object": "艺人项目方、片方、平台宣发、粉丝组织",
+      "event": "新浪娱乐出现相关节点：剧版《神经漫游者》发布海报 重启头脑风暴",
+      "opportunity": "适合做展会前预热、现场导流、IP周年氛围、商圈屏和粉丝打卡。",
+      "next": "这个节点适合做展会和IP氛围，可以先看主会场、商圈和粉丝动线附近资源。",
+      "source": "https://ent.sina.com.cn/v/u/2026-12-29/doc-inkfvace5618114.shtml",
+      "sourceName": "新浪娱乐",
+      "sourceKind": "娱乐资讯",
+      "collectedAt": "2026-12-31T07:31:55.453Z",
+      "firstSeenAt": "2026-12-29T12:58:00.198Z",
+      "lastSeenAt": "2026-12-31T07:31:55.453Z"
+    },
+    {
+      "id": "6784c54b6b00",
+      "title": "聚焦大健康短剧如何既有效又安全：合规是起跑线，需在边界内沉淀品牌联想、人群资产与终端转化。",
+      "type": "品牌宣发",
+      "confidence": "低",
+      "score": 66,
+      "date": "2026/12/28",
+      "departments": [
+        "销售",
+        "营销",
+        "媒介"
+      ],
+      "sourceTier": "T1.5 广告门",
+      "stage": "官宣扩散期",
+      "query": "品牌 官宣 代言 全球 定档 开播 预告 主演",
+      "signals": [
+        "品牌宣发",
+        "品牌",
+        "剧集/内容宣发",
+        "短剧"
+      ],
+      "object": "品牌市场部、代理公司、公关公司",
+      "event": "广告门出现相关节点：聚焦大健康短剧如何既有效又安全：合规是起跑线，需在边界内沉淀品牌联想、人群资产与终端转化。",
+      "opportunity": "可从品牌新品、代言官宣、季度传播和海外扩散角度切入户外投放方案。",
+      "next": "看到你们近期有传播动作，如果需要把声量扩到线下或海外，我们可以先按预算做一版户外组合。",
+      "source": "https://www.adquan.com/",
+      "sourceName": "广告门",
+      "sourceKind": "品牌营销",
+      "collectedAt": "2026-12-31T07:31:55.453Z",
+      "firstSeenAt": "2026-12-29T12:58:00.198Z",
+      "lastSeenAt": "2026-12-31T07:31:55.453Z"
+    },
+    {
+      "id": "bb589590cbdd",
+      "title": "罗素兄弟解读《复联5》：英雄与反派仅一线之隔",
+      "type": "二次元/IP活动",
+      "confidence": "低",
+      "score": 66,
+      "date": "待确认",
+      "departments": [
+        "销售",
+        "营销",
+        "媒介"
+      ],
+      "sourceTier": "T1.5 新浪娱乐",
+      "stage": "官宣扩散期",
+      "query": "漫展 展会 IP 国漫 定档 开播 预告 主演",
+      "signals": [
+        "二次元/IP活动",
+        "游戏",
+        "剧集/内容宣发",
+        "预告"
+      ],
+      "object": "艺人项目方、片方、平台宣发、粉丝组织",
+      "event": "新浪娱乐出现相关节点：罗素兄弟解读《复联5》：英雄与反派仅一线之隔",
+      "opportunity": "适合做展会前预热、现场导流、IP周年氛围、商圈屏和粉丝打卡。",
+      "next": "这个节点适合做展会和IP氛围，可以先看主会场、商圈和粉丝动线附近资源。",
+      "source": "https://ent.sina.com.cn/m/f/2026-12-29/doc-inkfvaca9747627.shtml",
+      "sourceName": "新浪娱乐",
+      "sourceKind": "娱乐资讯",
+      "collectedAt": "2026-12-31T07:31:55.453Z",
+      "firstSeenAt": "2026-12-29T12:58:00.198Z",
+      "lastSeenAt": "2026-12-31T07:31:55.453Z"
+    },
+    {
+      "id": "7eeaf8453e74",
+      "title": "每日新品丨终端裸车72.8万，纪念版定101.6万：揽胜运动用300台配额守住百万标价",
+      "type": "二次元/IP活动",
+      "confidence": "低",
+      "score": 66,
+      "date": "2026/12/28",
+      "departments": [
+        "销售",
+        "营销",
+        "媒介"
+      ],
+      "sourceTier": "T1.5 广告门",
+      "stage": "线下执行期",
+      "query": "漫展 展会 IP 国漫 快闪 打卡 门店 商圈",
+      "signals": [
+        "二次元/IP活动",
+        "IP",
+        "线下活动窗口",
+        "门店"
+      ],
+      "object": "品牌市场部、代理公司、公关公司",
+      "event": "广告门出现相关节点：每日新品丨终端裸车72.8万，纪念版定101.6万：揽胜运动用300台配额守住百万标价",
+      "opportunity": "适合做展会前预热、现场导流、IP周年氛围、商圈屏和粉丝打卡。",
+      "next": "这个节点适合做展会和IP氛围，可以先看主会场、商圈和粉丝动线附近资源。",
+      "source": "https://www.adquan.com/article/366719",
+      "sourceName": "广告门",
+      "sourceKind": "品牌营销",
+      "collectedAt": "2026-12-31T07:31:55.453Z",
+      "firstSeenAt": "2026-12-28T07:33:44.086Z",
+      "lastSeenAt": "2026-12-31T07:31:55.453Z"
+    },
+    {
+      "id": "72a4fa4fdea1",
+      "title": "能一键生成的年代，年轻人为什么偏要 “手搓“ 生活",
+      "type": "品牌宣发",
+      "confidence": "低",
+      "score": 66,
+      "date": "2026/12/28",
+      "departments": [
+        "销售",
+        "营销",
+        "媒介"
+      ],
+      "sourceTier": "T1.5 广告门",
+      "stage": "机会观察期",
+      "query": "品牌 官宣 代言 全球 定档 开播 预告 主演",
+      "signals": [
+        "品牌宣发",
+        "品牌",
+        "剧集/内容宣发",
+        "短剧"
+      ],
+      "object": "品牌市场部、代理公司、公关公司",
+      "event": "广告门出现相关节点：能一键生成的年代，年轻人为什么偏要 “手搓“ 生活",
+      "opportunity": "可从品牌新品、代言官宣、季度传播和海外扩散角度切入户外投放方案。",
+      "next": "看到你们近期有传播动作，如果需要把声量扩到线下或海外，我们可以先按预算做一版户外组合。",
+      "source": "https://www.adquan.com/article/366773",
+      "sourceName": "广告门",
+      "sourceKind": "品牌营销",
+      "collectedAt": "2026-12-31T07:31:55.453Z",
+      "firstSeenAt": "2026-12-29T12:58:00.198Z",
+      "lastSeenAt": "2026-12-31T07:31:55.453Z"
+    },
+    {
+      "id": "35e02fee5b41",
+      "title": "杨紫成为三资堂全球品牌代言人",
+      "type": "品牌宣发",
+      "confidence": "低",
+      "score": 66,
+      "date": "待确认",
+      "departments": [
+        "销售",
+        "营销",
+        "媒介"
+      ],
+      "sourceTier": "T1.5 SocialBeta",
+      "stage": "机会观察期",
+      "query": "品牌 官宣 代言 全球",
+      "signals": [
+        "品牌宣发",
+        "品牌",
+        "代言",
+        "全球"
+      ],
+      "object": "品牌市场部、代理公司、内容营销团队",
+      "event": "SocialBeta出现相关节点：杨紫成为三资堂全球品牌代言人",
+      "opportunity": "可从品牌新品、代言官宣、季度传播和海外扩散角度切入户外投放方案。",
+      "next": "看到你们近期有传播动作，如果需要把声量扩到线下或海外，我们可以先按预算做一版户外组合。",
+      "source": "https://socialbeta.com/campaign/29352",
+      "sourceName": "SocialBeta",
+      "sourceKind": "品牌营销",
+      "collectedAt": "2026-12-31T07:31:55.453Z",
+      "firstSeenAt": "2026-12-29T12:58:00.198Z",
+      "lastSeenAt": "2026-12-31T07:31:55.453Z"
+    },
+    {
+      "id": "761c8bcbadb1",
+      "title": "B站2026年度弹幕——懂你意思",
+      "type": "品牌宣发",
+      "confidence": "低",
+      "score": 66,
+      "date": "待确认",
+      "departments": [
+        "销售",
+        "营销",
+        "媒介"
+      ],
+      "sourceTier": "T1.5 广告门",
+      "stage": "机会观察期",
+      "query": "品牌 官宣 代言 全球 定档 开播 预告 主演",
+      "signals": [
+        "品牌宣发",
+        "品牌",
+        "剧集/内容宣发",
+        "短剧"
+      ],
+      "object": "品牌市场部、代理公司、公关公司",
+      "event": "广告门出现相关节点：B站2026年度弹幕——懂你意思",
+      "opportunity": "可从品牌新品、代言官宣、季度传播和海外扩散角度切入户外投放方案。",
+      "next": "看到你们近期有传播动作，如果需要把声量扩到线下或海外，我们可以先按预算做一版户外组合。",
+      "source": "https://www.adquan.com/article/366816",
+      "sourceName": "广告门",
+      "sourceKind": "品牌营销",
+      "collectedAt": "2026-12-31T07:31:55.453Z",
+      "firstSeenAt": "2026-12-30T07:27:56.970Z",
+      "lastSeenAt": "2026-12-31T07:31:55.453Z"
+    },
+    {
+      "id": "7a9df3b4e14c",
+      "title": "happy birds day全球首席品牌代言人 虞书欣",
+      "type": "品牌宣发",
+      "confidence": "低",
+      "score": 66,
+      "date": "待确认",
+      "departments": [
+        "销售",
+        "营销",
+        "媒介"
+      ],
+      "sourceTier": "T1.5 梅花网",
+      "stage": "机会观察期",
+      "query": "品牌 官宣 代言 全球",
+      "signals": [
+        "品牌宣发",
+        "品牌",
+        "代言",
+        "全球"
+      ],
+      "object": "品牌市场部、代理公司、公关公司",
+      "event": "梅花网出现相关节点：happy birds day全球首席品牌代言人 虞书欣",
+      "opportunity": "可从品牌新品、代言官宣、季度传播和海外扩散角度切入户外投放方案。",
+      "next": "看到你们近期有传播动作，如果需要把声量扩到线下或海外，我们可以先按预算做一版户外组合。",
+      "source": "https://www.meihua.info/shots/7145998381106176",
+      "sourceName": "梅花网",
+      "sourceKind": "品牌营销",
+      "collectedAt": "2026-12-31T07:31:55.453Z",
+      "firstSeenAt": "2026-12-22T07:08:26.129Z",
+      "lastSeenAt": "2026-12-31T07:31:55.453Z"
+    },
+    {
+      "id": "38a017875c7e",
+      "title": "2027 美通社新传播年度论坛落地深圳，探讨 AI 时代品牌信任",
+      "type": "品牌宣发",
+      "confidence": "低",
+      "score": 65,
+      "date": "2026-12-17",
+      "departments": [
+        "销售",
+        "营销",
+        "媒介"
+      ],
+      "sourceTier": "T1.5 美通社亚洲",
+      "stage": "官宣扩散期",
+      "query": "品牌 官宣 代言 全球",
+      "signals": [
+        "品牌宣发",
+        "品牌",
+        "传播"
+      ],
+      "object": "品牌市场部、公关公司、出海项目团队",
+      "event": "美通社亚洲出现相关节点：2027 美通社新传播年度论坛落地深圳，探讨 AI 时代品牌信任",
+      "opportunity": "可从品牌新品、代言官宣、季度传播和海外扩散角度切入户外投放方案。",
+      "next": "看到你们近期有传播动作，如果需要把声量扩到线下或海外，我们可以先按预算做一版户外组合。",
+      "source": "https://www.prnasia.com/lightnews/lightnews-1-35-101252.shtml",
+      "sourceName": "美通社亚洲",
+      "sourceKind": "品牌公关",
+      "collectedAt": "2026-12-31T07:31:55.453Z",
+      "firstSeenAt": "2026-12-14T14:59:59.709Z",
+      "lastSeenAt": "2026-12-31T07:31:55.453Z"
+    },
+    {
+      "id": "12934be2b246",
+      "title": "八成亚太传播人已在用AI写稿，Cision发布《2026全球新闻稿现状报告》",
+      "type": "品牌宣发",
+      "confidence": "低",
+      "score": 65,
+      "date": "2026-12-14",
+      "departments": [
+        "销售",
+        "营销",
+        "媒介"
+      ],
+      "sourceTier": "T1.5 美通社亚洲",
+      "stage": "官宣扩散期",
+      "query": "品牌 官宣 代言 全球",
+      "signals": [
+        "品牌宣发",
+        "全球",
+        "传播"
+      ],
+      "object": "品牌市场部、公关公司、出海项目团队",
+      "event": "美通社亚洲出现相关节点：八成亚太传播人已在用AI写稿，Cision发布《2026全球新闻稿现状报告》",
+      "opportunity": "可从品牌新品、代言官宣、季度传播和海外扩散角度切入户外投放方案。",
+      "next": "看到你们近期有传播动作，如果需要把声量扩到线下或海外，我们可以先按预算做一版户外组合。",
+      "source": "https://www.prnasia.com/lightnews/lightnews-1-35-101051.shtml",
+      "sourceName": "美通社亚洲",
+      "sourceKind": "品牌公关",
+      "collectedAt": "2026-12-31T07:31:55.453Z",
+      "firstSeenAt": "2026-11-27T09:13:35.726Z",
+      "lastSeenAt": "2026-12-31T07:31:55.453Z"
+    },
+    {
+      "id": "fdbb06d9af80",
+      "title": "当前城市： 北京",
+      "type": "演唱会节点",
+      "confidence": "低",
+      "score": 65,
+      "date": "待确认",
+      "departments": [
+        "销售",
+        "营销",
+        "媒介"
+      ],
+      "sourceTier": "T1 秀动",
+      "stage": "机会观察期",
+      "query": "快闪 打卡 门店 商圈",
+      "signals": [
+        "线下活动窗口",
+        "城市"
+      ],
+      "object": "音乐节主办、Livehouse 主办、本地商圈",
+      "event": "秀动出现相关节点：当前城市： 北京",
+      "opportunity": "场馆周边、城市欢迎屏、商圈打卡、品牌联动和粉丝二现场氛围都可以切入。",
+      "next": "看到这个演出节点，如果你们需要城市氛围或场馆周边曝光，我们可以先整理一版可执行点位。",
+      "source": "https://www.showstart.com/",
+      "sourceName": "秀动",
+      "sourceKind": "票务平台",
+      "collectedAt": "2026-12-31T07:31:55.453Z",
+      "firstSeenAt": "2026-07-10T01:27:48.564Z",
+      "lastSeenAt": "2026-12-31T07:31:55.453Z"
+    },
+    {
+      "id": "0def90860c54",
+      "title": "东方美学舞剧《万物生》-上海站",
+      "type": "剧集宣发",
+      "confidence": "低",
+      "score": 65,
+      "date": "2027.02.11 / 02.12",
+      "departments": [
+        "销售",
+        "营销",
+        "媒介"
+      ],
+      "sourceTier": "T1 猫眼演出",
+      "stage": "机会观察期",
+      "query": "定档 开播 预告 主演",
+      "signals": [
+        "剧集/内容宣发",
+        "主演"
+      ],
+      "object": "艺人项目方、粉丝站、本地商圈、品牌合作方",
+      "event": "猫眼演出出现相关节点：东方美学舞剧《万物生》-上海站",
+      "opportunity": "适合用开播节点、角色热度、主演粉丝应援和一日屏做短周期扩散。",
+      "next": "如果开播期还需要线下补热度，可以用商圈屏和城市打卡做一轮短周期扩散。",
+      "source": "https://show.maoyan.com/",
+      "sourceName": "猫眼演出",
+      "sourceKind": "票务平台",
+      "collectedAt": "2026-12-31T07:31:55.453Z",
+      "firstSeenAt": "2026-12-23T06:42:50.216Z",
+      "lastSeenAt": "2026-12-31T07:31:55.453Z"
+    },
+    {
+      "id": "4247a68292f5",
+      "title": "秀动网（showstart.com） - 和热爱音乐的朋友开启原创音乐现场之旅",
+      "type": "演唱会节点",
+      "confidence": "低",
+      "score": 65,
+      "date": "待确认",
+      "departments": [
+        "销售",
+        "营销",
+        "媒介"
+      ],
+      "sourceTier": "T1 秀动",
+      "stage": "机会观察期",
+      "query": "快闪 打卡 门店 商圈",
+      "signals": [
+        "线下活动窗口",
+        "城市"
+      ],
+      "object": "音乐节主办、Livehouse 主办、本地商圈",
+      "event": "秀动出现相关节点：秀动网（showstart.com） - 和热爱音乐的朋友开启原创音乐现场之旅",
+      "opportunity": "场馆周边、城市欢迎屏、商圈打卡、品牌联动和粉丝二现场氛围都可以切入。",
+      "next": "看到这个演出节点，如果你们需要城市氛围或场馆周边曝光，我们可以先整理一版可执行点位。",
+      "source": "https://www.showstart.com/",
+      "sourceName": "秀动",
+      "sourceKind": "票务平台",
+      "collectedAt": "2026-12-31T07:31:55.453Z",
+      "firstSeenAt": "2026-07-10T01:27:48.564Z",
+      "lastSeenAt": "2026-12-31T07:31:55.453Z"
+    },
+    {
+      "id": "88e24b2f6350",
+      "title": "在经典与现代之间，探索更多风格可能。",
+      "type": "品牌宣发",
+      "confidence": "低",
+      "score": 65,
+      "date": "待确认",
+      "departments": [
+        "销售",
+        "营销",
+        "媒介"
+      ],
+      "sourceTier": "T1.5 SocialBeta",
+      "stage": "官宣扩散期",
+      "query": "品牌 官宣 代言 全球",
+      "signals": [
+        "品牌宣发",
+        "品牌",
+        "官宣"
+      ],
+      "object": "品牌市场部、代理公司、内容营销团队",
+      "event": "SocialBeta出现相关节点：在经典与现代之间，探索更多风格可能。",
+      "opportunity": "可从品牌新品、代言官宣、季度传播和海外扩散角度切入户外投放方案。",
+      "next": "看到你们近期有传播动作，如果需要把声量扩到线下或海外，我们可以先按预算做一版户外组合。",
+      "source": "https://socialbeta.com/",
+      "sourceName": "SocialBeta",
+      "sourceKind": "品牌营销",
+      "collectedAt": "2026-12-31T07:31:55.453Z",
+      "firstSeenAt": "2026-12-29T07:47:22.517Z",
+      "lastSeenAt": "2026-12-31T07:31:55.453Z"
+    },
+    {
+      "id": "ffabc40cd198",
+      "title": "张傲月、马源泽领衔主演大型史诗舞剧《三国·山止川行》",
+      "type": "剧集宣发",
+      "confidence": "低",
+      "score": 65,
+      "date": "2027.04.23 / 04.24",
+      "departments": [
+        "销售",
+        "营销",
+        "媒介"
+      ],
+      "sourceTier": "T1 猫眼演出",
+      "stage": "机会观察期",
+      "query": "定档 开播 预告 主演",
+      "signals": [
+        "剧集/内容宣发",
+        "主演"
+      ],
+      "object": "艺人项目方、粉丝站、本地商圈、品牌合作方",
+      "event": "猫眼演出出现相关节点：张傲月、马源泽领衔主演大型史诗舞剧《三国·山止川行》",
+      "opportunity": "适合用开播节点、角色热度、主演粉丝应援和一日屏做短周期扩散。",
+      "next": "如果开播期还需要线下补热度，可以用商圈屏和城市打卡做一轮短周期扩散。",
+      "source": "https://show.maoyan.com/",
+      "sourceName": "猫眼演出",
+      "sourceKind": "票务平台",
+      "collectedAt": "2026-12-31T07:31:55.453Z",
+      "firstSeenAt": "2026-12-21T12:13:48.494Z",
+      "lastSeenAt": "2026-12-31T07:31:55.453Z"
+    },
+    {
+      "id": "f546670dd708",
+      "title": "AI 时代， 打造完美公关推介的完整指南",
+      "type": "品牌宣发",
+      "confidence": "低",
+      "score": 65,
+      "date": "待确认",
+      "departments": [
+        "销售",
+        "营销",
+        "媒介"
+      ],
+      "sourceTier": "T1.5 美通社亚洲",
+      "stage": "机会观察期",
+      "query": "品牌 官宣 代言 全球",
+      "signals": [
+        "品牌宣发",
+        "全球",
+        "传播"
+      ],
+      "object": "品牌市场部、公关公司、出海项目团队",
+      "event": "美通社亚洲出现相关节点：AI 时代， 打造完美公关推介的完整指南",
+      "opportunity": "可从品牌新品、代言官宣、季度传播和海外扩散角度切入户外投放方案。",
+      "next": "看到你们近期有传播动作，如果需要把声量扩到线下或海外，我们可以先按预算做一版户外组合。",
+      "source": "https://www.prnasia.com/mkt_events/sn_1069.shtml",
+      "sourceName": "美通社亚洲",
+      "sourceKind": "品牌公关",
+      "collectedAt": "2026-12-31T07:31:55.453Z",
+      "firstSeenAt": "2026-07-10T01:49:01.962Z",
+      "lastSeenAt": "2026-12-31T07:31:55.453Z"
+    },
+    {
+      "id": "9afa2d1e80c6",
+      "title": "Burberry 官宣孙千出任品牌大使",
+      "type": "品牌宣发",
+      "confidence": "低",
+      "score": 65,
+      "date": "待确认",
+      "departments": [
+        "销售",
+        "营销",
+        "媒介"
+      ],
+      "sourceTier": "T1.5 SocialBeta",
+      "stage": "官宣扩散期",
+      "query": "品牌 官宣 代言 全球",
+      "signals": [
+        "品牌宣发",
+        "品牌",
+        "官宣"
+      ],
+      "object": "品牌市场部、代理公司、内容营销团队",
+      "event": "SocialBeta出现相关节点：Burberry 官宣孙千出任品牌大使",
+      "opportunity": "可从品牌新品、代言官宣、季度传播和海外扩散角度切入户外投放方案。",
+      "next": "看到你们近期有传播动作，如果需要把声量扩到线下或海外，我们可以先按预算做一版户外组合。",
+      "source": "https://socialbeta.com/campaign/29356",
+      "sourceName": "SocialBeta",
+      "sourceKind": "品牌营销",
+      "collectedAt": "2026-12-31T07:31:55.453Z",
+      "firstSeenAt": "2026-12-29T07:47:22.517Z",
+      "lastSeenAt": "2026-12-31T07:31:55.453Z"
+    },
+    {
+      "id": "d536688fc1c4",
+      "title": "《辐射》第三季发布先导预告 定档明年夏季开播",
+      "type": "剧集宣发",
+      "confidence": "低",
+      "score": 64,
+      "date": "待确认",
+      "departments": [
+        "销售",
+        "营销",
+        "媒介"
+      ],
+      "sourceTier": "T1.5 新浪娱乐",
+      "stage": "官宣扩散期",
+      "query": "定档 开播 预告 主演",
+      "signals": [
+        "剧集/内容宣发",
+        "定档",
+        "开播",
+        "预告"
+      ],
+      "object": "艺人项目方、片方、平台宣发、粉丝组织",
+      "event": "新浪娱乐出现相关节点：《辐射》第三季发布先导预告 定档明年夏季开播",
+      "opportunity": "适合用开播节点、角色热度、主演粉丝应援和一日屏做短周期扩散。",
+      "next": "如果开播期还需要线下补热度，可以用商圈屏和城市打卡做一轮短周期扩散。",
+      "source": "https://ent.sina.com.cn/v/u/2026-12-26/doc-inkfnkxz5823291.shtml",
+      "sourceName": "新浪娱乐",
+      "sourceKind": "娱乐资讯",
+      "collectedAt": "2026-12-31T07:31:55.453Z",
+      "firstSeenAt": "2026-12-26T14:49:22.308Z",
+      "lastSeenAt": "2026-12-31T07:31:55.453Z"
+    },
+    {
+      "id": "567fff4708ad",
+      "title": "《花少》北斗七行开车追赶日出",
+      "type": "品牌宣发",
+      "confidence": "低",
+      "score": 64,
+      "date": "待确认",
+      "departments": [
+        "销售",
+        "营销",
+        "媒介"
+      ],
+      "sourceTier": "T1.5 新浪娱乐",
+      "stage": "官宣扩散期",
+      "query": "品牌 官宣 代言 全球",
+      "signals": [
+        "品牌宣发",
+        "官宣"
+      ],
+      "object": "艺人项目方、片方、平台宣发、粉丝组织",
+      "event": "新浪娱乐出现相关节点：《花少》北斗七行开车追赶日出",
+      "opportunity": "可从品牌新品、代言官宣、季度传播和海外扩散角度切入户外投放方案。",
+      "next": "看到你们近期有传播动作，如果需要把声量扩到线下或海外，我们可以先按预算做一版户外组合。",
+      "source": "https://weibo.com/1642591402/NwWAguBQ6",
+      "sourceName": "新浪娱乐",
+      "sourceKind": "娱乐资讯",
+      "collectedAt": "2026-12-31T07:31:55.453Z",
+      "firstSeenAt": "2026-07-10T01:49:01.962Z",
+      "lastSeenAt": "2026-12-31T07:31:55.453Z"
+    },
+    {
+      "id": "f2c28ccfd303",
+      "title": "成毅官宣微博跨年开幕官",
+      "type": "品牌宣发",
+      "confidence": "低",
+      "score": 64,
+      "date": "待确认",
+      "departments": [
+        "销售",
+        "营销",
+        "媒介"
+      ],
+      "sourceTier": "T1.5 新浪娱乐",
+      "stage": "官宣扩散期",
+      "query": "品牌 官宣 代言 全球",
+      "signals": [
+        "品牌宣发",
+        "官宣"
+      ],
+      "object": "艺人项目方、片方、平台宣发、粉丝组织",
+      "event": "新浪娱乐出现相关节点：成毅官宣微博跨年开幕官",
+      "opportunity": "可从品牌新品、代言官宣、季度传播和海外扩散角度切入户外投放方案。",
+      "next": "看到你们近期有传播动作，如果需要把声量扩到线下或海外，我们可以先按预算做一版户外组合。",
+      "source": "https://weibo.com/1642591402/Nx3QNmtNr",
+      "sourceName": "新浪娱乐",
+      "sourceKind": "娱乐资讯",
+      "collectedAt": "2026-12-31T07:31:55.453Z",
+      "firstSeenAt": "2026-07-10T01:49:01.962Z",
+      "lastSeenAt": "2026-12-31T07:31:55.453Z"
+    },
+    {
+      "id": "ad24c8a35910",
+      "title": "基于对全球 3000 多名记者的洞察，我们将系统解析成功推介的核心策略...",
+      "type": "品牌宣发",
+      "confidence": "低",
+      "score": 64,
+      "date": "待确认",
+      "departments": [
+        "销售",
+        "营销",
+        "媒介"
+      ],
+      "sourceTier": "T1.5 美通社亚洲",
+      "stage": "官宣扩散期",
+      "query": "品牌 官宣 代言 全球",
+      "signals": [
+        "品牌宣发",
+        "全球"
+      ],
+      "object": "品牌市场部、公关公司、出海项目团队",
+      "event": "美通社亚洲出现相关节点：基于对全球 3000 多名记者的洞察，我们将系统解析成功推介的核心策略...",
+      "opportunity": "可从品牌新品、代言官宣、季度传播和海外扩散角度切入户外投放方案。",
+      "next": "看到你们近期有传播动作，如果需要把声量扩到线下或海外，我们可以先按预算做一版户外组合。",
+      "source": "https://www.prnasia.com/",
+      "sourceName": "美通社亚洲",
+      "sourceKind": "品牌公关",
+      "collectedAt": "2026-12-31T07:31:55.453Z",
+      "firstSeenAt": "2026-07-10T01:49:01.962Z",
+      "lastSeenAt": "2026-12-31T07:31:55.453Z"
+    },
+    {
+      "id": "355baf6f9ea6",
+      "title": "美通社官网-PR_Newswire-新闻稿发布-全球领先的企业新闻稿发布机构",
+      "type": "品牌宣发",
+      "confidence": "低",
+      "score": 64,
+      "date": "待确认",
+      "departments": [
+        "销售",
+        "营销",
+        "媒介"
+      ],
+      "sourceTier": "T1.5 美通社亚洲",
+      "stage": "官宣扩散期",
+      "query": "品牌 官宣 代言 全球",
+      "signals": [
+        "品牌宣发",
+        "全球"
+      ],
+      "object": "品牌市场部、公关公司、出海项目团队",
+      "event": "美通社亚洲出现相关节点：美通社官网-PR_Newswire-新闻稿发布-全球领先的企业新闻稿发布机构",
+      "opportunity": "可从品牌新品、代言官宣、季度传播和海外扩散角度切入户外投放方案。",
+      "next": "看到你们近期有传播动作，如果需要把声量扩到线下或海外，我们可以先按预算做一版户外组合。",
+      "source": "https://www.prnasia.com/",
+      "sourceName": "美通社亚洲",
+      "sourceKind": "品牌公关",
+      "collectedAt": "2026-12-31T07:31:55.453Z",
+      "firstSeenAt": "2026-07-10T01:49:01.962Z",
+      "lastSeenAt": "2026-12-31T07:31:55.453Z"
+    },
+    {
+      "id": "ef466c836ee0",
+      "title": "美团外卖暑期呈现｜小候鸟的食堂",
+      "type": "品牌宣发",
+      "confidence": "低",
+      "score": 64,
+      "date": "待确认",
+      "departments": [
+        "销售",
+        "营销",
+        "媒介"
+      ],
+      "sourceTier": "T1.5 梅花网",
+      "stage": "机会观察期",
+      "query": "品牌 官宣 代言 全球",
+      "signals": [
+        "品牌宣发",
+        "广告"
+      ],
+      "object": "品牌市场部、代理公司、公关公司",
+      "event": "梅花网出现相关节点：美团外卖暑期呈现｜小候鸟的食堂",
+      "opportunity": "可从品牌新品、代言官宣、季度传播和海外扩散角度切入户外投放方案。",
+      "next": "看到你们近期有传播动作，如果需要把声量扩到线下或海外，我们可以先按预算做一版户外组合。",
+      "source": "https://www.meihua.info/shots/6968972010834944",
+      "sourceName": "梅花网",
+      "sourceKind": "品牌营销",
+      "collectedAt": "2026-12-31T07:31:55.453Z",
+      "firstSeenAt": "2026-10-27T14:19:03.364Z",
+      "lastSeenAt": "2026-12-31T07:31:55.453Z"
+    },
+    {
+      "id": "5ddb591f613f",
+      "title": "蒙牛携手康姆士，为这一年要强的你温暖献声",
+      "type": "品牌宣发",
+      "confidence": "低",
+      "score": 64,
+      "date": "待确认",
+      "departments": [
+        "销售",
+        "营销",
+        "媒介"
+      ],
+      "sourceTier": "T1.5 梅花网",
+      "stage": "机会观察期",
+      "query": "品牌 官宣 代言 全球",
+      "signals": [
+        "品牌宣发",
+        "广告"
+      ],
+      "object": "品牌市场部、代理公司、公关公司",
+      "event": "梅花网出现相关节点：蒙牛携手康姆士，为这一年要强的你温暖献声",
+      "opportunity": "可从品牌新品、代言官宣、季度传播和海外扩散角度切入户外投放方案。",
+      "next": "看到你们近期有传播动作，如果需要把声量扩到线下或海外，我们可以先按预算做一版户外组合。",
+      "source": "https://www.meihua.info/shots/7148788910982144",
+      "sourceName": "梅花网",
+      "sourceKind": "品牌营销",
+      "collectedAt": "2026-12-31T07:31:55.453Z",
+      "firstSeenAt": "2026-12-26T06:51:18.784Z",
+      "lastSeenAt": "2026-12-31T07:31:55.453Z"
+    },
+    {
+      "id": "9645568f700f",
+      "title": "深蓝财经推出AI驱动的全球机器人媒体The Robot Daily",
+      "type": "品牌宣发",
+      "confidence": "低",
+      "score": 64,
+      "date": "2026-12-30",
+      "departments": [
+        "销售",
+        "营销",
+        "媒介"
+      ],
+      "sourceTier": "T1.5 美通社亚洲",
+      "stage": "机会观察期",
+      "query": "品牌 官宣 代言 全球",
+      "signals": [
+        "品牌宣发",
+        "全球"
+      ],
+      "object": "品牌市场部、公关公司、出海项目团队",
+      "event": "美通社亚洲出现相关节点：深蓝财经推出AI驱动的全球机器人媒体The Robot Daily",
+      "opportunity": "可从品牌新品、代言官宣、季度传播和海外扩散角度切入户外投放方案。",
+      "next": "看到你们近期有传播动作，如果需要把声量扩到线下或海外，我们可以先按预算做一版户外组合。",
+      "source": "https://www.prnasia.com/story/562119-1.shtml",
+      "sourceName": "美通社亚洲",
+      "sourceKind": "品牌公关",
+      "collectedAt": "2026-12-31T07:31:55.453Z",
+      "firstSeenAt": "2026-12-30T12:10:37.650Z",
+      "lastSeenAt": "2026-12-31T07:31:55.453Z"
+    },
+    {
+      "id": "31d597fbc90a",
+      "title": "淘宝双12：这世上有多少扇窗， 就有多少种向往的生活",
+      "type": "品牌宣发",
+      "confidence": "低",
+      "score": 64,
+      "date": "待确认",
+      "departments": [
+        "销售",
+        "营销",
+        "媒介"
+      ],
+      "sourceTier": "T1.5 梅花网",
+      "stage": "机会观察期",
+      "query": "品牌 官宣 代言 全球",
+      "signals": [
+        "品牌宣发",
+        "广告"
+      ],
+      "object": "品牌市场部、代理公司、公关公司",
+      "event": "梅花网出现相关节点：淘宝双12：这世上有多少扇窗， 就有多少种向往的生活",
+      "opportunity": "可从品牌新品、代言官宣、季度传播和海外扩散角度切入户外投放方案。",
+      "next": "看到你们近期有传播动作，如果需要把声量扩到线下或海外，我们可以先按预算做一版户外组合。",
+      "source": "https://www.meihua.info/shots/7126224781673472",
+      "sourceName": "梅花网",
+      "sourceKind": "品牌营销",
+      "collectedAt": "2026-12-31T07:31:55.453Z",
+      "firstSeenAt": "2026-12-08T11:26:48.472Z",
+      "lastSeenAt": "2026-12-31T07:31:55.453Z"
+    },
+    {
+      "id": "caeee9d27144",
+      "title": "小宇宙App年度视频：宇宙 是真的",
+      "type": "品牌宣发",
+      "confidence": "低",
+      "score": 64,
+      "date": "待确认",
+      "departments": [
+        "销售",
+        "营销",
+        "媒介"
+      ],
+      "sourceTier": "T1.5 梅花网",
+      "stage": "机会观察期",
+      "query": "品牌 官宣 代言 全球",
+      "signals": [
+        "品牌宣发",
+        "广告"
+      ],
+      "object": "品牌市场部、代理公司、公关公司",
+      "event": "梅花网出现相关节点：小宇宙App年度视频：宇宙 是真的",
+      "opportunity": "可从品牌新品、代言官宣、季度传播和海外扩散角度切入户外投放方案。",
+      "next": "看到你们近期有传播动作，如果需要把声量扩到线下或海外，我们可以先按预算做一版户外组合。",
+      "source": "https://www.meihua.info/shots/7140599508796416",
+      "sourceName": "梅花网",
+      "sourceKind": "品牌营销",
+      "collectedAt": "2026-12-31T07:31:55.453Z",
+      "firstSeenAt": "2026-12-31T07:31:55.453Z",
+      "lastSeenAt": "2026-12-31T07:31:55.453Z"
+    },
+    {
+      "id": "eb2e576d0c90",
+      "title": "因赛集团官宣与TikTok达成战略合作",
+      "type": "品牌宣发",
+      "confidence": "低",
+      "score": 64,
+      "date": "2026/12/28",
+      "departments": [
+        "销售",
+        "营销",
+        "媒介"
+      ],
+      "sourceTier": "T1.5 广告门",
+      "stage": "官宣扩散期",
+      "query": "品牌 官宣 代言 全球",
+      "signals": [
+        "品牌宣发",
+        "官宣"
+      ],
+      "object": "品牌市场部、代理公司、公关公司",
+      "event": "广告门出现相关节点：因赛集团官宣与TikTok达成战略合作",
+      "opportunity": "可从品牌新品、代言官宣、季度传播和海外扩散角度切入户外投放方案。",
+      "next": "看到你们近期有传播动作，如果需要把声量扩到线下或海外，我们可以先按预算做一版户外组合。",
+      "source": "https://www.adquan.com/article/366776",
+      "sourceName": "广告门",
+      "sourceKind": "品牌营销",
+      "collectedAt": "2026-12-31T07:31:55.453Z",
+      "firstSeenAt": "2026-12-28T13:36:09.358Z",
+      "lastSeenAt": "2026-12-31T07:31:55.453Z"
+    },
+    {
+      "id": "db2746e8c802",
+      "title": "语言 (Languages)",
+      "type": "品牌宣发",
+      "confidence": "低",
+      "score": 64,
+      "date": "待确认",
+      "departments": [
+        "销售",
+        "营销",
+        "媒介"
+      ],
+      "sourceTier": "T1.5 美通社亚洲",
+      "stage": "官宣扩散期",
+      "query": "品牌 官宣 代言 全球",
+      "signals": [
+        "品牌宣发",
+        "全球"
+      ],
+      "object": "品牌市场部、公关公司、出海项目团队",
+      "event": "美通社亚洲出现相关节点：语言 (Languages)",
+      "opportunity": "可从品牌新品、代言官宣、季度传播和海外扩散角度切入户外投放方案。",
+      "next": "看到你们近期有传播动作，如果需要把声量扩到线下或海外，我们可以先按预算做一版户外组合。",
+      "source": "https://www.prnasia.com/",
+      "sourceName": "美通社亚洲",
+      "sourceKind": "品牌公关",
+      "collectedAt": "2026-12-31T07:31:55.453Z",
+      "firstSeenAt": "2026-07-10T01:49:01.962Z",
+      "lastSeenAt": "2026-12-31T07:31:55.453Z"
+    },
+    {
+      "id": "d6156ee20763",
+      "title": "《沙丘3》媒体口碑出炉 场景宏大叙事欠缺",
+      "type": "剧集宣发",
+      "confidence": "低",
+      "score": 63,
+      "date": "待确认",
+      "departments": [
+        "销售",
+        "营销",
+        "媒介"
+      ],
+      "sourceTier": "T1.5 新浪娱乐",
+      "stage": "官宣扩散期",
+      "query": "定档 开播 预告 主演",
+      "signals": [
+        "剧集/内容宣发",
+        "定档",
+        "预告"
+      ],
+      "object": "艺人项目方、片方、平台宣发、粉丝组织",
+      "event": "新浪娱乐出现相关节点：《沙丘3》媒体口碑出炉 场景宏大叙事欠缺",
+      "opportunity": "适合用开播节点、角色热度、主演粉丝应援和一日屏做短周期扩散。",
+      "next": "如果开播期还需要线下补热度，可以用商圈屏和城市打卡做一轮短周期扩散。",
+      "source": "https://ent.sina.com.cn/m/f/2026-12-29/doc-inkfvack1777359.shtml",
+      "sourceName": "新浪娱乐",
+      "sourceKind": "娱乐资讯",
+      "collectedAt": "2026-12-31T07:31:55.453Z",
+      "firstSeenAt": "2026-12-29T12:58:00.198Z",
+      "lastSeenAt": "2026-12-31T07:31:55.453Z"
+    },
+    {
+      "id": "dde2152cf6e9",
+      "title": "《阿黛尔的生活》主演重聚 畅谈拍摄幕后",
+      "type": "剧集宣发",
+      "confidence": "低",
+      "score": 62,
+      "date": "待确认",
+      "departments": [
+        "销售",
+        "营销",
+        "媒介"
+      ],
+      "sourceTier": "T1.5 新浪娱乐",
+      "stage": "官宣扩散期",
+      "query": "定档 开播 预告 主演",
+      "signals": [
+        "剧集/内容宣发",
+        "主演"
+      ],
+      "object": "艺人项目方、片方、平台宣发、粉丝组织",
+      "event": "新浪娱乐出现相关节点：《阿黛尔的生活》主演重聚 畅谈拍摄幕后",
+      "opportunity": "适合用开播节点、角色热度、主演粉丝应援和一日屏做短周期扩散。",
+      "next": "如果开播期还需要线下补热度，可以用商圈屏和城市打卡做一轮短周期扩散。",
+      "source": "https://ent.sina.com.cn/m/f/2026-12-26/doc-inkfnrfz6316594.shtml",
+      "sourceName": "新浪娱乐",
+      "sourceKind": "娱乐资讯",
+      "collectedAt": "2026-12-31T07:31:55.453Z",
+      "firstSeenAt": "2026-12-27T15:14:41.847Z",
+      "lastSeenAt": "2026-12-31T07:31:55.453Z"
+    },
+    {
+      "id": "0c09ae33a341",
+      "title": "《刺猬索尼克4》发布正式预告 蛋头博士强势归",
+      "type": "剧集宣发",
+      "confidence": "低",
+      "score": 62,
+      "date": "待确认",
+      "departments": [
+        "销售",
+        "营销",
+        "媒介"
+      ],
+      "sourceTier": "T1.5 新浪娱乐",
+      "stage": "官宣扩散期",
+      "query": "定档 开播 预告 主演",
+      "signals": [
+        "剧集/内容宣发",
+        "预告"
+      ],
+      "object": "艺人项目方、片方、平台宣发、粉丝组织",
+      "event": "新浪娱乐出现相关节点：《刺猬索尼克4》发布正式预告 蛋头博士强势归",
+      "opportunity": "适合用开播节点、角色热度、主演粉丝应援和一日屏做短周期扩散。",
+      "next": "如果开播期还需要线下补热度，可以用商圈屏和城市打卡做一轮短周期扩散。",
+      "source": "https://ent.sina.com.cn/m/f/2026-12-26/doc-inkfnrfz6319687.shtml",
+      "sourceName": "新浪娱乐",
+      "sourceKind": "娱乐资讯",
+      "collectedAt": "2026-12-31T07:31:55.453Z",
+      "firstSeenAt": "2026-12-27T15:14:41.847Z",
+      "lastSeenAt": "2026-12-31T07:31:55.453Z"
+    },
+    {
+      "id": "66fb9fa6a776",
+      "title": "《星条红与皇室婚礼》宣布定档 明年2月上线",
+      "type": "品牌宣发",
+      "confidence": "低",
+      "score": 62,
+      "date": "待确认",
+      "departments": [
+        "销售",
+        "营销",
+        "媒介"
+      ],
+      "sourceTier": "T1.5 新浪娱乐",
+      "stage": "官宣扩散期",
+      "query": "定档 开播 预告 主演",
+      "signals": [
+        "剧集/内容宣发",
+        "定档"
+      ],
+      "object": "艺人项目方、片方、平台宣发、粉丝组织",
+      "event": "新浪娱乐出现相关节点：《星条红与皇室婚礼》宣布定档 明年2月上线",
+      "opportunity": "可从品牌新品、代言官宣、季度传播和海外扩散角度切入户外投放方案。",
+      "next": "看到你们近期有传播动作，如果需要把声量扩到线下或海外，我们可以先按预算做一版户外组合。",
+      "source": "https://ent.sina.com.cn/m/f/2026-12-29/doc-inkfvach1189907.shtml",
+      "sourceName": "新浪娱乐",
+      "sourceKind": "娱乐资讯",
+      "collectedAt": "2026-12-31T07:31:55.453Z",
+      "firstSeenAt": "2026-12-29T12:58:00.198Z",
+      "lastSeenAt": "2026-12-31T07:31:55.453Z"
+    },
+    {
+      "id": "fdf4b7e144a0",
+      "title": "梅姨配音狮子阿斯兰 《纳尼亚传奇》发布正式预告",
+      "type": "剧集宣发",
+      "confidence": "低",
+      "score": 62,
+      "date": "待确认",
+      "departments": [
+        "销售",
+        "营销",
+        "媒介"
+      ],
+      "sourceTier": "T1.5 新浪娱乐",
+      "stage": "官宣扩散期",
+      "query": "定档 开播 预告 主演",
+      "signals": [
+        "剧集/内容宣发",
+        "预告"
+      ],
+      "object": "艺人项目方、片方、平台宣发、粉丝组织",
+      "event": "新浪娱乐出现相关节点：梅姨配音狮子阿斯兰 《纳尼亚传奇》发布正式预告",
+      "opportunity": "适合用开播节点、角色热度、主演粉丝应援和一日屏做短周期扩散。",
+      "next": "如果开播期还需要线下补热度，可以用商圈屏和城市打卡做一轮短周期扩散。",
+      "source": "https://ent.sina.com.cn/m/f/2026-12-29/doc-inkfvaca9719080.shtml",
+      "sourceName": "新浪娱乐",
+      "sourceKind": "娱乐资讯",
+      "collectedAt": "2026-12-31T07:31:55.453Z",
+      "firstSeenAt": "2026-12-29T12:58:00.198Z",
+      "lastSeenAt": "2026-12-31T07:31:55.453Z"
     },
     {
       "id": "01bc64f711f7",
@@ -1312,159 +3881,6 @@
       "sourceKind": "品牌营销",
       "collectedAt": "2026-12-30T18:38:31.898Z",
       "firstSeenAt": "2026-12-21T06:35:57.113Z",
-      "lastSeenAt": "2026-12-30T18:38:31.898Z"
-    },
-    {
-      "id": "b506d0e4c472",
-      "title": "声声不息2027-港乐经典金曲新年演唱会",
-      "type": "二次元/IP活动",
-      "confidence": "中",
-      "score": 73,
-      "date": "2027.02.11",
-      "departments": [
-        "销售",
-        "营销",
-        "媒介"
-      ],
-      "sourceTier": "T1 猫眼演出",
-      "stage": "开票窗口期",
-      "query": "演唱会 巡回 开票 预售",
-      "signals": [
-        "演唱会节点",
-        "演唱会"
-      ],
-      "object": "艺人项目方、粉丝站、本地商圈、品牌合作方",
-      "event": "猫眼演出出现相关节点：声声不息2027-港乐经典金曲新年演唱会",
-      "opportunity": "适合做展会前预热、现场导流、IP周年氛围、商圈屏和粉丝打卡。",
-      "next": "这个节点适合做展会和IP氛围，可以先看主会场、商圈和粉丝动线附近资源。",
-      "source": "https://show.maoyan.com/",
-      "sourceName": "猫眼演出",
-      "sourceKind": "票务平台",
-      "collectedAt": "2026-12-30T18:38:31.898Z",
-      "firstSeenAt": "2026-12-22T11:59:05.716Z",
-      "lastSeenAt": "2026-12-30T18:38:31.898Z"
-    },
-    {
-      "id": "16f2d3bde011",
-      "title": "《异形》独立新电影开发中 瓦尼契克担任主创",
-      "type": "品牌宣发",
-      "confidence": "中",
-      "score": 72,
-      "date": "待确认",
-      "departments": [
-        "销售",
-        "营销",
-        "媒介"
-      ],
-      "sourceTier": "T1.5 新浪娱乐",
-      "stage": "官宣扩散期",
-      "query": "品牌 官宣 代言 全球 定档 开播 预告 主演",
-      "signals": [
-        "品牌宣发",
-        "官宣",
-        "剧集/内容宣发",
-        "定档",
-        "预告"
-      ],
-      "object": "艺人项目方、片方、平台宣发、粉丝组织",
-      "event": "新浪娱乐出现相关节点：《异形》独立新电影开发中 瓦尼契克担任主创",
-      "opportunity": "可从品牌新品、代言官宣、季度传播和海外扩散角度切入户外投放方案。",
-      "next": "看到你们近期有传播动作，如果需要把声量扩到线下或海外，我们可以先按预算做一版户外组合。",
-      "source": "https://ent.sina.com.cn/m/f/2026-12-29/doc-inkfvach1186629.shtml",
-      "sourceName": "新浪娱乐",
-      "sourceKind": "娱乐资讯",
-      "collectedAt": "2026-12-30T18:38:31.898Z",
-      "firstSeenAt": "2026-12-29T12:58:00.198Z",
-      "lastSeenAt": "2026-12-30T18:38:31.898Z"
-    },
-    {
-      "id": "ddf04f90a186",
-      "title": "演艺厅高清放映 - 《死魂灵》",
-      "type": "线下活动窗口",
-      "confidence": "中",
-      "score": 72,
-      "date": "2027.02.11",
-      "departments": [
-        "销售",
-        "营销",
-        "媒介"
-      ],
-      "sourceTier": "T1 猫眼演出",
-      "stage": "开票窗口期",
-      "query": "漫展 展会 IP 国漫",
-      "signals": [
-        "二次元/IP活动",
-        "周年"
-      ],
-      "object": "艺人项目方、粉丝站、本地商圈、品牌合作方",
-      "event": "猫眼演出出现相关节点：演艺厅高清放映 - 《死魂灵》",
-      "opportunity": "可围绕快闪、门店、商圈和城市路线做导流曝光。",
-      "next": "这个线下节点可以先按城市和人流动线筛一版户外资源。",
-      "source": "https://show.maoyan.com/",
-      "sourceName": "猫眼演出",
-      "sourceKind": "票务平台",
-      "collectedAt": "2026-12-30T18:38:31.898Z",
-      "firstSeenAt": "2026-12-30T15:57:04.138Z",
-      "lastSeenAt": "2026-12-30T18:38:31.898Z"
-    },
-    {
-      "id": "1ca0ebcdee48",
-      "title": "演艺厅高清放映 -《罗杰斯与汉默斯坦80周年纪念音乐会》",
-      "type": "线下活动窗口",
-      "confidence": "中",
-      "score": 72,
-      "date": "2027.02.08",
-      "departments": [
-        "销售",
-        "营销",
-        "媒介"
-      ],
-      "sourceTier": "T1 猫眼演出",
-      "stage": "开票窗口期",
-      "query": "漫展 展会 IP 国漫",
-      "signals": [
-        "二次元/IP活动",
-        "周年"
-      ],
-      "object": "艺人项目方、粉丝站、本地商圈、品牌合作方",
-      "event": "猫眼演出出现相关节点：演艺厅高清放映 -《罗杰斯与汉默斯坦80周年纪念音乐会》",
-      "opportunity": "可围绕快闪、门店、商圈和城市路线做导流曝光。",
-      "next": "这个线下节点可以先按城市和人流动线筛一版户外资源。",
-      "source": "https://show.maoyan.com/",
-      "sourceName": "猫眼演出",
-      "sourceKind": "票务平台",
-      "collectedAt": "2026-12-30T18:38:31.898Z",
-      "firstSeenAt": "2026-12-30T07:27:56.970Z",
-      "lastSeenAt": "2026-12-30T18:38:31.898Z"
-    },
-    {
-      "id": "2975b64d355b",
-      "title": "【外滩必打卡|亲子特惠】魔法儿童剧《魔法与物理奇妙秀》|沉浸互动|爆笑200％上海外滩专场",
-      "type": "线下活动窗口",
-      "confidence": "中",
-      "score": 70,
-      "date": "2026.12.31 - 2027.01.31",
-      "departments": [
-        "销售",
-        "营销",
-        "媒介"
-      ],
-      "sourceTier": "T1 猫眼演出",
-      "stage": "线下执行期",
-      "query": "快闪 打卡 门店 商圈",
-      "signals": [
-        "线下活动窗口",
-        "打卡"
-      ],
-      "object": "艺人项目方、粉丝站、本地商圈、品牌合作方",
-      "event": "猫眼演出出现相关节点：【外滩必打卡|亲子特惠】魔法儿童剧《魔法与物理奇妙秀》|沉浸互动|爆笑200％上海外滩专场",
-      "opportunity": "可围绕快闪、门店、商圈和城市路线做导流曝光。",
-      "next": "这个线下节点可以先按城市和人流动线筛一版户外资源。",
-      "source": "https://show.maoyan.com/",
-      "sourceName": "猫眼演出",
-      "sourceKind": "票务平台",
-      "collectedAt": "2026-12-30T18:38:31.898Z",
-      "firstSeenAt": "2026-12-25T15:37:08.623Z",
       "lastSeenAt": "2026-12-30T18:38:31.898Z"
     },
     {
@@ -1528,192 +3944,6 @@
       "lastSeenAt": "2026-12-30T18:38:31.898Z"
     },
     {
-      "id": "690ba214b848",
-      "title": "《谭咏麟与您「刻骨铭心」巡回演唱会 - 终极篇》上海站",
-      "type": "演唱会节点",
-      "confidence": "低",
-      "score": 69,
-      "date": "2026.12.31",
-      "departments": [
-        "销售",
-        "营销",
-        "媒介"
-      ],
-      "sourceTier": "T1 猫眼演出",
-      "stage": "演出节点期",
-      "query": "演唱会 巡回 开票 预售",
-      "signals": [
-        "演唱会节点",
-        "演唱会",
-        "巡回"
-      ],
-      "object": "艺人项目方、粉丝站、本地商圈、品牌合作方",
-      "event": "猫眼演出出现相关节点：《谭咏麟与您「刻骨铭心」巡回演唱会 - 终极篇》上海站",
-      "opportunity": "场馆周边、城市欢迎屏、商圈打卡、品牌联动和粉丝二现场氛围都可以切入。",
-      "next": "看到这个演出节点，如果你们需要城市氛围或场馆周边曝光，我们可以先整理一版可执行点位。",
-      "source": "https://show.maoyan.com/",
-      "sourceName": "猫眼演出",
-      "sourceKind": "票务平台",
-      "collectedAt": "2026-12-30T18:38:31.898Z",
-      "firstSeenAt": "2026-12-17T11:11:36.236Z",
-      "lastSeenAt": "2026-12-30T18:38:31.898Z"
-    },
-    {
-      "id": "7bb0679c1034",
-      "title": "2027动力火车“一路向前”巡回演唱会-上海站",
-      "type": "演唱会节点",
-      "confidence": "低",
-      "score": 69,
-      "date": "2027.02.27",
-      "departments": [
-        "销售",
-        "营销",
-        "媒介"
-      ],
-      "sourceTier": "T1 猫眼演出",
-      "stage": "演出节点期",
-      "query": "演唱会 巡回 开票 预售",
-      "signals": [
-        "演唱会节点",
-        "演唱会",
-        "巡回"
-      ],
-      "object": "艺人项目方、粉丝站、本地商圈、品牌合作方",
-      "event": "猫眼演出出现相关节点：2027动力火车“一路向前”巡回演唱会-上海站",
-      "opportunity": "场馆周边、城市欢迎屏、商圈打卡、品牌联动和粉丝二现场氛围都可以切入。",
-      "next": "看到这个演出节点，如果你们需要城市氛围或场馆周边曝光，我们可以先整理一版可执行点位。",
-      "source": "https://show.maoyan.com/",
-      "sourceName": "猫眼演出",
-      "sourceKind": "票务平台",
-      "collectedAt": "2026-12-30T18:38:31.898Z",
-      "firstSeenAt": "2026-12-29T07:47:22.517Z",
-      "lastSeenAt": "2026-12-30T18:38:31.898Z"
-    },
-    {
-      "id": "407e9516f3f0",
-      "title": "曾沛慈《礼物》巡回演唱会 上海站",
-      "type": "演唱会节点",
-      "confidence": "低",
-      "score": 69,
-      "date": "2027.03.20",
-      "departments": [
-        "销售",
-        "营销",
-        "媒介"
-      ],
-      "sourceTier": "T1 猫眼演出",
-      "stage": "演出节点期",
-      "query": "演唱会 巡回 开票 预售",
-      "signals": [
-        "演唱会节点",
-        "演唱会",
-        "巡回"
-      ],
-      "object": "艺人项目方、粉丝站、本地商圈、品牌合作方",
-      "event": "猫眼演出出现相关节点：曾沛慈《礼物》巡回演唱会 上海站",
-      "opportunity": "场馆周边、城市欢迎屏、商圈打卡、品牌联动和粉丝二现场氛围都可以切入。",
-      "next": "看到这个演出节点，如果你们需要城市氛围或场馆周边曝光，我们可以先整理一版可执行点位。",
-      "source": "https://show.maoyan.com/",
-      "sourceName": "猫眼演出",
-      "sourceKind": "票务平台",
-      "collectedAt": "2026-12-30T18:38:31.898Z",
-      "firstSeenAt": "2026-12-11T15:55:13.035Z",
-      "lastSeenAt": "2026-12-30T18:38:31.898Z"
-    },
-    {
-      "id": "665887ce981a",
-      "title": "梁咏琪 LOVE GiGi爱自己 巡回演唱会-上海站",
-      "type": "演唱会节点",
-      "confidence": "低",
-      "score": 69,
-      "date": "2027.01.09",
-      "departments": [
-        "销售",
-        "营销",
-        "媒介"
-      ],
-      "sourceTier": "T1 猫眼演出",
-      "stage": "演出节点期",
-      "query": "演唱会 巡回 开票 预售",
-      "signals": [
-        "演唱会节点",
-        "演唱会",
-        "巡回"
-      ],
-      "object": "艺人项目方、粉丝站、本地商圈、品牌合作方",
-      "event": "猫眼演出出现相关节点：梁咏琪 LOVE GiGi爱自己 巡回演唱会-上海站",
-      "opportunity": "场馆周边、城市欢迎屏、商圈打卡、品牌联动和粉丝二现场氛围都可以切入。",
-      "next": "看到这个演出节点，如果你们需要城市氛围或场馆周边曝光，我们可以先整理一版可执行点位。",
-      "source": "https://show.maoyan.com/",
-      "sourceName": "猫眼演出",
-      "sourceKind": "票务平台",
-      "collectedAt": "2026-12-30T18:38:31.898Z",
-      "firstSeenAt": "2026-11-25T09:21:02.990Z",
-      "lastSeenAt": "2026-12-30T18:38:31.898Z"
-    },
-    {
-      "id": "c5408989c0a2",
-      "title": "上海LIVERSE音宇宙艺术中心",
-      "type": "演唱会节点",
-      "confidence": "低",
-      "score": 69,
-      "date": "2027.03.20",
-      "departments": [
-        "销售",
-        "营销",
-        "媒介"
-      ],
-      "sourceTier": "T1 猫眼演出",
-      "stage": "演出节点期",
-      "query": "演唱会 巡回 开票 预售",
-      "signals": [
-        "演唱会节点",
-        "演唱会",
-        "巡回"
-      ],
-      "object": "艺人项目方、粉丝站、本地商圈、品牌合作方",
-      "event": "猫眼演出出现相关节点：上海LIVERSE音宇宙艺术中心",
-      "opportunity": "场馆周边、城市欢迎屏、商圈打卡、品牌联动和粉丝二现场氛围都可以切入。",
-      "next": "看到这个演出节点，如果你们需要城市氛围或场馆周边曝光，我们可以先整理一版可执行点位。",
-      "source": "https://show.maoyan.com/",
-      "sourceName": "猫眼演出",
-      "sourceKind": "票务平台",
-      "collectedAt": "2026-12-30T18:38:31.898Z",
-      "firstSeenAt": "2026-12-24T06:53:00.026Z",
-      "lastSeenAt": "2026-12-30T18:38:31.898Z"
-    },
-    {
-      "id": "f8b9e99e4bc7",
-      "title": "VISA｜中国建设银行龙卡VISA信用卡倾情呈献 About Life刘德华巡回演唱会-上海站",
-      "type": "演唱会节点",
-      "confidence": "低",
-      "score": 69,
-      "date": "2027.02.13 - 02.28",
-      "departments": [
-        "销售",
-        "营销",
-        "媒介"
-      ],
-      "sourceTier": "T1 猫眼演出",
-      "stage": "演出节点期",
-      "query": "演唱会 巡回 开票 预售",
-      "signals": [
-        "演唱会节点",
-        "演唱会",
-        "巡回"
-      ],
-      "object": "艺人项目方、粉丝站、本地商圈、品牌合作方",
-      "event": "猫眼演出出现相关节点：VISA｜中国建设银行龙卡VISA信用卡倾情呈献 About Life刘德华巡回演唱会-上海站",
-      "opportunity": "场馆周边、城市欢迎屏、商圈打卡、品牌联动和粉丝二现场氛围都可以切入。",
-      "next": "看到这个演出节点，如果你们需要城市氛围或场馆周边曝光，我们可以先整理一版可执行点位。",
-      "source": "https://show.maoyan.com/",
-      "sourceName": "猫眼演出",
-      "sourceKind": "票务平台",
-      "collectedAt": "2026-12-30T18:38:31.898Z",
-      "firstSeenAt": "2026-12-26T06:51:18.784Z",
-      "lastSeenAt": "2026-12-30T18:38:31.898Z"
-    },
-    {
       "id": "b2b3db31812c",
       "title": "[{\"name\":\"演唱会\",\"id\":\"1\"},{\"name\":\"话剧歌剧\",\"id\":\"3\"},{\"name\":\"体育比赛\",\"id\":\"6\"},{\"name\":\"儿童亲子\",\"id\":\"100\"}]",
       "type": "线下活动窗口",
@@ -1744,36 +3974,6 @@
       "lastSeenAt": "2026-12-30T18:38:31.898Z"
     },
     {
-      "id": "4e2c3d837a46",
-      "title": "《上海•「进行时」2027山鬼演唱会-上海站》",
-      "type": "演唱会节点",
-      "confidence": "低",
-      "score": 68,
-      "date": "2027.01.16",
-      "departments": [
-        "销售",
-        "营销",
-        "媒介"
-      ],
-      "sourceTier": "T1 猫眼演出",
-      "stage": "演出节点期",
-      "query": "演唱会 巡回 开票 预售",
-      "signals": [
-        "演唱会节点",
-        "演唱会"
-      ],
-      "object": "艺人项目方、粉丝站、本地商圈、品牌合作方",
-      "event": "猫眼演出出现相关节点：《上海•「进行时」2027山鬼演唱会-上海站》",
-      "opportunity": "场馆周边、城市欢迎屏、商圈打卡、品牌联动和粉丝二现场氛围都可以切入。",
-      "next": "看到这个演出节点，如果你们需要城市氛围或场馆周边曝光，我们可以先整理一版可执行点位。",
-      "source": "https://show.maoyan.com/",
-      "sourceName": "猫眼演出",
-      "sourceKind": "票务平台",
-      "collectedAt": "2026-12-30T18:38:31.898Z",
-      "firstSeenAt": "2026-12-20T05:45:51.395Z",
-      "lastSeenAt": "2026-12-30T18:38:31.898Z"
-    },
-    {
       "id": "1deb05c4631b",
       "title": "《我们的爱》给未来的自己流行金曲传递演唱会",
       "type": "线下活动窗口",
@@ -1801,460 +4001,6 @@
       "sourceKind": "票务平台",
       "collectedAt": "2026-12-30T18:38:31.898Z",
       "firstSeenAt": "2026-12-14T14:59:59.709Z",
-      "lastSeenAt": "2026-12-30T18:38:31.898Z"
-    },
-    {
-      "id": "31ae5fa25b81",
-      "title": "《我只在乎你》海派邓丽君吕雅芬专场演唱会",
-      "type": "演唱会节点",
-      "confidence": "低",
-      "score": 68,
-      "date": "2027.01.16",
-      "departments": [
-        "销售",
-        "营销",
-        "媒介"
-      ],
-      "sourceTier": "T1 猫眼演出",
-      "stage": "演出节点期",
-      "query": "演唱会 巡回 开票 预售",
-      "signals": [
-        "演唱会节点",
-        "演唱会"
-      ],
-      "object": "艺人项目方、粉丝站、本地商圈、品牌合作方",
-      "event": "猫眼演出出现相关节点：《我只在乎你》海派邓丽君吕雅芬专场演唱会",
-      "opportunity": "场馆周边、城市欢迎屏、商圈打卡、品牌联动和粉丝二现场氛围都可以切入。",
-      "next": "看到这个演出节点，如果你们需要城市氛围或场馆周边曝光，我们可以先整理一版可执行点位。",
-      "source": "https://show.maoyan.com/",
-      "sourceName": "猫眼演出",
-      "sourceKind": "票务平台",
-      "collectedAt": "2026-12-30T18:38:31.898Z",
-      "firstSeenAt": "2026-12-16T03:37:54.620Z",
-      "lastSeenAt": "2026-12-30T18:38:31.898Z"
-    },
-    {
-      "id": "e1225426cc87",
-      "title": "『我怀念的』2027跨年演唱会｜千禧年起2000-2026年TOP金曲大赏-北京站",
-      "type": "演唱会节点",
-      "confidence": "低",
-      "score": 68,
-      "date": "待确认",
-      "departments": [
-        "销售",
-        "营销",
-        "媒介"
-      ],
-      "sourceTier": "T1 秀动",
-      "stage": "演出节点期",
-      "query": "演唱会 巡回 开票 预售",
-      "signals": [
-        "演唱会节点",
-        "演唱会"
-      ],
-      "object": "音乐节主办、Livehouse 主办、本地商圈",
-      "event": "秀动出现相关节点：『我怀念的』2027跨年演唱会｜千禧年起2000-2026年TOP金曲大赏-北京站",
-      "opportunity": "场馆周边、城市欢迎屏、商圈打卡、品牌联动和粉丝二现场氛围都可以切入。",
-      "next": "看到这个演出节点，如果你们需要城市氛围或场馆周边曝光，我们可以先整理一版可执行点位。",
-      "source": "https://www.showstart.com/",
-      "sourceName": "秀动",
-      "sourceKind": "票务平台",
-      "collectedAt": "2026-12-30T18:38:31.898Z",
-      "firstSeenAt": "2026-12-28T13:36:09.358Z",
-      "lastSeenAt": "2026-12-30T18:38:31.898Z"
-    },
-    {
-      "id": "d874ef8ecfe9",
-      "title": "『最初的梦想』2027跨年演唱会｜千禧年起2000-2026年TOP金曲大赏-上海站",
-      "type": "演唱会节点",
-      "confidence": "低",
-      "score": 68,
-      "date": "2027.02.11",
-      "departments": [
-        "销售",
-        "营销",
-        "媒介"
-      ],
-      "sourceTier": "T1 猫眼演出",
-      "stage": "演出节点期",
-      "query": "演唱会 巡回 开票 预售",
-      "signals": [
-        "演唱会节点",
-        "演唱会"
-      ],
-      "object": "艺人项目方、粉丝站、本地商圈、品牌合作方",
-      "event": "猫眼演出出现相关节点：『最初的梦想』2027跨年演唱会｜千禧年起2000-2026年TOP金曲大赏-上海站",
-      "opportunity": "场馆周边、城市欢迎屏、商圈打卡、品牌联动和粉丝二现场氛围都可以切入。",
-      "next": "看到这个演出节点，如果你们需要城市氛围或场馆周边曝光，我们可以先整理一版可执行点位。",
-      "source": "https://show.maoyan.com/",
-      "sourceName": "猫眼演出",
-      "sourceKind": "票务平台",
-      "collectedAt": "2026-12-30T18:38:31.898Z",
-      "firstSeenAt": "2026-12-17T06:44:50.147Z",
-      "lastSeenAt": "2026-12-30T18:38:31.898Z"
-    },
-    {
-      "id": "cd6a81e2ae8a",
-      "title": "【给未来的自己】2027新年演唱会，一起321，此刻将来我们万岁！（北京站）",
-      "type": "演唱会节点",
-      "confidence": "低",
-      "score": 68,
-      "date": "待确认",
-      "departments": [
-        "销售",
-        "营销",
-        "媒介"
-      ],
-      "sourceTier": "T1 秀动",
-      "stage": "演出节点期",
-      "query": "演唱会 巡回 开票 预售",
-      "signals": [
-        "演唱会节点",
-        "演唱会"
-      ],
-      "object": "音乐节主办、Livehouse 主办、本地商圈",
-      "event": "秀动出现相关节点：【给未来的自己】2027新年演唱会，一起321，此刻将来我们万岁！（北京站）",
-      "opportunity": "场馆周边、城市欢迎屏、商圈打卡、品牌联动和粉丝二现场氛围都可以切入。",
-      "next": "看到这个演出节点，如果你们需要城市氛围或场馆周边曝光，我们可以先整理一版可执行点位。",
-      "source": "https://www.showstart.com/",
-      "sourceName": "秀动",
-      "sourceKind": "票务平台",
-      "collectedAt": "2026-12-30T18:38:31.898Z",
-      "firstSeenAt": "2026-12-29T12:58:00.198Z",
-      "lastSeenAt": "2026-12-30T18:38:31.898Z"
-    },
-    {
-      "id": "29e7c3a22139",
-      "title": "2026-2027赛季中国男子篮球职业联赛CBA-杭州赛区浙商证券主场比赛",
-      "type": "演唱会节点",
-      "confidence": "低",
-      "score": 68,
-      "date": "2027.01.03 / 01.06",
-      "departments": [
-        "销售",
-        "营销",
-        "媒介"
-      ],
-      "sourceTier": "T1 猫眼演出",
-      "stage": "演出节点期",
-      "query": "演唱会 巡回 开票 预售",
-      "signals": [
-        "演唱会节点",
-        "体育场"
-      ],
-      "object": "艺人项目方、粉丝站、本地商圈、品牌合作方",
-      "event": "猫眼演出出现相关节点：2026-2027赛季中国男子篮球职业联赛CBA-杭州赛区浙商证券主场比赛",
-      "opportunity": "场馆周边、城市欢迎屏、商圈打卡、品牌联动和粉丝二现场氛围都可以切入。",
-      "next": "看到这个演出节点，如果你们需要城市氛围或场馆周边曝光，我们可以先整理一版可执行点位。",
-      "source": "https://show.maoyan.com/",
-      "sourceName": "猫眼演出",
-      "sourceKind": "票务平台",
-      "collectedAt": "2026-12-30T18:38:31.898Z",
-      "firstSeenAt": "2026-12-30T12:10:37.650Z",
-      "lastSeenAt": "2026-12-30T18:38:31.898Z"
-    },
-    {
-      "id": "79bcec6d3ad4",
-      "title": "2027 跨年倒计时演唱会『共赴美好时光』经典情歌 & 流行金曲狂欢夜-上海站",
-      "type": "演唱会节点",
-      "confidence": "低",
-      "score": 68,
-      "date": "2027.05.29 - 06.06",
-      "departments": [
-        "销售",
-        "营销",
-        "媒介"
-      ],
-      "sourceTier": "T1 猫眼演出",
-      "stage": "演出节点期",
-      "query": "演唱会 巡回 开票 预售",
-      "signals": [
-        "演唱会节点",
-        "演唱会"
-      ],
-      "object": "艺人项目方、粉丝站、本地商圈、品牌合作方",
-      "event": "猫眼演出出现相关节点：2027 跨年倒计时演唱会『共赴美好时光』经典情歌 & 流行金曲狂欢夜-上海站",
-      "opportunity": "场馆周边、城市欢迎屏、商圈打卡、品牌联动和粉丝二现场氛围都可以切入。",
-      "next": "看到这个演出节点，如果你们需要城市氛围或场馆周边曝光，我们可以先整理一版可执行点位。",
-      "source": "https://show.maoyan.com/",
-      "sourceName": "猫眼演出",
-      "sourceKind": "票务平台",
-      "collectedAt": "2026-12-30T18:38:31.898Z",
-      "firstSeenAt": "2026-12-17T06:44:50.147Z",
-      "lastSeenAt": "2026-12-30T18:38:31.898Z"
-    },
-    {
-      "id": "25c265d131e6",
-      "title": "2027 Light UP重燃巅峰演唱会-上海站",
-      "type": "演唱会节点",
-      "confidence": "低",
-      "score": 68,
-      "date": "2027.01.16",
-      "departments": [
-        "销售",
-        "营销",
-        "媒介"
-      ],
-      "sourceTier": "T1 猫眼演出",
-      "stage": "演出节点期",
-      "query": "演唱会 巡回 开票 预售",
-      "signals": [
-        "演唱会节点",
-        "演唱会"
-      ],
-      "object": "艺人项目方、粉丝站、本地商圈、品牌合作方",
-      "event": "猫眼演出出现相关节点：2027 Light UP重燃巅峰演唱会-上海站",
-      "opportunity": "场馆周边、城市欢迎屏、商圈打卡、品牌联动和粉丝二现场氛围都可以切入。",
-      "next": "看到这个演出节点，如果你们需要城市氛围或场馆周边曝光，我们可以先整理一版可执行点位。",
-      "source": "https://show.maoyan.com/",
-      "sourceName": "猫眼演出",
-      "sourceKind": "票务平台",
-      "collectedAt": "2026-12-30T18:38:31.898Z",
-      "firstSeenAt": "2026-12-18T05:59:48.565Z",
-      "lastSeenAt": "2026-12-30T18:38:31.898Z"
-    },
-    {
-      "id": "5e3fd186865e",
-      "title": "2027跨年狂欢&倒计时【派对动物】演唱会，地表最嗨，你你你你要跳舞吗！（北京站）",
-      "type": "演唱会节点",
-      "confidence": "低",
-      "score": 68,
-      "date": "待确认",
-      "departments": [
-        "销售",
-        "营销",
-        "媒介"
-      ],
-      "sourceTier": "T1 秀动",
-      "stage": "演出节点期",
-      "query": "演唱会 巡回 开票 预售",
-      "signals": [
-        "演唱会节点",
-        "演唱会"
-      ],
-      "object": "音乐节主办、Livehouse 主办、本地商圈",
-      "event": "秀动出现相关节点：2027跨年狂欢&倒计时【派对动物】演唱会，地表最嗨，你你你你要跳舞吗！（北京站）",
-      "opportunity": "场馆周边、城市欢迎屏、商圈打卡、品牌联动和粉丝二现场氛围都可以切入。",
-      "next": "看到这个演出节点，如果你们需要城市氛围或场馆周边曝光，我们可以先整理一版可执行点位。",
-      "source": "https://www.showstart.com/",
-      "sourceName": "秀动",
-      "sourceKind": "票务平台",
-      "collectedAt": "2026-12-30T18:38:31.898Z",
-      "firstSeenAt": "2026-12-27T15:14:41.847Z",
-      "lastSeenAt": "2026-12-30T18:38:31.898Z"
-    },
-    {
-      "id": "7c042cec9442",
-      "title": "2027跨年演唱会《美好的时光》—北京站",
-      "type": "演唱会节点",
-      "confidence": "低",
-      "score": 68,
-      "date": "待确认",
-      "departments": [
-        "销售",
-        "营销",
-        "媒介"
-      ],
-      "sourceTier": "T1 秀动",
-      "stage": "演出节点期",
-      "query": "演唱会 巡回 开票 预售",
-      "signals": [
-        "演唱会节点",
-        "演唱会"
-      ],
-      "object": "音乐节主办、Livehouse 主办、本地商圈",
-      "event": "秀动出现相关节点：2027跨年演唱会《美好的时光》—北京站",
-      "opportunity": "场馆周边、城市欢迎屏、商圈打卡、品牌联动和粉丝二现场氛围都可以切入。",
-      "next": "看到这个演出节点，如果你们需要城市氛围或场馆周边曝光，我们可以先整理一版可执行点位。",
-      "source": "https://www.showstart.com/",
-      "sourceName": "秀动",
-      "sourceKind": "票务平台",
-      "collectedAt": "2026-12-30T18:38:31.898Z",
-      "firstSeenAt": "2026-12-27T15:14:41.847Z",
-      "lastSeenAt": "2026-12-30T18:38:31.898Z"
-    },
-    {
-      "id": "e47acb0c0bd9",
-      "title": "2027跨年演唱会「最美好的相遇」北京站",
-      "type": "演唱会节点",
-      "confidence": "低",
-      "score": 68,
-      "date": "待确认",
-      "departments": [
-        "销售",
-        "营销",
-        "媒介"
-      ],
-      "sourceTier": "T1 秀动",
-      "stage": "演出节点期",
-      "query": "演唱会 巡回 开票 预售",
-      "signals": [
-        "演唱会节点",
-        "演唱会"
-      ],
-      "object": "音乐节主办、Livehouse 主办、本地商圈",
-      "event": "秀动出现相关节点：2027跨年演唱会「最美好的相遇」北京站",
-      "opportunity": "场馆周边、城市欢迎屏、商圈打卡、品牌联动和粉丝二现场氛围都可以切入。",
-      "next": "看到这个演出节点，如果你们需要城市氛围或场馆周边曝光，我们可以先整理一版可执行点位。",
-      "source": "https://www.showstart.com/",
-      "sourceName": "秀动",
-      "sourceKind": "票务平台",
-      "collectedAt": "2026-12-30T18:38:31.898Z",
-      "firstSeenAt": "2026-12-27T15:14:41.847Z",
-      "lastSeenAt": "2026-12-30T18:38:31.898Z"
-    },
-    {
-      "id": "1d3fd51a47fb",
-      "title": "2027跨年演唱会『最美的期待』华语金曲狂欢夜-上海站",
-      "type": "演唱会节点",
-      "confidence": "低",
-      "score": 68,
-      "date": "2026.12.31",
-      "departments": [
-        "销售",
-        "营销",
-        "媒介"
-      ],
-      "sourceTier": "T1 猫眼演出",
-      "stage": "演出节点期",
-      "query": "演唱会 巡回 开票 预售",
-      "signals": [
-        "演唱会节点",
-        "演唱会"
-      ],
-      "object": "艺人项目方、粉丝站、本地商圈、品牌合作方",
-      "event": "猫眼演出出现相关节点：2027跨年演唱会『最美的期待』华语金曲狂欢夜-上海站",
-      "opportunity": "场馆周边、城市欢迎屏、商圈打卡、品牌联动和粉丝二现场氛围都可以切入。",
-      "next": "看到这个演出节点，如果你们需要城市氛围或场馆周边曝光，我们可以先整理一版可执行点位。",
-      "source": "https://show.maoyan.com/",
-      "sourceName": "猫眼演出",
-      "sourceKind": "票务平台",
-      "collectedAt": "2026-12-30T18:38:31.898Z",
-      "firstSeenAt": "2026-12-17T06:44:50.147Z",
-      "lastSeenAt": "2026-12-30T18:38:31.898Z"
-    },
-    {
-      "id": "14e43650b061",
-      "title": "2027年做好GEO：既要AI“能见度”，也要消费者“能信度”",
-      "type": "二次元/IP活动",
-      "confidence": "低",
-      "score": 68,
-      "date": "2026/12/28",
-      "departments": [
-        "销售",
-        "营销",
-        "媒介"
-      ],
-      "sourceTier": "T1.5 广告门",
-      "stage": "机会观察期",
-      "query": "品牌 官宣 代言 全球 漫展 展会 IP 国漫",
-      "signals": [
-        "品牌宣发",
-        "品牌",
-        "二次元/IP活动",
-        "IP"
-      ],
-      "object": "品牌市场部、代理公司、公关公司",
-      "event": "广告门出现相关节点：2027年做好GEO：既要AI“能见度”，也要消费者“能信度”",
-      "opportunity": "适合做展会前预热、现场导流、IP周年氛围、商圈屏和粉丝打卡。",
-      "next": "这个节点适合做展会和IP氛围，可以先看主会场、商圈和粉丝动线附近资源。",
-      "source": "https://www.adquan.com/article/366760",
-      "sourceName": "广告门",
-      "sourceKind": "品牌营销",
-      "collectedAt": "2026-12-30T18:38:31.898Z",
-      "firstSeenAt": "2026-12-28T07:33:44.086Z",
-      "lastSeenAt": "2026-12-30T18:38:31.898Z"
-    },
-    {
-      "id": "39d05956c854",
-      "title": "2027新年演唱会「以爱之名」·北京站",
-      "type": "演唱会节点",
-      "confidence": "低",
-      "score": 68,
-      "date": "待确认",
-      "departments": [
-        "销售",
-        "营销",
-        "媒介"
-      ],
-      "sourceTier": "T1 秀动",
-      "stage": "演出节点期",
-      "query": "演唱会 巡回 开票 预售",
-      "signals": [
-        "演唱会节点",
-        "演唱会"
-      ],
-      "object": "音乐节主办、Livehouse 主办、本地商圈",
-      "event": "秀动出现相关节点：2027新年演唱会「以爱之名」·北京站",
-      "opportunity": "场馆周边、城市欢迎屏、商圈打卡、品牌联动和粉丝二现场氛围都可以切入。",
-      "next": "看到这个演出节点，如果你们需要城市氛围或场馆周边曝光，我们可以先整理一版可执行点位。",
-      "source": "https://www.showstart.com/",
-      "sourceName": "秀动",
-      "sourceKind": "票务平台",
-      "collectedAt": "2026-12-30T18:38:31.898Z",
-      "firstSeenAt": "2026-12-27T15:14:41.847Z",
-      "lastSeenAt": "2026-12-30T18:38:31.898Z"
-    },
-    {
-      "id": "5b95e0cf7898",
-      "title": "从村口打到国际机场 , 千问办公杀疯了！",
-      "type": "二次元/IP活动",
-      "confidence": "低",
-      "score": 68,
-      "date": "2026/12/28",
-      "departments": [
-        "销售",
-        "营销",
-        "媒介"
-      ],
-      "sourceTier": "T1.5 广告门",
-      "stage": "机会观察期",
-      "query": "品牌 官宣 代言 全球 漫展 展会 IP 国漫",
-      "signals": [
-        "品牌宣发",
-        "广告",
-        "二次元/IP活动",
-        "IP"
-      ],
-      "object": "品牌市场部、代理公司、公关公司",
-      "event": "广告门出现相关节点：从村口打到国际机场 , 千问办公杀疯了！",
-      "opportunity": "适合做展会前预热、现场导流、IP周年氛围、商圈屏和粉丝打卡。",
-      "next": "这个节点适合做展会和IP氛围，可以先看主会场、商圈和粉丝动线附近资源。",
-      "source": "https://www.adquan.com/article/366762",
-      "sourceName": "广告门",
-      "sourceKind": "品牌营销",
-      "collectedAt": "2026-12-30T18:38:31.898Z",
-      "firstSeenAt": "2026-12-28T07:33:44.086Z",
-      "lastSeenAt": "2026-12-30T18:38:31.898Z"
-    },
-    {
-      "id": "fcf0e0ff052c",
-      "title": "跨年演唱会【第25小时】@朝阳-千禧年历年金曲串烧&2027跨年倒计时（北京站）",
-      "type": "演唱会节点",
-      "confidence": "低",
-      "score": 68,
-      "date": "待确认",
-      "departments": [
-        "销售",
-        "营销",
-        "媒介"
-      ],
-      "sourceTier": "T1 秀动",
-      "stage": "演出节点期",
-      "query": "演唱会 巡回 开票 预售",
-      "signals": [
-        "演唱会节点",
-        "演唱会"
-      ],
-      "object": "音乐节主办、Livehouse 主办、本地商圈",
-      "event": "秀动出现相关节点：跨年演唱会【第25小时】@朝阳-千禧年历年金曲串烧&2027跨年倒计时（北京站）",
-      "opportunity": "场馆周边、城市欢迎屏、商圈打卡、品牌联动和粉丝二现场氛围都可以切入。",
-      "next": "看到这个演出节点，如果你们需要城市氛围或场馆周边曝光，我们可以先整理一版可执行点位。",
-      "source": "https://www.showstart.com/",
-      "sourceName": "秀动",
-      "sourceKind": "票务平台",
-      "collectedAt": "2026-12-30T18:38:31.898Z",
-      "firstSeenAt": "2026-12-27T15:14:41.847Z",
       "lastSeenAt": "2026-12-30T18:38:31.898Z"
     },
     {
@@ -2290,98 +4036,6 @@
       "lastSeenAt": "2026-12-30T18:38:31.898Z"
     },
     {
-      "id": "ea918e504923",
-      "title": "上海京剧院2027年新年演唱会",
-      "type": "演唱会节点",
-      "confidence": "低",
-      "score": 68,
-      "date": "2027.01.01",
-      "departments": [
-        "销售",
-        "营销",
-        "媒介"
-      ],
-      "sourceTier": "T1 猫眼演出",
-      "stage": "演出节点期",
-      "query": "演唱会 巡回 开票 预售",
-      "signals": [
-        "演唱会节点",
-        "演唱会"
-      ],
-      "object": "艺人项目方、粉丝站、本地商圈、品牌合作方",
-      "event": "猫眼演出出现相关节点：上海京剧院2027年新年演唱会",
-      "opportunity": "场馆周边、城市欢迎屏、商圈打卡、品牌联动和粉丝二现场氛围都可以切入。",
-      "next": "看到这个演出节点，如果你们需要城市氛围或场馆周边曝光，我们可以先整理一版可执行点位。",
-      "source": "https://show.maoyan.com/",
-      "sourceName": "猫眼演出",
-      "sourceKind": "票务平台",
-      "collectedAt": "2026-12-30T18:38:31.898Z",
-      "firstSeenAt": "2026-12-09T12:07:49.892Z",
-      "lastSeenAt": "2026-12-30T18:38:31.898Z"
-    },
-    {
-      "id": "fd364c058c24",
-      "title": "星巴克究竟在联名物料里藏了多少创意？",
-      "type": "二次元/IP活动",
-      "confidence": "低",
-      "score": 68,
-      "date": "2026/12/28",
-      "departments": [
-        "销售",
-        "营销",
-        "媒介"
-      ],
-      "sourceTier": "T1.5 广告门",
-      "stage": "机会观察期",
-      "query": "品牌 官宣 代言 全球 漫展 展会 IP 国漫",
-      "signals": [
-        "品牌宣发",
-        "品牌",
-        "二次元/IP活动",
-        "IP"
-      ],
-      "object": "品牌市场部、代理公司、公关公司",
-      "event": "广告门出现相关节点：星巴克究竟在联名物料里藏了多少创意？",
-      "opportunity": "适合做展会前预热、现场导流、IP周年氛围、商圈屏和粉丝打卡。",
-      "next": "这个节点适合做展会和IP氛围，可以先看主会场、商圈和粉丝动线附近资源。",
-      "source": "https://www.adquan.com/article/366761",
-      "sourceName": "广告门",
-      "sourceKind": "品牌营销",
-      "collectedAt": "2026-12-30T18:38:31.898Z",
-      "firstSeenAt": "2026-12-28T07:33:44.086Z",
-      "lastSeenAt": "2026-12-30T18:38:31.898Z"
-    },
-    {
-      "id": "1727c1780820",
-      "title": "杨策《Infinite无限》新专辑巡演 北京站",
-      "type": "演唱会节点",
-      "confidence": "低",
-      "score": 68,
-      "date": "待确认",
-      "departments": [
-        "销售",
-        "营销",
-        "媒介"
-      ],
-      "sourceTier": "T1 秀动",
-      "stage": "演出节点期",
-      "query": "演唱会 巡回 开票 预售",
-      "signals": [
-        "演唱会节点",
-        "演唱会"
-      ],
-      "object": "音乐节主办、Livehouse 主办、本地商圈",
-      "event": "秀动出现相关节点：杨策《Infinite无限》新专辑巡演 北京站",
-      "opportunity": "场馆周边、城市欢迎屏、商圈打卡、品牌联动和粉丝二现场氛围都可以切入。",
-      "next": "看到这个演出节点，如果你们需要城市氛围或场馆周边曝光，我们可以先整理一版可执行点位。",
-      "source": "https://www.showstart.com/",
-      "sourceName": "秀动",
-      "sourceKind": "票务平台",
-      "collectedAt": "2026-12-30T18:38:31.898Z",
-      "firstSeenAt": "2026-12-27T15:14:41.847Z",
-      "lastSeenAt": "2026-12-30T18:38:31.898Z"
-    },
-    {
       "id": "7c093ac3c3f3",
       "title": "[油罐艺术中心] 油罐艺术不眠夜2027",
       "type": "二次元/IP活动",
@@ -2412,686 +4066,6 @@
       "lastSeenAt": "2026-12-30T18:38:31.898Z"
     },
     {
-      "id": "b34009546d6a",
-      "title": "【上海首演】开心麻花首部爆笑循环大戏《回魂耶》",
-      "type": "线下活动窗口",
-      "confidence": "低",
-      "score": 67,
-      "date": "2027.03.20",
-      "departments": [
-        "销售",
-        "营销",
-        "媒介"
-      ],
-      "sourceTier": "T1 猫眼演出",
-      "stage": "机会观察期",
-      "query": "漫展 展会 IP 国漫",
-      "signals": [
-        "二次元/IP活动",
-        "国漫"
-      ],
-      "object": "艺人项目方、粉丝站、本地商圈、品牌合作方",
-      "event": "猫眼演出出现相关节点：【上海首演】开心麻花首部爆笑循环大戏《回魂耶》",
-      "opportunity": "可围绕快闪、门店、商圈和城市路线做导流曝光。",
-      "next": "这个线下节点可以先按城市和人流动线筛一版户外资源。",
-      "source": "https://show.maoyan.com/",
-      "sourceName": "猫眼演出",
-      "sourceKind": "票务平台",
-      "collectedAt": "2026-12-30T18:38:31.898Z",
-      "firstSeenAt": "2026-12-29T07:47:22.517Z",
-      "lastSeenAt": "2026-12-30T18:38:31.898Z"
-    },
-    {
-      "id": "a39fca14c4ba",
-      "title": "古影沉浸式互动游戏剧场 《1941·新和医院》",
-      "type": "线下活动窗口",
-      "confidence": "低",
-      "score": 67,
-      "date": "2026.11.01 - 12.31",
-      "departments": [
-        "销售",
-        "营销",
-        "媒介"
-      ],
-      "sourceTier": "T1 猫眼演出",
-      "stage": "机会观察期",
-      "query": "漫展 展会 IP 国漫",
-      "signals": [
-        "二次元/IP活动",
-        "游戏"
-      ],
-      "object": "艺人项目方、粉丝站、本地商圈、品牌合作方",
-      "event": "猫眼演出出现相关节点：古影沉浸式互动游戏剧场 《1941·新和医院》",
-      "opportunity": "可围绕快闪、门店、商圈和城市路线做导流曝光。",
-      "next": "这个线下节点可以先按城市和人流动线筛一版户外资源。",
-      "source": "https://show.maoyan.com/",
-      "sourceName": "猫眼演出",
-      "sourceKind": "票务平台",
-      "collectedAt": "2026-12-30T18:38:31.898Z",
-      "firstSeenAt": "2026-11-12T07:50:10.687Z",
-      "lastSeenAt": "2026-12-30T18:38:31.898Z"
-    },
-    {
-      "id": "25f172516afd",
-      "title": "临港少年宫童梦剧场 | 玩库科学知识儿童剧《人体秘境大救援》",
-      "type": "线下活动窗口",
-      "confidence": "低",
-      "score": 67,
-      "date": "2027.03.19 - 03.21",
-      "departments": [
-        "销售",
-        "营销",
-        "媒介"
-      ],
-      "sourceTier": "T1 猫眼演出",
-      "stage": "机会观察期",
-      "query": "漫展 展会 IP 国漫",
-      "signals": [
-        "二次元/IP活动",
-        "国漫"
-      ],
-      "object": "艺人项目方、粉丝站、本地商圈、品牌合作方",
-      "event": "猫眼演出出现相关节点：临港少年宫童梦剧场 | 玩库科学知识儿童剧《人体秘境大救援》",
-      "opportunity": "可围绕快闪、门店、商圈和城市路线做导流曝光。",
-      "next": "这个线下节点可以先按城市和人流动线筛一版户外资源。",
-      "source": "https://show.maoyan.com/",
-      "sourceName": "猫眼演出",
-      "sourceKind": "票务平台",
-      "collectedAt": "2026-12-30T18:38:31.898Z",
-      "firstSeenAt": "2026-12-29T07:47:22.517Z",
-      "lastSeenAt": "2026-12-30T18:38:31.898Z"
-    },
-    {
-      "id": "9ba38a218e51",
-      "title": "数字一大·初心之旅+力量之源·信仰堡垒联票",
-      "type": "二次元/IP活动",
-      "confidence": "低",
-      "score": 67,
-      "date": "2026.12.31",
-      "departments": [
-        "销售",
-        "营销",
-        "媒介"
-      ],
-      "sourceTier": "T1 猫眼演出",
-      "stage": "机会观察期",
-      "query": "漫展 展会 IP 国漫",
-      "signals": [
-        "二次元/IP活动",
-        "ONLY"
-      ],
-      "object": "艺人项目方、粉丝站、本地商圈、品牌合作方",
-      "event": "猫眼演出出现相关节点：数字一大·初心之旅+力量之源·信仰堡垒联票",
-      "opportunity": "适合做展会前预热、现场导流、IP周年氛围、商圈屏和粉丝打卡。",
-      "next": "这个节点适合做展会和IP氛围，可以先看主会场、商圈和粉丝动线附近资源。",
-      "source": "https://show.maoyan.com/",
-      "sourceName": "猫眼演出",
-      "sourceKind": "票务平台",
-      "collectedAt": "2026-12-30T18:38:31.898Z",
-      "firstSeenAt": "2026-12-24T06:53:00.026Z",
-      "lastSeenAt": "2026-12-30T18:38:31.898Z"
-    },
-    {
-      "id": "a9fb85a96dd5",
-      "title": "王者荣耀Only",
-      "type": "二次元/IP活动",
-      "confidence": "低",
-      "score": 67,
-      "date": "2026.12.22 - 2027.12.31",
-      "departments": [
-        "销售",
-        "营销",
-        "媒介"
-      ],
-      "sourceTier": "T1 猫眼演出",
-      "stage": "机会观察期",
-      "query": "漫展 展会 IP 国漫",
-      "signals": [
-        "二次元/IP活动",
-        "ONLY"
-      ],
-      "object": "艺人项目方、粉丝站、本地商圈、品牌合作方",
-      "event": "猫眼演出出现相关节点：王者荣耀Only",
-      "opportunity": "适合做展会前预热、现场导流、IP周年氛围、商圈屏和粉丝打卡。",
-      "next": "这个节点适合做展会和IP氛围，可以先看主会场、商圈和粉丝动线附近资源。",
-      "source": "https://show.maoyan.com/",
-      "sourceName": "猫眼演出",
-      "sourceKind": "票务平台",
-      "collectedAt": "2026-12-30T18:38:31.898Z",
-      "firstSeenAt": "2026-12-21T12:13:48.494Z",
-      "lastSeenAt": "2026-12-30T18:38:31.898Z"
-    },
-    {
-      "id": "ea7b6a5e3715",
-      "title": "新世纪福音战士·30周年纪念活动-上海新世界E展空间",
-      "type": "二次元/IP活动",
-      "confidence": "低",
-      "score": 67,
-      "date": "2027.01.02 / 01.03",
-      "departments": [
-        "销售",
-        "营销",
-        "媒介"
-      ],
-      "sourceTier": "T1 猫眼演出",
-      "stage": "机会观察期",
-      "query": "漫展 展会 IP 国漫",
-      "signals": [
-        "二次元/IP活动",
-        "周年"
-      ],
-      "object": "艺人项目方、粉丝站、本地商圈、品牌合作方",
-      "event": "猫眼演出出现相关节点：新世纪福音战士·30周年纪念活动-上海新世界E展空间",
-      "opportunity": "适合做展会前预热、现场导流、IP周年氛围、商圈屏和粉丝打卡。",
-      "next": "这个节点适合做展会和IP氛围，可以先看主会场、商圈和粉丝动线附近资源。",
-      "source": "https://show.maoyan.com/",
-      "sourceName": "猫眼演出",
-      "sourceKind": "票务平台",
-      "collectedAt": "2026-12-30T18:38:31.898Z",
-      "firstSeenAt": "2026-08-23T02:17:14.308Z",
-      "lastSeenAt": "2026-12-30T18:38:31.898Z"
-    },
-    {
-      "id": "22032f21552b",
-      "title": "演艺厅高清放映 - 《弗兰肯斯坦》",
-      "type": "线下活动窗口",
-      "confidence": "低",
-      "score": 67,
-      "date": "2027.02.08",
-      "departments": [
-        "销售",
-        "营销",
-        "媒介"
-      ],
-      "sourceTier": "T1 猫眼演出",
-      "stage": "机会观察期",
-      "query": "漫展 展会 IP 国漫",
-      "signals": [
-        "二次元/IP活动",
-        "周年"
-      ],
-      "object": "艺人项目方、粉丝站、本地商圈、品牌合作方",
-      "event": "猫眼演出出现相关节点：演艺厅高清放映 - 《弗兰肯斯坦》",
-      "opportunity": "可围绕快闪、门店、商圈和城市路线做导流曝光。",
-      "next": "这个线下节点可以先按城市和人流动线筛一版户外资源。",
-      "source": "https://show.maoyan.com/",
-      "sourceName": "猫眼演出",
-      "sourceKind": "票务平台",
-      "collectedAt": "2026-12-30T18:38:31.898Z",
-      "firstSeenAt": "2026-12-30T07:27:56.970Z",
-      "lastSeenAt": "2026-12-30T18:38:31.898Z"
-    },
-    {
-      "id": "ddd19049143c",
-      "title": "阅文国漫2.5次元《狐妖小红娘》粉丝剧第一部互动版上海站",
-      "type": "线下活动窗口",
-      "confidence": "低",
-      "score": 67,
-      "date": "2027.01.24",
-      "departments": [
-        "销售",
-        "营销",
-        "媒介"
-      ],
-      "sourceTier": "T1 猫眼演出",
-      "stage": "机会观察期",
-      "query": "漫展 展会 IP 国漫",
-      "signals": [
-        "二次元/IP活动",
-        "国漫"
-      ],
-      "object": "艺人项目方、粉丝站、本地商圈、品牌合作方",
-      "event": "猫眼演出出现相关节点：阅文国漫2.5次元《狐妖小红娘》粉丝剧第一部互动版上海站",
-      "opportunity": "可围绕快闪、门店、商圈和城市路线做导流曝光。",
-      "next": "这个线下节点可以先按城市和人流动线筛一版户外资源。",
-      "source": "https://show.maoyan.com/",
-      "sourceName": "猫眼演出",
-      "sourceKind": "票务平台",
-      "collectedAt": "2026-12-30T18:38:31.898Z",
-      "firstSeenAt": "2026-12-29T07:47:22.517Z",
-      "lastSeenAt": "2026-12-30T18:38:31.898Z"
-    },
-    {
-      "id": "2ebb47133ddc",
-      "title": "Art Shanghai 欧洲国家珍藏展-外滩源壹号",
-      "type": "线下活动窗口",
-      "confidence": "低",
-      "score": 67,
-      "date": "2027.01.01 - 02.28",
-      "departments": [
-        "销售",
-        "营销",
-        "媒介"
-      ],
-      "sourceTier": "T1 猫眼演出",
-      "stage": "机会观察期",
-      "query": "漫展 展会 IP 国漫",
-      "signals": [
-        "二次元/IP活动",
-        "游戏"
-      ],
-      "object": "艺人项目方、粉丝站、本地商圈、品牌合作方",
-      "event": "猫眼演出出现相关节点：Art Shanghai 欧洲国家珍藏展-外滩源壹号",
-      "opportunity": "可围绕快闪、门店、商圈和城市路线做导流曝光。",
-      "next": "这个线下节点可以先按城市和人流动线筛一版户外资源。",
-      "source": "https://show.maoyan.com/",
-      "sourceName": "猫眼演出",
-      "sourceKind": "票务平台",
-      "collectedAt": "2026-12-30T18:38:31.898Z",
-      "firstSeenAt": "2026-12-05T16:59:54.171Z",
-      "lastSeenAt": "2026-12-30T18:38:31.898Z"
-    },
-    {
-      "id": "8bdd6caa2606",
-      "title": "bilibili会员购",
-      "type": "二次元/IP活动",
-      "confidence": "低",
-      "score": 67,
-      "date": "待确认",
-      "departments": [
-        "销售",
-        "营销",
-        "媒介"
-      ],
-      "sourceTier": "T1 B站会员购",
-      "stage": "机会观察期",
-      "query": "漫展 展会 IP 国漫",
-      "signals": [
-        "二次元/IP活动",
-        "Bilibili"
-      ],
-      "object": "IP方、展会主办、游戏发行方、品牌联名团队",
-      "event": "B站会员购出现相关节点：bilibili会员购",
-      "opportunity": "适合做展会前预热、现场导流、IP周年氛围、商圈屏和粉丝打卡。",
-      "next": "这个节点适合做展会和IP氛围，可以先看主会场、商圈和粉丝动线附近资源。",
-      "source": "https://show.bilibili.com/",
-      "sourceName": "B站会员购",
-      "sourceKind": "二次元/IP活动",
-      "collectedAt": "2026-12-30T18:38:31.898Z",
-      "firstSeenAt": "2026-07-10T01:27:48.564Z",
-      "lastSeenAt": "2026-12-30T18:38:31.898Z"
-    },
-    {
-      "id": "1efbfc238591",
-      "title": "BW2026，次元新航线！",
-      "type": "二次元/IP活动",
-      "confidence": "低",
-      "score": 67,
-      "date": "待确认",
-      "departments": [
-        "销售",
-        "营销",
-        "媒介"
-      ],
-      "sourceTier": "T1 Bilibili World",
-      "stage": "机会观察期",
-      "query": "漫展 展会 IP 国漫",
-      "signals": [
-        "二次元/IP活动",
-        "BW"
-      ],
-      "object": "展会主办、品牌合作方、IP合作方",
-      "event": "Bilibili World出现相关节点：BW2026，次元新航线！",
-      "opportunity": "适合做展会前预热、现场导流、IP周年氛围、商圈屏和粉丝打卡。",
-      "next": "这个节点适合做展会和IP氛围，可以先看主会场、商圈和粉丝动线附近资源。",
-      "source": "https://bw.bilibili.com/",
-      "sourceName": "Bilibili World",
-      "sourceKind": "二次元/IP活动",
-      "collectedAt": "2026-12-30T18:38:31.898Z",
-      "firstSeenAt": "2026-07-10T01:27:48.564Z",
-      "lastSeenAt": "2026-12-30T18:38:31.898Z"
-    },
-    {
-      "id": "badac41406ce",
-      "title": "EVA新世纪福音战士 30周年纪念活动【上海新世界 E展空间】",
-      "type": "二次元/IP活动",
-      "confidence": "低",
-      "score": 67,
-      "date": "2026.12.31 - 2027.01.03",
-      "departments": [
-        "销售",
-        "营销",
-        "媒介"
-      ],
-      "sourceTier": "T1 猫眼演出",
-      "stage": "机会观察期",
-      "query": "漫展 展会 IP 国漫",
-      "signals": [
-        "二次元/IP活动",
-        "周年"
-      ],
-      "object": "艺人项目方、粉丝站、本地商圈、品牌合作方",
-      "event": "猫眼演出出现相关节点：EVA新世纪福音战士 30周年纪念活动【上海新世界 E展空间】",
-      "opportunity": "适合做展会前预热、现场导流、IP周年氛围、商圈屏和粉丝打卡。",
-      "next": "这个节点适合做展会和IP氛围，可以先看主会场、商圈和粉丝动线附近资源。",
-      "source": "https://show.maoyan.com/",
-      "sourceName": "猫眼演出",
-      "sourceKind": "票务平台",
-      "collectedAt": "2026-12-30T18:38:31.898Z",
-      "firstSeenAt": "2026-08-23T02:17:14.308Z",
-      "lastSeenAt": "2026-12-30T18:38:31.898Z"
-    },
-    {
-      "id": "b3f3f4f8b930",
-      "title": "《哈利·波特》首播观看量创纪录 超《龙之家族》",
-      "type": "二次元/IP活动",
-      "confidence": "低",
-      "score": 66,
-      "date": "待确认",
-      "departments": [
-        "销售",
-        "营销",
-        "媒介"
-      ],
-      "sourceTier": "T1.5 新浪娱乐",
-      "stage": "官宣扩散期",
-      "query": "漫展 展会 IP 国漫 定档 开播 预告 主演",
-      "signals": [
-        "二次元/IP活动",
-        "游戏",
-        "剧集/内容宣发",
-        "预告"
-      ],
-      "object": "艺人项目方、片方、平台宣发、粉丝组织",
-      "event": "新浪娱乐出现相关节点：《哈利·波特》首播观看量创纪录 超《龙之家族》",
-      "opportunity": "适合做展会前预热、现场导流、IP周年氛围、商圈屏和粉丝打卡。",
-      "next": "这个节点适合做展会和IP氛围，可以先看主会场、商圈和粉丝动线附近资源。",
-      "source": "https://ent.sina.com.cn/v/u/2026-12-29/doc-inkfvaca9766511.shtml",
-      "sourceName": "新浪娱乐",
-      "sourceKind": "娱乐资讯",
-      "collectedAt": "2026-12-30T18:38:31.898Z",
-      "firstSeenAt": "2026-12-29T12:58:00.198Z",
-      "lastSeenAt": "2026-12-30T18:38:31.898Z"
-    },
-    {
-      "id": "421b5275e35f",
-      "title": "《驱魔人：殉道者》发布新预告 惊悚猫鼠游戏上演",
-      "type": "二次元/IP活动",
-      "confidence": "低",
-      "score": 66,
-      "date": "待确认",
-      "departments": [
-        "销售",
-        "营销",
-        "媒介"
-      ],
-      "sourceTier": "T1.5 新浪娱乐",
-      "stage": "官宣扩散期",
-      "query": "漫展 展会 IP 国漫 定档 开播 预告 主演",
-      "signals": [
-        "二次元/IP活动",
-        "游戏",
-        "剧集/内容宣发",
-        "预告"
-      ],
-      "object": "艺人项目方、片方、平台宣发、粉丝组织",
-      "event": "新浪娱乐出现相关节点：《驱魔人：殉道者》发布新预告 惊悚猫鼠游戏上演",
-      "opportunity": "适合做展会前预热、现场导流、IP周年氛围、商圈屏和粉丝打卡。",
-      "next": "这个节点适合做展会和IP氛围，可以先看主会场、商圈和粉丝动线附近资源。",
-      "source": "https://ent.sina.com.cn/m/f/2026-12-29/doc-inkfvace5609901.shtml",
-      "sourceName": "新浪娱乐",
-      "sourceKind": "娱乐资讯",
-      "collectedAt": "2026-12-30T18:38:31.898Z",
-      "firstSeenAt": "2026-12-29T12:58:00.198Z",
-      "lastSeenAt": "2026-12-30T18:38:31.898Z"
-    },
-    {
-      "id": "c58066dca896",
-      "title": "剧版《神经漫游者》发布海报 重启头脑风暴",
-      "type": "二次元/IP活动",
-      "confidence": "低",
-      "score": 66,
-      "date": "待确认",
-      "departments": [
-        "销售",
-        "营销",
-        "媒介"
-      ],
-      "sourceTier": "T1.5 新浪娱乐",
-      "stage": "官宣扩散期",
-      "query": "漫展 展会 IP 国漫 定档 开播 预告 主演",
-      "signals": [
-        "二次元/IP活动",
-        "游戏",
-        "剧集/内容宣发",
-        "预告"
-      ],
-      "object": "艺人项目方、片方、平台宣发、粉丝组织",
-      "event": "新浪娱乐出现相关节点：剧版《神经漫游者》发布海报 重启头脑风暴",
-      "opportunity": "适合做展会前预热、现场导流、IP周年氛围、商圈屏和粉丝打卡。",
-      "next": "这个节点适合做展会和IP氛围，可以先看主会场、商圈和粉丝动线附近资源。",
-      "source": "https://ent.sina.com.cn/v/u/2026-12-29/doc-inkfvace5618114.shtml",
-      "sourceName": "新浪娱乐",
-      "sourceKind": "娱乐资讯",
-      "collectedAt": "2026-12-30T18:38:31.898Z",
-      "firstSeenAt": "2026-12-29T12:58:00.198Z",
-      "lastSeenAt": "2026-12-30T18:38:31.898Z"
-    },
-    {
-      "id": "6784c54b6b00",
-      "title": "聚焦大健康短剧如何既有效又安全：合规是起跑线，需在边界内沉淀品牌联想、人群资产与终端转化。",
-      "type": "品牌宣发",
-      "confidence": "低",
-      "score": 66,
-      "date": "2026/12/28",
-      "departments": [
-        "销售",
-        "营销",
-        "媒介"
-      ],
-      "sourceTier": "T1.5 广告门",
-      "stage": "官宣扩散期",
-      "query": "品牌 官宣 代言 全球 定档 开播 预告 主演",
-      "signals": [
-        "品牌宣发",
-        "品牌",
-        "剧集/内容宣发",
-        "短剧"
-      ],
-      "object": "品牌市场部、代理公司、公关公司",
-      "event": "广告门出现相关节点：聚焦大健康短剧如何既有效又安全：合规是起跑线，需在边界内沉淀品牌联想、人群资产与终端转化。",
-      "opportunity": "可从品牌新品、代言官宣、季度传播和海外扩散角度切入户外投放方案。",
-      "next": "看到你们近期有传播动作，如果需要把声量扩到线下或海外，我们可以先按预算做一版户外组合。",
-      "source": "https://www.adquan.com/",
-      "sourceName": "广告门",
-      "sourceKind": "品牌营销",
-      "collectedAt": "2026-12-30T18:38:31.898Z",
-      "firstSeenAt": "2026-12-29T12:58:00.198Z",
-      "lastSeenAt": "2026-12-30T18:38:31.898Z"
-    },
-    {
-      "id": "bb589590cbdd",
-      "title": "罗素兄弟解读《复联5》：英雄与反派仅一线之隔",
-      "type": "二次元/IP活动",
-      "confidence": "低",
-      "score": 66,
-      "date": "待确认",
-      "departments": [
-        "销售",
-        "营销",
-        "媒介"
-      ],
-      "sourceTier": "T1.5 新浪娱乐",
-      "stage": "官宣扩散期",
-      "query": "漫展 展会 IP 国漫 定档 开播 预告 主演",
-      "signals": [
-        "二次元/IP活动",
-        "游戏",
-        "剧集/内容宣发",
-        "预告"
-      ],
-      "object": "艺人项目方、片方、平台宣发、粉丝组织",
-      "event": "新浪娱乐出现相关节点：罗素兄弟解读《复联5》：英雄与反派仅一线之隔",
-      "opportunity": "适合做展会前预热、现场导流、IP周年氛围、商圈屏和粉丝打卡。",
-      "next": "这个节点适合做展会和IP氛围，可以先看主会场、商圈和粉丝动线附近资源。",
-      "source": "https://ent.sina.com.cn/m/f/2026-12-29/doc-inkfvaca9747627.shtml",
-      "sourceName": "新浪娱乐",
-      "sourceKind": "娱乐资讯",
-      "collectedAt": "2026-12-30T18:38:31.898Z",
-      "firstSeenAt": "2026-12-29T12:58:00.198Z",
-      "lastSeenAt": "2026-12-30T18:38:31.898Z"
-    },
-    {
-      "id": "7eeaf8453e74",
-      "title": "每日新品丨终端裸车72.8万，纪念版定101.6万：揽胜运动用300台配额守住百万标价",
-      "type": "二次元/IP活动",
-      "confidence": "低",
-      "score": 66,
-      "date": "2026/12/28",
-      "departments": [
-        "销售",
-        "营销",
-        "媒介"
-      ],
-      "sourceTier": "T1.5 广告门",
-      "stage": "线下执行期",
-      "query": "漫展 展会 IP 国漫 快闪 打卡 门店 商圈",
-      "signals": [
-        "二次元/IP活动",
-        "IP",
-        "线下活动窗口",
-        "门店"
-      ],
-      "object": "品牌市场部、代理公司、公关公司",
-      "event": "广告门出现相关节点：每日新品丨终端裸车72.8万，纪念版定101.6万：揽胜运动用300台配额守住百万标价",
-      "opportunity": "适合做展会前预热、现场导流、IP周年氛围、商圈屏和粉丝打卡。",
-      "next": "这个节点适合做展会和IP氛围，可以先看主会场、商圈和粉丝动线附近资源。",
-      "source": "https://www.adquan.com/article/366719",
-      "sourceName": "广告门",
-      "sourceKind": "品牌营销",
-      "collectedAt": "2026-12-30T18:38:31.898Z",
-      "firstSeenAt": "2026-12-28T07:33:44.086Z",
-      "lastSeenAt": "2026-12-30T18:38:31.898Z"
-    },
-    {
-      "id": "72a4fa4fdea1",
-      "title": "能一键生成的年代，年轻人为什么偏要 “手搓“ 生活",
-      "type": "品牌宣发",
-      "confidence": "低",
-      "score": 66,
-      "date": "2026/12/28",
-      "departments": [
-        "销售",
-        "营销",
-        "媒介"
-      ],
-      "sourceTier": "T1.5 广告门",
-      "stage": "机会观察期",
-      "query": "品牌 官宣 代言 全球 定档 开播 预告 主演",
-      "signals": [
-        "品牌宣发",
-        "品牌",
-        "剧集/内容宣发",
-        "短剧"
-      ],
-      "object": "品牌市场部、代理公司、公关公司",
-      "event": "广告门出现相关节点：能一键生成的年代，年轻人为什么偏要 “手搓“ 生活",
-      "opportunity": "可从品牌新品、代言官宣、季度传播和海外扩散角度切入户外投放方案。",
-      "next": "看到你们近期有传播动作，如果需要把声量扩到线下或海外，我们可以先按预算做一版户外组合。",
-      "source": "https://www.adquan.com/article/366773",
-      "sourceName": "广告门",
-      "sourceKind": "品牌营销",
-      "collectedAt": "2026-12-30T18:38:31.898Z",
-      "firstSeenAt": "2026-12-29T12:58:00.198Z",
-      "lastSeenAt": "2026-12-30T18:38:31.898Z"
-    },
-    {
-      "id": "35e02fee5b41",
-      "title": "杨紫成为三资堂全球品牌代言人",
-      "type": "品牌宣发",
-      "confidence": "低",
-      "score": 66,
-      "date": "待确认",
-      "departments": [
-        "销售",
-        "营销",
-        "媒介"
-      ],
-      "sourceTier": "T1.5 SocialBeta",
-      "stage": "机会观察期",
-      "query": "品牌 官宣 代言 全球",
-      "signals": [
-        "品牌宣发",
-        "品牌",
-        "代言",
-        "全球"
-      ],
-      "object": "品牌市场部、代理公司、内容营销团队",
-      "event": "SocialBeta出现相关节点：杨紫成为三资堂全球品牌代言人",
-      "opportunity": "可从品牌新品、代言官宣、季度传播和海外扩散角度切入户外投放方案。",
-      "next": "看到你们近期有传播动作，如果需要把声量扩到线下或海外，我们可以先按预算做一版户外组合。",
-      "source": "https://socialbeta.com/campaign/29352",
-      "sourceName": "SocialBeta",
-      "sourceKind": "品牌营销",
-      "collectedAt": "2026-12-30T18:38:31.898Z",
-      "firstSeenAt": "2026-12-29T12:58:00.198Z",
-      "lastSeenAt": "2026-12-30T18:38:31.898Z"
-    },
-    {
-      "id": "761c8bcbadb1",
-      "title": "B站2026年度弹幕——懂你意思",
-      "type": "品牌宣发",
-      "confidence": "低",
-      "score": 66,
-      "date": "待确认",
-      "departments": [
-        "销售",
-        "营销",
-        "媒介"
-      ],
-      "sourceTier": "T1.5 广告门",
-      "stage": "机会观察期",
-      "query": "品牌 官宣 代言 全球 定档 开播 预告 主演",
-      "signals": [
-        "品牌宣发",
-        "品牌",
-        "剧集/内容宣发",
-        "短剧"
-      ],
-      "object": "品牌市场部、代理公司、公关公司",
-      "event": "广告门出现相关节点：B站2026年度弹幕——懂你意思",
-      "opportunity": "可从品牌新品、代言官宣、季度传播和海外扩散角度切入户外投放方案。",
-      "next": "看到你们近期有传播动作，如果需要把声量扩到线下或海外，我们可以先按预算做一版户外组合。",
-      "source": "https://www.adquan.com/article/366816",
-      "sourceName": "广告门",
-      "sourceKind": "品牌营销",
-      "collectedAt": "2026-12-30T18:38:31.898Z",
-      "firstSeenAt": "2026-12-30T07:27:56.970Z",
-      "lastSeenAt": "2026-12-30T18:38:31.898Z"
-    },
-    {
-      "id": "7a9df3b4e14c",
-      "title": "happy birds day全球首席品牌代言人 虞书欣",
-      "type": "品牌宣发",
-      "confidence": "低",
-      "score": 66,
-      "date": "待确认",
-      "departments": [
-        "销售",
-        "营销",
-        "媒介"
-      ],
-      "sourceTier": "T1.5 梅花网",
-      "stage": "机会观察期",
-      "query": "品牌 官宣 代言 全球",
-      "signals": [
-        "品牌宣发",
-        "品牌",
-        "代言",
-        "全球"
-      ],
-      "object": "品牌市场部、代理公司、公关公司",
-      "event": "梅花网出现相关节点：happy birds day全球首席品牌代言人 虞书欣",
-      "opportunity": "可从品牌新品、代言官宣、季度传播和海外扩散角度切入户外投放方案。",
-      "next": "看到你们近期有传播动作，如果需要把声量扩到线下或海外，我们可以先按预算做一版户外组合。",
-      "source": "https://www.meihua.info/shots/7145998381106176",
-      "sourceName": "梅花网",
-      "sourceKind": "品牌营销",
-      "collectedAt": "2026-12-30T18:38:31.898Z",
-      "firstSeenAt": "2026-12-22T07:08:26.129Z",
-      "lastSeenAt": "2026-12-30T18:38:31.898Z"
-    },
-    {
       "id": "e748fc1646d0",
       "title": "【火爆亲子】魔大星爆笑亲子魔术秀｜南京西路商圈｜自然博物馆旁",
       "type": "线下活动窗口",
@@ -3119,37 +4093,6 @@
       "sourceKind": "票务平台",
       "collectedAt": "2026-12-30T18:38:31.898Z",
       "firstSeenAt": "2026-12-19T05:48:46.771Z",
-      "lastSeenAt": "2026-12-30T18:38:31.898Z"
-    },
-    {
-      "id": "38a017875c7e",
-      "title": "2027 美通社新传播年度论坛落地深圳，探讨 AI 时代品牌信任",
-      "type": "品牌宣发",
-      "confidence": "低",
-      "score": 65,
-      "date": "2026-12-17",
-      "departments": [
-        "销售",
-        "营销",
-        "媒介"
-      ],
-      "sourceTier": "T1.5 美通社亚洲",
-      "stage": "官宣扩散期",
-      "query": "品牌 官宣 代言 全球",
-      "signals": [
-        "品牌宣发",
-        "品牌",
-        "传播"
-      ],
-      "object": "品牌市场部、公关公司、出海项目团队",
-      "event": "美通社亚洲出现相关节点：2027 美通社新传播年度论坛落地深圳，探讨 AI 时代品牌信任",
-      "opportunity": "可从品牌新品、代言官宣、季度传播和海外扩散角度切入户外投放方案。",
-      "next": "看到你们近期有传播动作，如果需要把声量扩到线下或海外，我们可以先按预算做一版户外组合。",
-      "source": "https://www.prnasia.com/lightnews/lightnews-1-35-101252.shtml",
-      "sourceName": "美通社亚洲",
-      "sourceKind": "品牌公关",
-      "collectedAt": "2026-12-30T18:38:31.898Z",
-      "firstSeenAt": "2026-12-14T14:59:59.709Z",
       "lastSeenAt": "2026-12-30T18:38:31.898Z"
     },
     {
@@ -3184,97 +4127,6 @@
       "lastSeenAt": "2026-12-30T18:38:31.898Z"
     },
     {
-      "id": "12934be2b246",
-      "title": "八成亚太传播人已在用AI写稿，Cision发布《2026全球新闻稿现状报告》",
-      "type": "品牌宣发",
-      "confidence": "低",
-      "score": 65,
-      "date": "2026-12-14",
-      "departments": [
-        "销售",
-        "营销",
-        "媒介"
-      ],
-      "sourceTier": "T1.5 美通社亚洲",
-      "stage": "官宣扩散期",
-      "query": "品牌 官宣 代言 全球",
-      "signals": [
-        "品牌宣发",
-        "全球",
-        "传播"
-      ],
-      "object": "品牌市场部、公关公司、出海项目团队",
-      "event": "美通社亚洲出现相关节点：八成亚太传播人已在用AI写稿，Cision发布《2026全球新闻稿现状报告》",
-      "opportunity": "可从品牌新品、代言官宣、季度传播和海外扩散角度切入户外投放方案。",
-      "next": "看到你们近期有传播动作，如果需要把声量扩到线下或海外，我们可以先按预算做一版户外组合。",
-      "source": "https://www.prnasia.com/lightnews/lightnews-1-35-101051.shtml",
-      "sourceName": "美通社亚洲",
-      "sourceKind": "品牌公关",
-      "collectedAt": "2026-12-30T18:38:31.898Z",
-      "firstSeenAt": "2026-11-27T09:13:35.726Z",
-      "lastSeenAt": "2026-12-30T18:38:31.898Z"
-    },
-    {
-      "id": "fdbb06d9af80",
-      "title": "当前城市： 北京",
-      "type": "演唱会节点",
-      "confidence": "低",
-      "score": 65,
-      "date": "待确认",
-      "departments": [
-        "销售",
-        "营销",
-        "媒介"
-      ],
-      "sourceTier": "T1 秀动",
-      "stage": "机会观察期",
-      "query": "快闪 打卡 门店 商圈",
-      "signals": [
-        "线下活动窗口",
-        "城市"
-      ],
-      "object": "音乐节主办、Livehouse 主办、本地商圈",
-      "event": "秀动出现相关节点：当前城市： 北京",
-      "opportunity": "场馆周边、城市欢迎屏、商圈打卡、品牌联动和粉丝二现场氛围都可以切入。",
-      "next": "看到这个演出节点，如果你们需要城市氛围或场馆周边曝光，我们可以先整理一版可执行点位。",
-      "source": "https://www.showstart.com/",
-      "sourceName": "秀动",
-      "sourceKind": "票务平台",
-      "collectedAt": "2026-12-30T18:38:31.898Z",
-      "firstSeenAt": "2026-07-10T01:27:48.564Z",
-      "lastSeenAt": "2026-12-30T18:38:31.898Z"
-    },
-    {
-      "id": "0def90860c54",
-      "title": "东方美学舞剧《万物生》-上海站",
-      "type": "剧集宣发",
-      "confidence": "低",
-      "score": 65,
-      "date": "2027.02.11 / 02.12",
-      "departments": [
-        "销售",
-        "营销",
-        "媒介"
-      ],
-      "sourceTier": "T1 猫眼演出",
-      "stage": "机会观察期",
-      "query": "定档 开播 预告 主演",
-      "signals": [
-        "剧集/内容宣发",
-        "主演"
-      ],
-      "object": "艺人项目方、粉丝站、本地商圈、品牌合作方",
-      "event": "猫眼演出出现相关节点：东方美学舞剧《万物生》-上海站",
-      "opportunity": "适合用开播节点、角色热度、主演粉丝应援和一日屏做短周期扩散。",
-      "next": "如果开播期还需要线下补热度，可以用商圈屏和城市打卡做一轮短周期扩散。",
-      "source": "https://show.maoyan.com/",
-      "sourceName": "猫眼演出",
-      "sourceKind": "票务平台",
-      "collectedAt": "2026-12-30T18:38:31.898Z",
-      "firstSeenAt": "2026-12-23T06:42:50.216Z",
-      "lastSeenAt": "2026-12-30T18:38:31.898Z"
-    },
-    {
       "id": "aea1979494e8",
       "title": "上海·爆笑悬疑喜剧《谋杀预告》 全新互动叙事丨英式推理&法式心理悬疑丨心理博弈丨爆笑反转丨全员恶人炸裂开演",
       "type": "剧集宣发",
@@ -3305,97 +4157,6 @@
       "lastSeenAt": "2026-12-30T18:38:31.898Z"
     },
     {
-      "id": "4247a68292f5",
-      "title": "秀动网（showstart.com） - 和热爱音乐的朋友开启原创音乐现场之旅",
-      "type": "演唱会节点",
-      "confidence": "低",
-      "score": 65,
-      "date": "待确认",
-      "departments": [
-        "销售",
-        "营销",
-        "媒介"
-      ],
-      "sourceTier": "T1 秀动",
-      "stage": "机会观察期",
-      "query": "快闪 打卡 门店 商圈",
-      "signals": [
-        "线下活动窗口",
-        "城市"
-      ],
-      "object": "音乐节主办、Livehouse 主办、本地商圈",
-      "event": "秀动出现相关节点：秀动网（showstart.com） - 和热爱音乐的朋友开启原创音乐现场之旅",
-      "opportunity": "场馆周边、城市欢迎屏、商圈打卡、品牌联动和粉丝二现场氛围都可以切入。",
-      "next": "看到这个演出节点，如果你们需要城市氛围或场馆周边曝光，我们可以先整理一版可执行点位。",
-      "source": "https://www.showstart.com/",
-      "sourceName": "秀动",
-      "sourceKind": "票务平台",
-      "collectedAt": "2026-12-30T18:38:31.898Z",
-      "firstSeenAt": "2026-07-10T01:27:48.564Z",
-      "lastSeenAt": "2026-12-30T18:38:31.898Z"
-    },
-    {
-      "id": "88e24b2f6350",
-      "title": "在经典与现代之间，探索更多风格可能。",
-      "type": "品牌宣发",
-      "confidence": "低",
-      "score": 65,
-      "date": "待确认",
-      "departments": [
-        "销售",
-        "营销",
-        "媒介"
-      ],
-      "sourceTier": "T1.5 SocialBeta",
-      "stage": "官宣扩散期",
-      "query": "品牌 官宣 代言 全球",
-      "signals": [
-        "品牌宣发",
-        "品牌",
-        "官宣"
-      ],
-      "object": "品牌市场部、代理公司、内容营销团队",
-      "event": "SocialBeta出现相关节点：在经典与现代之间，探索更多风格可能。",
-      "opportunity": "可从品牌新品、代言官宣、季度传播和海外扩散角度切入户外投放方案。",
-      "next": "看到你们近期有传播动作，如果需要把声量扩到线下或海外，我们可以先按预算做一版户外组合。",
-      "source": "https://socialbeta.com/",
-      "sourceName": "SocialBeta",
-      "sourceKind": "品牌营销",
-      "collectedAt": "2026-12-30T18:38:31.898Z",
-      "firstSeenAt": "2026-12-29T07:47:22.517Z",
-      "lastSeenAt": "2026-12-30T18:38:31.898Z"
-    },
-    {
-      "id": "ffabc40cd198",
-      "title": "张傲月、马源泽领衔主演大型史诗舞剧《三国·山止川行》",
-      "type": "剧集宣发",
-      "confidence": "低",
-      "score": 65,
-      "date": "2027.04.23 / 04.24",
-      "departments": [
-        "销售",
-        "营销",
-        "媒介"
-      ],
-      "sourceTier": "T1 猫眼演出",
-      "stage": "机会观察期",
-      "query": "定档 开播 预告 主演",
-      "signals": [
-        "剧集/内容宣发",
-        "主演"
-      ],
-      "object": "艺人项目方、粉丝站、本地商圈、品牌合作方",
-      "event": "猫眼演出出现相关节点：张傲月、马源泽领衔主演大型史诗舞剧《三国·山止川行》",
-      "opportunity": "适合用开播节点、角色热度、主演粉丝应援和一日屏做短周期扩散。",
-      "next": "如果开播期还需要线下补热度，可以用商圈屏和城市打卡做一轮短周期扩散。",
-      "source": "https://show.maoyan.com/",
-      "sourceName": "猫眼演出",
-      "sourceKind": "票务平台",
-      "collectedAt": "2026-12-30T18:38:31.898Z",
-      "firstSeenAt": "2026-12-21T12:13:48.494Z",
-      "lastSeenAt": "2026-12-30T18:38:31.898Z"
-    },
-    {
       "id": "c5849a8b6e2d",
       "title": "adult SoDA 沉浸喜剧空间",
       "type": "剧集宣发",
@@ -3423,37 +4184,6 @@
       "sourceKind": "票务平台",
       "collectedAt": "2026-12-30T18:38:31.898Z",
       "firstSeenAt": "2026-12-10T14:54:42.059Z",
-      "lastSeenAt": "2026-12-30T18:38:31.898Z"
-    },
-    {
-      "id": "f546670dd708",
-      "title": "AI 时代， 打造完美公关推介的完整指南",
-      "type": "品牌宣发",
-      "confidence": "低",
-      "score": 65,
-      "date": "待确认",
-      "departments": [
-        "销售",
-        "营销",
-        "媒介"
-      ],
-      "sourceTier": "T1.5 美通社亚洲",
-      "stage": "机会观察期",
-      "query": "品牌 官宣 代言 全球",
-      "signals": [
-        "品牌宣发",
-        "全球",
-        "传播"
-      ],
-      "object": "品牌市场部、公关公司、出海项目团队",
-      "event": "美通社亚洲出现相关节点：AI 时代， 打造完美公关推介的完整指南",
-      "opportunity": "可从品牌新品、代言官宣、季度传播和海外扩散角度切入户外投放方案。",
-      "next": "看到你们近期有传播动作，如果需要把声量扩到线下或海外，我们可以先按预算做一版户外组合。",
-      "source": "https://www.prnasia.com/mkt_events/sn_1069.shtml",
-      "sourceName": "美通社亚洲",
-      "sourceKind": "品牌公关",
-      "collectedAt": "2026-12-30T18:38:31.898Z",
-      "firstSeenAt": "2026-07-10T01:49:01.962Z",
       "lastSeenAt": "2026-12-30T18:38:31.898Z"
     },
     {
@@ -3488,37 +4218,6 @@
       "lastSeenAt": "2026-12-30T18:38:31.898Z"
     },
     {
-      "id": "9afa2d1e80c6",
-      "title": "Burberry 官宣孙千出任品牌大使",
-      "type": "品牌宣发",
-      "confidence": "低",
-      "score": 65,
-      "date": "待确认",
-      "departments": [
-        "销售",
-        "营销",
-        "媒介"
-      ],
-      "sourceTier": "T1.5 SocialBeta",
-      "stage": "官宣扩散期",
-      "query": "品牌 官宣 代言 全球",
-      "signals": [
-        "品牌宣发",
-        "品牌",
-        "官宣"
-      ],
-      "object": "品牌市场部、代理公司、内容营销团队",
-      "event": "SocialBeta出现相关节点：Burberry 官宣孙千出任品牌大使",
-      "opportunity": "可从品牌新品、代言官宣、季度传播和海外扩散角度切入户外投放方案。",
-      "next": "看到你们近期有传播动作，如果需要把声量扩到线下或海外，我们可以先按预算做一版户外组合。",
-      "source": "https://socialbeta.com/campaign/29356",
-      "sourceName": "SocialBeta",
-      "sourceKind": "品牌营销",
-      "collectedAt": "2026-12-30T18:38:31.898Z",
-      "firstSeenAt": "2026-12-29T07:47:22.517Z",
-      "lastSeenAt": "2026-12-30T18:38:31.898Z"
-    },
-    {
       "id": "0a3f2f8ed51e",
       "title": "“女大十八变”最佳代言人",
       "type": "品牌宣发",
@@ -3546,68 +4245,6 @@
       "sourceKind": "娱乐资讯",
       "collectedAt": "2026-12-30T18:38:31.898Z",
       "firstSeenAt": "2026-12-30T07:27:56.970Z",
-      "lastSeenAt": "2026-12-30T18:38:31.898Z"
-    },
-    {
-      "id": "d536688fc1c4",
-      "title": "《辐射》第三季发布先导预告 定档明年夏季开播",
-      "type": "剧集宣发",
-      "confidence": "低",
-      "score": 64,
-      "date": "待确认",
-      "departments": [
-        "销售",
-        "营销",
-        "媒介"
-      ],
-      "sourceTier": "T1.5 新浪娱乐",
-      "stage": "官宣扩散期",
-      "query": "定档 开播 预告 主演",
-      "signals": [
-        "剧集/内容宣发",
-        "定档",
-        "开播",
-        "预告"
-      ],
-      "object": "艺人项目方、片方、平台宣发、粉丝组织",
-      "event": "新浪娱乐出现相关节点：《辐射》第三季发布先导预告 定档明年夏季开播",
-      "opportunity": "适合用开播节点、角色热度、主演粉丝应援和一日屏做短周期扩散。",
-      "next": "如果开播期还需要线下补热度，可以用商圈屏和城市打卡做一轮短周期扩散。",
-      "source": "https://ent.sina.com.cn/v/u/2026-12-26/doc-inkfnkxz5823291.shtml",
-      "sourceName": "新浪娱乐",
-      "sourceKind": "娱乐资讯",
-      "collectedAt": "2026-12-30T18:38:31.898Z",
-      "firstSeenAt": "2026-12-26T14:49:22.308Z",
-      "lastSeenAt": "2026-12-30T18:38:31.898Z"
-    },
-    {
-      "id": "567fff4708ad",
-      "title": "《花少》北斗七行开车追赶日出",
-      "type": "品牌宣发",
-      "confidence": "低",
-      "score": 64,
-      "date": "待确认",
-      "departments": [
-        "销售",
-        "营销",
-        "媒介"
-      ],
-      "sourceTier": "T1.5 新浪娱乐",
-      "stage": "官宣扩散期",
-      "query": "品牌 官宣 代言 全球",
-      "signals": [
-        "品牌宣发",
-        "官宣"
-      ],
-      "object": "艺人项目方、片方、平台宣发、粉丝组织",
-      "event": "新浪娱乐出现相关节点：《花少》北斗七行开车追赶日出",
-      "opportunity": "可从品牌新品、代言官宣、季度传播和海外扩散角度切入户外投放方案。",
-      "next": "看到你们近期有传播动作，如果需要把声量扩到线下或海外，我们可以先按预算做一版户外组合。",
-      "source": "https://weibo.com/1642591402/NwWAguBQ6",
-      "sourceName": "新浪娱乐",
-      "sourceKind": "娱乐资讯",
-      "collectedAt": "2026-12-30T18:38:31.898Z",
-      "firstSeenAt": "2026-07-10T01:49:01.962Z",
       "lastSeenAt": "2026-12-30T18:38:31.898Z"
     },
     {
@@ -3731,36 +4368,6 @@
       "lastSeenAt": "2026-12-30T18:38:31.898Z"
     },
     {
-      "id": "f2c28ccfd303",
-      "title": "成毅官宣微博跨年开幕官",
-      "type": "品牌宣发",
-      "confidence": "低",
-      "score": 64,
-      "date": "待确认",
-      "departments": [
-        "销售",
-        "营销",
-        "媒介"
-      ],
-      "sourceTier": "T1.5 新浪娱乐",
-      "stage": "官宣扩散期",
-      "query": "品牌 官宣 代言 全球",
-      "signals": [
-        "品牌宣发",
-        "官宣"
-      ],
-      "object": "艺人项目方、片方、平台宣发、粉丝组织",
-      "event": "新浪娱乐出现相关节点：成毅官宣微博跨年开幕官",
-      "opportunity": "可从品牌新品、代言官宣、季度传播和海外扩散角度切入户外投放方案。",
-      "next": "看到你们近期有传播动作，如果需要把声量扩到线下或海外，我们可以先按预算做一版户外组合。",
-      "source": "https://weibo.com/1642591402/Nx3QNmtNr",
-      "sourceName": "新浪娱乐",
-      "sourceKind": "娱乐资讯",
-      "collectedAt": "2026-12-30T18:38:31.898Z",
-      "firstSeenAt": "2026-07-10T01:49:01.962Z",
-      "lastSeenAt": "2026-12-30T18:38:31.898Z"
-    },
-    {
       "id": "2df8cf88f7e3",
       "title": "第一届北京（海淀）睡眠学术研讨会在北京中康时代中医医院召开",
       "type": "品牌宣发",
@@ -3788,36 +4395,6 @@
       "sourceKind": "品牌公关",
       "collectedAt": "2026-12-30T18:38:31.898Z",
       "firstSeenAt": "2026-12-30T12:10:37.650Z",
-      "lastSeenAt": "2026-12-30T18:38:31.898Z"
-    },
-    {
-      "id": "ad24c8a35910",
-      "title": "基于对全球 3000 多名记者的洞察，我们将系统解析成功推介的核心策略...",
-      "type": "品牌宣发",
-      "confidence": "低",
-      "score": 64,
-      "date": "待确认",
-      "departments": [
-        "销售",
-        "营销",
-        "媒介"
-      ],
-      "sourceTier": "T1.5 美通社亚洲",
-      "stage": "官宣扩散期",
-      "query": "品牌 官宣 代言 全球",
-      "signals": [
-        "品牌宣发",
-        "全球"
-      ],
-      "object": "品牌市场部、公关公司、出海项目团队",
-      "event": "美通社亚洲出现相关节点：基于对全球 3000 多名记者的洞察，我们将系统解析成功推介的核心策略...",
-      "opportunity": "可从品牌新品、代言官宣、季度传播和海外扩散角度切入户外投放方案。",
-      "next": "看到你们近期有传播动作，如果需要把声量扩到线下或海外，我们可以先按预算做一版户外组合。",
-      "source": "https://www.prnasia.com/",
-      "sourceName": "美通社亚洲",
-      "sourceKind": "品牌公关",
-      "collectedAt": "2026-12-30T18:38:31.898Z",
-      "firstSeenAt": "2026-07-10T01:49:01.962Z",
       "lastSeenAt": "2026-12-30T18:38:31.898Z"
     },
     {
@@ -3881,36 +4458,6 @@
       "lastSeenAt": "2026-12-30T18:38:31.898Z"
     },
     {
-      "id": "355baf6f9ea6",
-      "title": "美通社官网-PR_Newswire-新闻稿发布-全球领先的企业新闻稿发布机构",
-      "type": "品牌宣发",
-      "confidence": "低",
-      "score": 64,
-      "date": "待确认",
-      "departments": [
-        "销售",
-        "营销",
-        "媒介"
-      ],
-      "sourceTier": "T1.5 美通社亚洲",
-      "stage": "官宣扩散期",
-      "query": "品牌 官宣 代言 全球",
-      "signals": [
-        "品牌宣发",
-        "全球"
-      ],
-      "object": "品牌市场部、公关公司、出海项目团队",
-      "event": "美通社亚洲出现相关节点：美通社官网-PR_Newswire-新闻稿发布-全球领先的企业新闻稿发布机构",
-      "opportunity": "可从品牌新品、代言官宣、季度传播和海外扩散角度切入户外投放方案。",
-      "next": "看到你们近期有传播动作，如果需要把声量扩到线下或海外，我们可以先按预算做一版户外组合。",
-      "source": "https://www.prnasia.com/",
-      "sourceName": "美通社亚洲",
-      "sourceKind": "品牌公关",
-      "collectedAt": "2026-12-30T18:38:31.898Z",
-      "firstSeenAt": "2026-07-10T01:49:01.962Z",
-      "lastSeenAt": "2026-12-30T18:38:31.898Z"
-    },
-    {
       "id": "d0bf2faecb37",
       "title": "瑞幸褚橙拿铁第4年：愿橙之力，稳稳撑住你！",
       "type": "品牌宣发",
@@ -3938,36 +4485,6 @@
       "sourceKind": "品牌营销",
       "collectedAt": "2026-12-30T18:38:31.898Z",
       "firstSeenAt": "2026-12-28T07:33:44.086Z",
-      "lastSeenAt": "2026-12-30T18:38:31.898Z"
-    },
-    {
-      "id": "9645568f700f",
-      "title": "深蓝财经推出AI驱动的全球机器人媒体The Robot Daily",
-      "type": "品牌宣发",
-      "confidence": "低",
-      "score": 64,
-      "date": "2026-12-30",
-      "departments": [
-        "销售",
-        "营销",
-        "媒介"
-      ],
-      "sourceTier": "T1.5 美通社亚洲",
-      "stage": "机会观察期",
-      "query": "品牌 官宣 代言 全球",
-      "signals": [
-        "品牌宣发",
-        "全球"
-      ],
-      "object": "品牌市场部、公关公司、出海项目团队",
-      "event": "美通社亚洲出现相关节点：深蓝财经推出AI驱动的全球机器人媒体The Robot Daily",
-      "opportunity": "可从品牌新品、代言官宣、季度传播和海外扩散角度切入户外投放方案。",
-      "next": "看到你们近期有传播动作，如果需要把声量扩到线下或海外，我们可以先按预算做一版户外组合。",
-      "source": "https://www.prnasia.com/lightnews/lightnews-1-77-101380.shtml",
-      "sourceName": "美通社亚洲",
-      "sourceKind": "品牌公关",
-      "collectedAt": "2026-12-30T18:38:31.898Z",
-      "firstSeenAt": "2026-12-30T12:10:37.650Z",
       "lastSeenAt": "2026-12-30T18:38:31.898Z"
     },
     {
@@ -4058,66 +4575,6 @@
       "sourceKind": "品牌营销",
       "collectedAt": "2026-12-30T18:38:31.898Z",
       "firstSeenAt": "2026-12-15T04:53:52.031Z",
-      "lastSeenAt": "2026-12-30T18:38:31.898Z"
-    },
-    {
-      "id": "eb2e576d0c90",
-      "title": "因赛集团官宣与TikTok达成战略合作",
-      "type": "品牌宣发",
-      "confidence": "低",
-      "score": 64,
-      "date": "2026/12/28",
-      "departments": [
-        "销售",
-        "营销",
-        "媒介"
-      ],
-      "sourceTier": "T1.5 广告门",
-      "stage": "官宣扩散期",
-      "query": "品牌 官宣 代言 全球",
-      "signals": [
-        "品牌宣发",
-        "官宣"
-      ],
-      "object": "品牌市场部、代理公司、公关公司",
-      "event": "广告门出现相关节点：因赛集团官宣与TikTok达成战略合作",
-      "opportunity": "可从品牌新品、代言官宣、季度传播和海外扩散角度切入户外投放方案。",
-      "next": "看到你们近期有传播动作，如果需要把声量扩到线下或海外，我们可以先按预算做一版户外组合。",
-      "source": "https://www.adquan.com/article/366776",
-      "sourceName": "广告门",
-      "sourceKind": "品牌营销",
-      "collectedAt": "2026-12-30T18:38:31.898Z",
-      "firstSeenAt": "2026-12-28T13:36:09.358Z",
-      "lastSeenAt": "2026-12-30T18:38:31.898Z"
-    },
-    {
-      "id": "db2746e8c802",
-      "title": "语言 (Languages)",
-      "type": "品牌宣发",
-      "confidence": "低",
-      "score": 64,
-      "date": "待确认",
-      "departments": [
-        "销售",
-        "营销",
-        "媒介"
-      ],
-      "sourceTier": "T1.5 美通社亚洲",
-      "stage": "官宣扩散期",
-      "query": "品牌 官宣 代言 全球",
-      "signals": [
-        "品牌宣发",
-        "全球"
-      ],
-      "object": "品牌市场部、公关公司、出海项目团队",
-      "event": "美通社亚洲出现相关节点：语言 (Languages)",
-      "opportunity": "可从品牌新品、代言官宣、季度传播和海外扩散角度切入户外投放方案。",
-      "next": "看到你们近期有传播动作，如果需要把声量扩到线下或海外，我们可以先按预算做一版户外组合。",
-      "source": "https://www.prnasia.com/",
-      "sourceName": "美通社亚洲",
-      "sourceKind": "品牌公关",
-      "collectedAt": "2026-12-30T18:38:31.898Z",
-      "firstSeenAt": "2026-07-10T01:49:01.962Z",
       "lastSeenAt": "2026-12-30T18:38:31.898Z"
     },
     {
@@ -4241,157 +4698,6 @@
       "lastSeenAt": "2026-12-30T18:38:31.898Z"
     },
     {
-      "id": "d6156ee20763",
-      "title": "《沙丘3》媒体口碑出炉 场景宏大叙事欠缺",
-      "type": "剧集宣发",
-      "confidence": "低",
-      "score": 63,
-      "date": "待确认",
-      "departments": [
-        "销售",
-        "营销",
-        "媒介"
-      ],
-      "sourceTier": "T1.5 新浪娱乐",
-      "stage": "官宣扩散期",
-      "query": "定档 开播 预告 主演",
-      "signals": [
-        "剧集/内容宣发",
-        "定档",
-        "预告"
-      ],
-      "object": "艺人项目方、片方、平台宣发、粉丝组织",
-      "event": "新浪娱乐出现相关节点：《沙丘3》媒体口碑出炉 场景宏大叙事欠缺",
-      "opportunity": "适合用开播节点、角色热度、主演粉丝应援和一日屏做短周期扩散。",
-      "next": "如果开播期还需要线下补热度，可以用商圈屏和城市打卡做一轮短周期扩散。",
-      "source": "https://ent.sina.com.cn/m/f/2026-12-29/doc-inkfvack1777359.shtml",
-      "sourceName": "新浪娱乐",
-      "sourceKind": "娱乐资讯",
-      "collectedAt": "2026-12-30T18:38:31.898Z",
-      "firstSeenAt": "2026-12-29T12:58:00.198Z",
-      "lastSeenAt": "2026-12-30T18:38:31.898Z"
-    },
-    {
-      "id": "dde2152cf6e9",
-      "title": "《阿黛尔的生活》主演重聚 畅谈拍摄幕后",
-      "type": "剧集宣发",
-      "confidence": "低",
-      "score": 62,
-      "date": "待确认",
-      "departments": [
-        "销售",
-        "营销",
-        "媒介"
-      ],
-      "sourceTier": "T1.5 新浪娱乐",
-      "stage": "官宣扩散期",
-      "query": "定档 开播 预告 主演",
-      "signals": [
-        "剧集/内容宣发",
-        "主演"
-      ],
-      "object": "艺人项目方、片方、平台宣发、粉丝组织",
-      "event": "新浪娱乐出现相关节点：《阿黛尔的生活》主演重聚 畅谈拍摄幕后",
-      "opportunity": "适合用开播节点、角色热度、主演粉丝应援和一日屏做短周期扩散。",
-      "next": "如果开播期还需要线下补热度，可以用商圈屏和城市打卡做一轮短周期扩散。",
-      "source": "https://ent.sina.com.cn/m/f/2026-12-26/doc-inkfnrfz6316594.shtml",
-      "sourceName": "新浪娱乐",
-      "sourceKind": "娱乐资讯",
-      "collectedAt": "2026-12-30T18:38:31.898Z",
-      "firstSeenAt": "2026-12-27T15:14:41.847Z",
-      "lastSeenAt": "2026-12-30T18:38:31.898Z"
-    },
-    {
-      "id": "0c09ae33a341",
-      "title": "《刺猬索尼克4》发布正式预告 蛋头博士强势归",
-      "type": "剧集宣发",
-      "confidence": "低",
-      "score": 62,
-      "date": "待确认",
-      "departments": [
-        "销售",
-        "营销",
-        "媒介"
-      ],
-      "sourceTier": "T1.5 新浪娱乐",
-      "stage": "官宣扩散期",
-      "query": "定档 开播 预告 主演",
-      "signals": [
-        "剧集/内容宣发",
-        "预告"
-      ],
-      "object": "艺人项目方、片方、平台宣发、粉丝组织",
-      "event": "新浪娱乐出现相关节点：《刺猬索尼克4》发布正式预告 蛋头博士强势归",
-      "opportunity": "适合用开播节点、角色热度、主演粉丝应援和一日屏做短周期扩散。",
-      "next": "如果开播期还需要线下补热度，可以用商圈屏和城市打卡做一轮短周期扩散。",
-      "source": "https://ent.sina.com.cn/m/f/2026-12-26/doc-inkfnrfz6319687.shtml",
-      "sourceName": "新浪娱乐",
-      "sourceKind": "娱乐资讯",
-      "collectedAt": "2026-12-30T18:38:31.898Z",
-      "firstSeenAt": "2026-12-27T15:14:41.847Z",
-      "lastSeenAt": "2026-12-30T18:38:31.898Z"
-    },
-    {
-      "id": "66fb9fa6a776",
-      "title": "《星条红与皇室婚礼》宣布定档 明年2月上线",
-      "type": "品牌宣发",
-      "confidence": "低",
-      "score": 62,
-      "date": "待确认",
-      "departments": [
-        "销售",
-        "营销",
-        "媒介"
-      ],
-      "sourceTier": "T1.5 新浪娱乐",
-      "stage": "官宣扩散期",
-      "query": "定档 开播 预告 主演",
-      "signals": [
-        "剧集/内容宣发",
-        "定档"
-      ],
-      "object": "艺人项目方、片方、平台宣发、粉丝组织",
-      "event": "新浪娱乐出现相关节点：《星条红与皇室婚礼》宣布定档 明年2月上线",
-      "opportunity": "可从品牌新品、代言官宣、季度传播和海外扩散角度切入户外投放方案。",
-      "next": "看到你们近期有传播动作，如果需要把声量扩到线下或海外，我们可以先按预算做一版户外组合。",
-      "source": "https://ent.sina.com.cn/m/f/2026-12-29/doc-inkfvach1189907.shtml",
-      "sourceName": "新浪娱乐",
-      "sourceKind": "娱乐资讯",
-      "collectedAt": "2026-12-30T18:38:31.898Z",
-      "firstSeenAt": "2026-12-29T12:58:00.198Z",
-      "lastSeenAt": "2026-12-30T18:38:31.898Z"
-    },
-    {
-      "id": "fdf4b7e144a0",
-      "title": "梅姨配音狮子阿斯兰 《纳尼亚传奇》发布正式预告",
-      "type": "剧集宣发",
-      "confidence": "低",
-      "score": 62,
-      "date": "待确认",
-      "departments": [
-        "销售",
-        "营销",
-        "媒介"
-      ],
-      "sourceTier": "T1.5 新浪娱乐",
-      "stage": "官宣扩散期",
-      "query": "定档 开播 预告 主演",
-      "signals": [
-        "剧集/内容宣发",
-        "预告"
-      ],
-      "object": "艺人项目方、片方、平台宣发、粉丝组织",
-      "event": "新浪娱乐出现相关节点：梅姨配音狮子阿斯兰 《纳尼亚传奇》发布正式预告",
-      "opportunity": "适合用开播节点、角色热度、主演粉丝应援和一日屏做短周期扩散。",
-      "next": "如果开播期还需要线下补热度，可以用商圈屏和城市打卡做一轮短周期扩散。",
-      "source": "https://ent.sina.com.cn/m/f/2026-12-29/doc-inkfvaca9719080.shtml",
-      "sourceName": "新浪娱乐",
-      "sourceKind": "娱乐资讯",
-      "collectedAt": "2026-12-30T18:38:31.898Z",
-      "firstSeenAt": "2026-12-29T12:58:00.198Z",
-      "lastSeenAt": "2026-12-30T18:38:31.898Z"
-    },
-    {
       "id": "20b13bdea365",
       "title": "预告吊足胃口的雪山对谈去哪了？3万块写序风波当场聊崩决裂真相曝光！ 原作者",
       "type": "剧集宣发",
@@ -4449,36 +4755,6 @@
       "sourceKind": "票务平台",
       "collectedAt": "2026-12-30T15:57:04.138Z",
       "firstSeenAt": "2026-12-27T06:42:40.673Z",
-      "lastSeenAt": "2026-12-30T15:57:04.138Z"
-    },
-    {
-      "id": "5ddb591f613f",
-      "title": "蒙牛携手康姆士，为这一年要强的你温暖献声",
-      "type": "品牌宣发",
-      "confidence": "低",
-      "score": 64,
-      "date": "待确认",
-      "departments": [
-        "销售",
-        "营销",
-        "媒介"
-      ],
-      "sourceTier": "T1.5 梅花网",
-      "stage": "机会观察期",
-      "query": "品牌 官宣 代言 全球",
-      "signals": [
-        "品牌宣发",
-        "广告"
-      ],
-      "object": "品牌市场部、代理公司、公关公司",
-      "event": "梅花网出现相关节点：蒙牛携手康姆士，为这一年要强的你温暖献声",
-      "opportunity": "可从品牌新品、代言官宣、季度传播和海外扩散角度切入户外投放方案。",
-      "next": "看到你们近期有传播动作，如果需要把声量扩到线下或海外，我们可以先按预算做一版户外组合。",
-      "source": "https://www.meihua.info/shots/7148788910982144",
-      "sourceName": "梅花网",
-      "sourceKind": "品牌营销",
-      "collectedAt": "2026-12-30T15:57:04.138Z",
-      "firstSeenAt": "2026-12-26T06:51:18.784Z",
       "lastSeenAt": "2026-12-30T15:57:04.138Z"
     },
     {
@@ -4602,70 +4878,6 @@
       "lastSeenAt": "2026-12-30T12:10:37.650Z"
     },
     {
-      "id": "174b92d1d46d",
-      "title": "“同唱一首歌”一场爱国情怀表达浪潮的世界级挑战",
-      "type": "二次元/IP活动",
-      "confidence": "低",
-      "score": 68,
-      "date": "待确认",
-      "departments": [
-        "销售",
-        "营销",
-        "媒介"
-      ],
-      "sourceTier": "T1.5 广告门",
-      "stage": "机会观察期",
-      "query": "品牌 官宣 代言 全球 漫展 展会 IP 国漫",
-      "signals": [
-        "品牌宣发",
-        "品牌",
-        "二次元/IP活动",
-        "游戏"
-      ],
-      "object": "品牌市场部、代理公司、公关公司",
-      "event": "广告门出现相关节点：“同唱一首歌”一场爱国情怀表达浪潮的世界级挑战",
-      "opportunity": "适合做展会前预热、现场导流、IP周年氛围、商圈屏和粉丝打卡。",
-      "next": "这个节点适合做展会和IP氛围，可以先看主会场、商圈和粉丝动线附近资源。",
-      "source": "https://www.adquan.com/article/289962",
-      "sourceName": "广告门",
-      "sourceKind": "品牌营销",
-      "collectedAt": "2026-12-30T12:10:37.650Z",
-      "firstSeenAt": "2026-12-16T03:37:54.620Z",
-      "lastSeenAt": "2026-12-30T12:10:37.650Z"
-    },
-    {
-      "id": "4399386b7dc6",
-      "title": "腾讯游戏人生助力品牌商户生意“增长战役”，免费转化游戏用户成为你的顾客！",
-      "type": "二次元/IP活动",
-      "confidence": "低",
-      "score": 68,
-      "date": "待确认",
-      "departments": [
-        "销售",
-        "营销",
-        "媒介"
-      ],
-      "sourceTier": "T1.5 广告门",
-      "stage": "机会观察期",
-      "query": "品牌 官宣 代言 全球 漫展 展会 IP 国漫",
-      "signals": [
-        "品牌宣发",
-        "品牌",
-        "二次元/IP活动",
-        "游戏"
-      ],
-      "object": "品牌市场部、代理公司、公关公司",
-      "event": "广告门出现相关节点：腾讯游戏人生助力品牌商户生意“增长战役”，免费转化游戏用户成为你的顾客！",
-      "opportunity": "适合做展会前预热、现场导流、IP周年氛围、商圈屏和粉丝打卡。",
-      "next": "这个节点适合做展会和IP氛围，可以先看主会场、商圈和粉丝动线附近资源。",
-      "source": "https://www.adquan.com/article/304042",
-      "sourceName": "广告门",
-      "sourceKind": "品牌营销",
-      "collectedAt": "2026-12-30T12:10:37.650Z",
-      "firstSeenAt": "2026-12-16T03:37:54.620Z",
-      "lastSeenAt": "2026-12-30T12:10:37.650Z"
-    },
-    {
       "id": "064f52cb0fdf",
       "title": "2026 KPL奇妙日：竞人当街坊，这你受得了吗？",
       "type": "品牌宣发",
@@ -4725,36 +4937,6 @@
       "sourceKind": "品牌营销",
       "collectedAt": "2026-12-30T12:10:37.650Z",
       "firstSeenAt": "2026-12-15T19:54:03.419Z",
-      "lastSeenAt": "2026-12-30T12:10:37.650Z"
-    },
-    {
-      "id": "ef466c836ee0",
-      "title": "美团外卖暑期呈现｜小候鸟的食堂",
-      "type": "品牌宣发",
-      "confidence": "低",
-      "score": 64,
-      "date": "待确认",
-      "departments": [
-        "销售",
-        "营销",
-        "媒介"
-      ],
-      "sourceTier": "T1.5 梅花网",
-      "stage": "机会观察期",
-      "query": "品牌 官宣 代言 全球",
-      "signals": [
-        "品牌宣发",
-        "广告"
-      ],
-      "object": "品牌市场部、代理公司、公关公司",
-      "event": "梅花网出现相关节点：美团外卖暑期呈现｜小候鸟的食堂",
-      "opportunity": "可从品牌新品、代言官宣、季度传播和海外扩散角度切入户外投放方案。",
-      "next": "看到你们近期有传播动作，如果需要把声量扩到线下或海外，我们可以先按预算做一版户外组合。",
-      "source": "https://www.meihua.info/shots/6968972010834944",
-      "sourceName": "梅花网",
-      "sourceKind": "品牌营销",
-      "collectedAt": "2026-12-30T12:10:37.650Z",
-      "firstSeenAt": "2026-10-27T14:19:03.364Z",
       "lastSeenAt": "2026-12-30T12:10:37.650Z"
     },
     {
@@ -5782,36 +5964,6 @@
       "sourceKind": "品牌营销",
       "collectedAt": "2026-12-29T12:58:00.198Z",
       "firstSeenAt": "2026-12-29T12:58:00.198Z",
-      "lastSeenAt": "2026-12-29T12:58:00.198Z"
-    },
-    {
-      "id": "31d597fbc90a",
-      "title": "淘宝双12：这世上有多少扇窗， 就有多少种向往的生活",
-      "type": "品牌宣发",
-      "confidence": "低",
-      "score": 64,
-      "date": "待确认",
-      "departments": [
-        "销售",
-        "营销",
-        "媒介"
-      ],
-      "sourceTier": "T1.5 梅花网",
-      "stage": "机会观察期",
-      "query": "品牌 官宣 代言 全球",
-      "signals": [
-        "品牌宣发",
-        "广告"
-      ],
-      "object": "品牌市场部、代理公司、公关公司",
-      "event": "梅花网出现相关节点：淘宝双12：这世上有多少扇窗， 就有多少种向往的生活",
-      "opportunity": "可从品牌新品、代言官宣、季度传播和海外扩散角度切入户外投放方案。",
-      "next": "看到你们近期有传播动作，如果需要把声量扩到线下或海外，我们可以先按预算做一版户外组合。",
-      "source": "https://www.meihua.info/shots/7126224781673472",
-      "sourceName": "梅花网",
-      "sourceKind": "品牌营销",
-      "collectedAt": "2026-12-29T12:58:00.198Z",
-      "firstSeenAt": "2026-12-08T11:26:48.472Z",
       "lastSeenAt": "2026-12-29T12:58:00.198Z"
     },
     {
@@ -9325,279 +9477,6 @@
       "collectedAt": "2026-12-24T11:52:19.085Z",
       "firstSeenAt": "2026-12-13T03:05:47.512Z",
       "lastSeenAt": "2026-12-24T11:52:19.085Z"
-    },
-    {
-      "id": "b40b8113c53c",
-      "title": "DOKIFES！心跳冬日庆典",
-      "type": "二次元/IP活动",
-      "confidence": "中",
-      "score": 77,
-      "date": "0.01",
-      "departments": [
-        "销售",
-        "营销",
-        "媒介"
-      ],
-      "sourceTier": "T1 秀动",
-      "stage": "演出节点期",
-      "query": "演唱会 巡回 开票 预售 漫展 展会 IP 国漫",
-      "signals": [
-        "演唱会节点",
-        "演唱会",
-        "二次元/IP活动",
-        "周年"
-      ],
-      "object": "音乐节主办、Livehouse 主办、本地商圈",
-      "event": "秀动出现相关节点：DOKIFES！心跳冬日庆典",
-      "opportunity": "适合做展会前预热、现场导流、IP周年氛围、商圈屏和粉丝打卡。",
-      "next": "这个节点适合做展会和IP氛围，可以先看主会场、商圈和粉丝动线附近资源。",
-      "source": "https://www.showstart.com/",
-      "sourceName": "秀动",
-      "sourceKind": "票务平台",
-      "collectedAt": "2026-12-24T06:53:00.026Z",
-      "firstSeenAt": "2026-12-20T05:45:51.395Z",
-      "lastSeenAt": "2026-12-24T06:53:00.026Z"
-    },
-    {
-      "id": "18929d8ad914",
-      "title": "《诗意的钟声》普希金艺术团成立一周年暨2027新年音乐会",
-      "type": "二次元/IP活动",
-      "confidence": "低",
-      "score": 67,
-      "date": "2027.03.07",
-      "departments": [
-        "销售",
-        "营销",
-        "媒介"
-      ],
-      "sourceTier": "T1 猫眼演出",
-      "stage": "机会观察期",
-      "query": "漫展 展会 IP 国漫",
-      "signals": [
-        "二次元/IP活动",
-        "周年"
-      ],
-      "object": "艺人项目方、粉丝站、本地商圈、品牌合作方",
-      "event": "猫眼演出出现相关节点：《诗意的钟声》普希金艺术团成立一周年暨2027新年音乐会",
-      "opportunity": "适合做展会前预热、现场导流、IP周年氛围、商圈屏和粉丝打卡。",
-      "next": "这个节点适合做展会和IP氛围，可以先看主会场、商圈和粉丝动线附近资源。",
-      "source": "https://show.maoyan.com/",
-      "sourceName": "猫眼演出",
-      "sourceKind": "票务平台",
-      "collectedAt": "2026-12-24T06:53:00.026Z",
-      "firstSeenAt": "2026-12-17T11:11:36.236Z",
-      "lastSeenAt": "2026-12-24T06:53:00.026Z"
-    },
-    {
-      "id": "e0bcb6d1fa36",
-      "title": "「轻听九棵树」——岁序欢音·轻听新春音乐会",
-      "type": "二次元/IP活动",
-      "confidence": "低",
-      "score": 67,
-      "date": "2027.02.18",
-      "departments": [
-        "销售",
-        "营销",
-        "媒介"
-      ],
-      "sourceTier": "T1 猫眼演出",
-      "stage": "机会观察期",
-      "query": "漫展 展会 IP 国漫",
-      "signals": [
-        "二次元/IP活动",
-        "游戏"
-      ],
-      "object": "艺人项目方、粉丝站、本地商圈、品牌合作方",
-      "event": "猫眼演出出现相关节点：「轻听九棵树」——岁序欢音·轻听新春音乐会",
-      "opportunity": "适合做展会前预热、现场导流、IP周年氛围、商圈屏和粉丝打卡。",
-      "next": "这个节点适合做展会和IP氛围，可以先看主会场、商圈和粉丝动线附近资源。",
-      "source": "https://show.maoyan.com/",
-      "sourceName": "猫眼演出",
-      "sourceKind": "票务平台",
-      "collectedAt": "2026-12-24T06:53:00.026Z",
-      "firstSeenAt": "2026-12-22T11:59:05.716Z",
-      "lastSeenAt": "2026-12-24T06:53:00.026Z"
-    },
-    {
-      "id": "860b7f87ad75",
-      "title": "戈蒂耶·卡普松大提琴独奏音乐会",
-      "type": "二次元/IP活动",
-      "confidence": "低",
-      "score": 67,
-      "date": "2027.01.24",
-      "departments": [
-        "销售",
-        "营销",
-        "媒介"
-      ],
-      "sourceTier": "T1 猫眼演出",
-      "stage": "机会观察期",
-      "query": "漫展 展会 IP 国漫",
-      "signals": [
-        "二次元/IP活动",
-        "周年"
-      ],
-      "object": "艺人项目方、粉丝站、本地商圈、品牌合作方",
-      "event": "猫眼演出出现相关节点：戈蒂耶·卡普松大提琴独奏音乐会",
-      "opportunity": "适合做展会前预热、现场导流、IP周年氛围、商圈屏和粉丝打卡。",
-      "next": "这个节点适合做展会和IP氛围，可以先看主会场、商圈和粉丝动线附近资源。",
-      "source": "https://show.maoyan.com/",
-      "sourceName": "猫眼演出",
-      "sourceKind": "票务平台",
-      "collectedAt": "2026-12-24T06:53:00.026Z",
-      "firstSeenAt": "2026-12-18T05:59:48.565Z",
-      "lastSeenAt": "2026-12-24T06:53:00.026Z"
-    },
-    {
-      "id": "1c64dfd72d58",
-      "title": "奇妙嘿夜烛光音乐会爱乐之城&汉斯季默&权力的游戏曲目钢琴&小提琴&大提琴演奏百年历史建筑",
-      "type": "二次元/IP活动",
-      "confidence": "低",
-      "score": 67,
-      "date": "2027.01.23",
-      "departments": [
-        "销售",
-        "营销",
-        "媒介"
-      ],
-      "sourceTier": "T1 猫眼演出",
-      "stage": "机会观察期",
-      "query": "漫展 展会 IP 国漫",
-      "signals": [
-        "二次元/IP活动",
-        "游戏"
-      ],
-      "object": "艺人项目方、粉丝站、本地商圈、品牌合作方",
-      "event": "猫眼演出出现相关节点：奇妙嘿夜烛光音乐会爱乐之城&汉斯季默&权力的游戏曲目钢琴&小提琴&大提琴演奏百年历史建筑",
-      "opportunity": "适合做展会前预热、现场导流、IP周年氛围、商圈屏和粉丝打卡。",
-      "next": "这个节点适合做展会和IP氛围，可以先看主会场、商圈和粉丝动线附近资源。",
-      "source": "https://show.maoyan.com/",
-      "sourceName": "猫眼演出",
-      "sourceKind": "票务平台",
-      "collectedAt": "2026-12-24T06:53:00.026Z",
-      "firstSeenAt": "2026-12-21T12:13:48.494Z",
-      "lastSeenAt": "2026-12-24T06:53:00.026Z"
-    },
-    {
-      "id": "82506cc2598b",
-      "title": "弦间春信——青少年大提琴重奏音乐会",
-      "type": "二次元/IP活动",
-      "confidence": "低",
-      "score": 67,
-      "date": "2026.12.25 - 2027.01.30",
-      "departments": [
-        "销售",
-        "营销",
-        "媒介"
-      ],
-      "sourceTier": "T1 猫眼演出",
-      "stage": "机会观察期",
-      "query": "漫展 展会 IP 国漫",
-      "signals": [
-        "二次元/IP活动",
-        "游戏"
-      ],
-      "object": "艺人项目方、粉丝站、本地商圈、品牌合作方",
-      "event": "猫眼演出出现相关节点：弦间春信——青少年大提琴重奏音乐会",
-      "opportunity": "适合做展会前预热、现场导流、IP周年氛围、商圈屏和粉丝打卡。",
-      "next": "这个节点适合做展会和IP氛围，可以先看主会场、商圈和粉丝动线附近资源。",
-      "source": "https://show.maoyan.com/",
-      "sourceName": "猫眼演出",
-      "sourceKind": "票务平台",
-      "collectedAt": "2026-12-24T06:53:00.026Z",
-      "firstSeenAt": "2026-12-21T12:13:48.494Z",
-      "lastSeenAt": "2026-12-24T06:53:00.026Z"
-    },
-    {
-      "id": "bf5ef6a30540",
-      "title": "Coway借助BEREX品牌将屡获殊荣的健康科技推向全球市场",
-      "type": "品牌宣发",
-      "confidence": "低",
-      "score": 65,
-      "date": "2026-12-24",
-      "departments": [
-        "销售",
-        "营销",
-        "媒介"
-      ],
-      "sourceTier": "T1.5 美通社亚洲",
-      "stage": "机会观察期",
-      "query": "品牌 官宣 代言 全球",
-      "signals": [
-        "品牌宣发",
-        "品牌",
-        "全球"
-      ],
-      "object": "品牌市场部、公关公司、出海项目团队",
-      "event": "美通社亚洲出现相关节点：Coway借助BEREX品牌将屡获殊荣的健康科技推向全球市场",
-      "opportunity": "可从品牌新品、代言官宣、季度传播和海外扩散角度切入户外投放方案。",
-      "next": "看到你们近期有传播动作，如果需要把声量扩到线下或海外，我们可以先按预算做一版户外组合。",
-      "source": "https://www.prnasia.com/story/561763-1.shtml",
-      "sourceName": "美通社亚洲",
-      "sourceKind": "品牌公关",
-      "collectedAt": "2026-12-24T06:53:00.026Z",
-      "firstSeenAt": "2026-12-24T06:53:00.026Z",
-      "lastSeenAt": "2026-12-24T06:53:00.026Z"
-    },
-    {
-      "id": "0ac72f00fe9b",
-      "title": "亚盛医药将亮相第45届摩根大通医疗健康年会主会场并发表公司演讲",
-      "type": "品牌宣发",
-      "confidence": "低",
-      "score": 64,
-      "date": "2026-12-24",
-      "departments": [
-        "销售",
-        "营销",
-        "媒介"
-      ],
-      "sourceTier": "T1.5 美通社亚洲",
-      "stage": "官宣扩散期",
-      "query": "品牌 官宣 代言 全球",
-      "signals": [
-        "品牌宣发",
-        "全球"
-      ],
-      "object": "品牌市场部、公关公司、出海项目团队",
-      "event": "美通社亚洲出现相关节点：亚盛医药将亮相第45届摩根大通医疗健康年会主会场并发表公司演讲",
-      "opportunity": "可从品牌新品、代言官宣、季度传播和海外扩散角度切入户外投放方案。",
-      "next": "看到你们近期有传播动作，如果需要把声量扩到线下或海外，我们可以先按预算做一版户外组合。",
-      "source": "https://www.prnasia.com/lightnews/lightnews-1-77-101345.shtml",
-      "sourceName": "美通社亚洲",
-      "sourceKind": "品牌公关",
-      "collectedAt": "2026-12-24T06:53:00.026Z",
-      "firstSeenAt": "2026-12-23T15:40:26.336Z",
-      "lastSeenAt": "2026-12-24T06:53:00.026Z"
-    },
-    {
-      "id": "527b1d5dd33b",
-      "title": "云旗采访谈养黑猫与周星星角色",
-      "type": "剧集宣发",
-      "confidence": "低",
-      "score": 62,
-      "date": "待确认",
-      "departments": [
-        "销售",
-        "营销",
-        "媒介"
-      ],
-      "sourceTier": "T1.5 新浪娱乐",
-      "stage": "机会观察期",
-      "query": "定档 开播 预告 主演",
-      "signals": [
-        "剧集/内容宣发",
-        "角色"
-      ],
-      "object": "艺人项目方、片方、平台宣发、粉丝组织",
-      "event": "新浪娱乐出现相关节点：云旗采访谈养黑猫与周星星角色",
-      "opportunity": "适合用开播节点、角色热度、主演粉丝应援和一日屏做短周期扩散。",
-      "next": "如果开播期还需要线下补热度，可以用商圈屏和城市打卡做一轮短周期扩散。",
-      "source": "http://k.sina.com.cn/article_3666565210_mda8b585a03301dwmx.html",
-      "sourceName": "新浪娱乐",
-      "sourceKind": "娱乐资讯",
-      "collectedAt": "2026-12-24T06:53:00.026Z",
-      "firstSeenAt": "2026-12-24T06:53:00.026Z",
-      "lastSeenAt": "2026-12-24T06:53:00.026Z"
     }
   ],
   "leads": [
@@ -9630,9 +9509,9 @@
       "source": "https://show.maoyan.com/",
       "sourceName": "猫眼演出",
       "sourceKind": "票务平台",
-      "collectedAt": "2026-12-30T18:38:31.898Z",
+      "collectedAt": "2026-12-31T07:31:55.453Z",
       "firstSeenAt": "2026-11-16T13:03:53.319Z",
-      "lastSeenAt": "2026-12-30T18:38:31.898Z"
+      "lastSeenAt": "2026-12-31T07:31:55.453Z"
     },
     {
       "id": "da50a7474dda",
@@ -9664,9 +9543,9 @@
       "source": "https://ent.sina.com.cn/m/f/2026-12-26/doc-inkfnrfk0245584.shtml",
       "sourceName": "新浪娱乐",
       "sourceKind": "娱乐资讯",
-      "collectedAt": "2026-12-30T18:38:31.898Z",
+      "collectedAt": "2026-12-31T07:31:55.453Z",
       "firstSeenAt": "2026-12-26T16:56:24.687Z",
-      "lastSeenAt": "2026-12-30T18:38:31.898Z"
+      "lastSeenAt": "2026-12-31T07:31:55.453Z"
     },
     {
       "id": "8fbb1bc5df6f",
@@ -9833,38 +9712,6 @@
       "lastSeenAt": "2026-12-25T07:11:06.812Z"
     },
     {
-      "id": "b40b8113c53c",
-      "title": "DOKIFES！心跳冬日庆典",
-      "type": "二次元/IP活动",
-      "confidence": "中",
-      "score": 77,
-      "date": "0.01",
-      "departments": [
-        "销售",
-        "营销",
-        "媒介"
-      ],
-      "sourceTier": "T1 秀动",
-      "stage": "演出节点期",
-      "query": "演唱会 巡回 开票 预售 漫展 展会 IP 国漫",
-      "signals": [
-        "演唱会节点",
-        "演唱会",
-        "二次元/IP活动",
-        "周年"
-      ],
-      "object": "音乐节主办、Livehouse 主办、本地商圈",
-      "event": "秀动出现相关节点：DOKIFES！心跳冬日庆典",
-      "opportunity": "适合做展会前预热、现场导流、IP周年氛围、商圈屏和粉丝打卡。",
-      "next": "这个节点适合做展会和IP氛围，可以先看主会场、商圈和粉丝动线附近资源。",
-      "source": "https://www.showstart.com/",
-      "sourceName": "秀动",
-      "sourceKind": "票务平台",
-      "collectedAt": "2026-12-24T06:53:00.026Z",
-      "firstSeenAt": "2026-12-20T05:45:51.395Z",
-      "lastSeenAt": "2026-12-24T06:53:00.026Z"
-    },
-    {
       "id": "3529c9a6e102",
       "title": "vivo V80 × ENHYPEN：用一次同频沟通，完成一场声量突围",
       "type": "品牌宣发",
@@ -9892,9 +9739,9 @@
       "source": "https://www.adquan.com/article/366783",
       "sourceName": "广告门",
       "sourceKind": "品牌营销",
-      "collectedAt": "2026-12-30T18:38:31.898Z",
+      "collectedAt": "2026-12-31T07:31:55.453Z",
       "firstSeenAt": "2026-12-29T12:58:00.198Z",
-      "lastSeenAt": "2026-12-30T18:38:31.898Z"
+      "lastSeenAt": "2026-12-31T07:31:55.453Z"
     },
     {
       "id": "f1ff0a6a963d",
@@ -10061,9 +9908,9 @@
       "source": "https://ent.sina.com.cn/m/f/2026-12-26/doc-inkfnrfz6338994.shtml",
       "sourceName": "新浪娱乐",
       "sourceKind": "娱乐资讯",
-      "collectedAt": "2026-12-30T18:38:31.898Z",
+      "collectedAt": "2026-12-31T07:31:55.453Z",
       "firstSeenAt": "2026-12-26T16:56:24.687Z",
-      "lastSeenAt": "2026-12-30T18:38:31.898Z"
+      "lastSeenAt": "2026-12-31T07:31:55.453Z"
     },
     {
       "id": "e26115f12a42",
@@ -10093,9 +9940,70 @@
       "source": "https://ent.sina.com.cn/m/f/2026-12-26/doc-inkfnrfz6332436.shtml",
       "sourceName": "新浪娱乐",
       "sourceKind": "娱乐资讯",
-      "collectedAt": "2026-12-30T18:38:31.898Z",
+      "collectedAt": "2026-12-31T07:31:55.453Z",
       "firstSeenAt": "2026-12-27T06:42:40.673Z",
-      "lastSeenAt": "2026-12-30T18:38:31.898Z"
+      "lastSeenAt": "2026-12-31T07:31:55.453Z"
+    },
+    {
+      "id": "486097eb9988",
+      "title": "《且看唐诗》戴敦邦沉浸式国风艺术展｜戴敦邦艺术馆新年巨制",
+      "type": "线下活动窗口",
+      "confidence": "中",
+      "score": 73,
+      "date": "2027.01.08 - 05.09",
+      "departments": [
+        "销售",
+        "营销",
+        "媒介"
+      ],
+      "sourceTier": "T1 猫眼演出",
+      "stage": "开票窗口期",
+      "query": "漫展 展会 IP 国漫",
+      "signals": [
+        "二次元/IP活动",
+        "游戏",
+        "嘉年华"
+      ],
+      "object": "艺人项目方、粉丝站、本地商圈、品牌合作方",
+      "event": "猫眼演出出现相关节点：《且看唐诗》戴敦邦沉浸式国风艺术展｜戴敦邦艺术馆新年巨制",
+      "opportunity": "可围绕快闪、门店、商圈和城市路线做导流曝光。",
+      "next": "这个线下节点可以先按城市和人流动线筛一版户外资源。",
+      "source": "https://show.maoyan.com/",
+      "sourceName": "猫眼演出",
+      "sourceKind": "票务平台",
+      "collectedAt": "2026-12-31T07:31:55.453Z",
+      "firstSeenAt": "2026-12-31T07:31:55.453Z",
+      "lastSeenAt": "2026-12-31T07:31:55.453Z"
+    },
+    {
+      "id": "f34eb3304ba4",
+      "title": "【情人节专场】“真的爱你”致敬Beyond黄家驹摇滚演唱会",
+      "type": "二次元/IP活动",
+      "confidence": "中",
+      "score": 73,
+      "date": "2027.02.14",
+      "departments": [
+        "销售",
+        "营销",
+        "媒介"
+      ],
+      "sourceTier": "T1 猫眼演出",
+      "stage": "开票窗口期",
+      "query": "演唱会 巡回 开票 预售",
+      "signals": [
+        "演唱会节点",
+        "演唱会"
+      ],
+      "object": "艺人项目方、粉丝站、本地商圈、品牌合作方",
+      "event": "猫眼演出出现相关节点：【情人节专场】“真的爱你”致敬Beyond黄家驹摇滚演唱会",
+      "opportunity": "适合做展会前预热、现场导流、IP周年氛围、商圈屏和粉丝打卡。",
+      "next": "这个节点适合做展会和IP氛围，可以先看主会场、商圈和粉丝动线附近资源。",
+      "source": "https://show.maoyan.com/",
+      "sourceName": "猫眼演出",
+      "sourceKind": "票务平台",
+      "collectedAt": "2026-12-31T07:31:55.453Z",
+      "firstSeenAt": "2026-12-31T07:31:55.453Z",
+      "lastSeenAt": "2026-12-31T07:31:55.453Z"
     },
     {
       "id": "01bc64f711f7",
@@ -10127,36 +10035,6 @@
       "sourceKind": "品牌营销",
       "collectedAt": "2026-12-30T18:38:31.898Z",
       "firstSeenAt": "2026-12-21T06:35:57.113Z",
-      "lastSeenAt": "2026-12-30T18:38:31.898Z"
-    },
-    {
-      "id": "b506d0e4c472",
-      "title": "声声不息2027-港乐经典金曲新年演唱会",
-      "type": "二次元/IP活动",
-      "confidence": "中",
-      "score": 73,
-      "date": "2027.02.11",
-      "departments": [
-        "销售",
-        "营销",
-        "媒介"
-      ],
-      "sourceTier": "T1 猫眼演出",
-      "stage": "开票窗口期",
-      "query": "演唱会 巡回 开票 预售",
-      "signals": [
-        "演唱会节点",
-        "演唱会"
-      ],
-      "object": "艺人项目方、粉丝站、本地商圈、品牌合作方",
-      "event": "猫眼演出出现相关节点：声声不息2027-港乐经典金曲新年演唱会",
-      "opportunity": "适合做展会前预热、现场导流、IP周年氛围、商圈屏和粉丝打卡。",
-      "next": "这个节点适合做展会和IP氛围，可以先看主会场、商圈和粉丝动线附近资源。",
-      "source": "https://show.maoyan.com/",
-      "sourceName": "猫眼演出",
-      "sourceKind": "票务平台",
-      "collectedAt": "2026-12-30T18:38:31.898Z",
-      "firstSeenAt": "2026-12-22T11:59:05.716Z",
       "lastSeenAt": "2026-12-30T18:38:31.898Z"
     },
     {
@@ -10250,9 +10128,9 @@
       "source": "https://ent.sina.com.cn/m/f/2026-12-29/doc-inkfvach1186629.shtml",
       "sourceName": "新浪娱乐",
       "sourceKind": "娱乐资讯",
-      "collectedAt": "2026-12-30T18:38:31.898Z",
+      "collectedAt": "2026-12-31T07:31:55.453Z",
       "firstSeenAt": "2026-12-29T12:58:00.198Z",
-      "lastSeenAt": "2026-12-30T18:38:31.898Z"
+      "lastSeenAt": "2026-12-31T07:31:55.453Z"
     },
     {
       "id": "ddf04f90a186",
@@ -10280,9 +10158,9 @@
       "source": "https://show.maoyan.com/",
       "sourceName": "猫眼演出",
       "sourceKind": "票务平台",
-      "collectedAt": "2026-12-30T18:38:31.898Z",
+      "collectedAt": "2026-12-31T07:31:55.453Z",
       "firstSeenAt": "2026-12-30T15:57:04.138Z",
-      "lastSeenAt": "2026-12-30T18:38:31.898Z"
+      "lastSeenAt": "2026-12-31T07:31:55.453Z"
     },
     {
       "id": "1ca0ebcdee48",
@@ -10310,9 +10188,9 @@
       "source": "https://show.maoyan.com/",
       "sourceName": "猫眼演出",
       "sourceKind": "票务平台",
-      "collectedAt": "2026-12-30T18:38:31.898Z",
+      "collectedAt": "2026-12-31T07:31:55.453Z",
       "firstSeenAt": "2026-12-30T07:27:56.970Z",
-      "lastSeenAt": "2026-12-30T18:38:31.898Z"
+      "lastSeenAt": "2026-12-31T07:31:55.453Z"
     },
     {
       "id": "3889f732a340",
@@ -10542,7 +10420,7 @@
       "type": "线下活动窗口",
       "confidence": "中",
       "score": 70,
-      "date": "2026.12.31 - 2027.01.31",
+      "date": "2027.01.01 - 2027.01.31",
       "departments": [
         "销售",
         "营销",
@@ -10562,9 +10440,9 @@
       "source": "https://show.maoyan.com/",
       "sourceName": "猫眼演出",
       "sourceKind": "票务平台",
-      "collectedAt": "2026-12-30T18:38:31.898Z",
+      "collectedAt": "2026-12-31T07:31:55.453Z",
       "firstSeenAt": "2026-12-25T15:37:08.623Z",
-      "lastSeenAt": "2026-12-30T18:38:31.898Z"
+      "lastSeenAt": "2026-12-31T07:31:55.453Z"
     }
   ]
 }
